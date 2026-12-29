@@ -13,7 +13,7 @@ Latest filing check: 2026-12-28. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [All companies](https://execscout.org/companies): Directory of all 542 covered issuers (143 full records and 399 S&P 500 short records).
 - [Board history](https://execscout.org/boards) covers 542 companies. Use /boards?year=2010 to find dated evidence by year. Director filings document service in a given year. Election tables may cover only part of the board. Gaps do not establish a departure.
 - [Board interlocks](https://execscout.org/boards/interlocks): 775 multi-board directors (115 on 3+ boards) and 1,022 interlocked company pairs across 542 companies.
-- [Board committee chairs](https://execscout.org/boards/chairs): 443 audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and vote support.
+- [Board committee chairs](https://execscout.org/boards/chairs): 1,420 audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and vote support.
 - [Unified person ledgers](https://execscout.org/people): 1,065 cross-company executive and multi-board director ledgers with boardroom co-service overlaps.
 - [January 2027 S&P 500 CEO handovers](https://execscout.org/reports/january-2027-ceo-handovers): Dated brief of all S&P 500 chief executive transitions scheduled for January 2027 with SEC Form 8-K links.
 - [2026 S&P 500 Corporate Governance Almanac](https://execscout.org/reports/sp500-governance-2026): Annual benchmark index covering S&P 500 CEO pay, pay ratios, say-on-pay failures, contested director votes, CEO turnover, overboarding and org models.
@@ -66,9 +66,9 @@ Latest filing check: 2026-12-28. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [S&P 500 CEO pay (CSV)](https://execscout.org/api/v1/sp500/ceo-pay.csv): 554 records — RFC 4180 CSV with UTF-8 BOM.
 - [Board interlocks (JSON)](https://execscout.org/api/v1/interlocks.json): 775 records — Directors serving on two or more covered boards and pairs of companies sharing directors across all covered issuers.
 - [Board interlocks (CSV)](https://execscout.org/api/v1/interlocks.csv): 775 records — RFC 4180 CSV with UTF-8 BOM.
-- [Board committee chairs (JSON)](https://execscout.org/api/v1/committee-chairs.json): 443 records — Audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and election support.
-- [Board committee chairs (CSV)](https://execscout.org/api/v1/committee-chairs.csv): 443 records — RFC 4180 CSV with UTF-8 BOM.
 - [Unified person ledgers (JSON)](https://execscout.org/api/v1/people-index.json): 1,065 records — Cross-company career, board tenure, election history, compensation and boardroom co-service records for multi-board directors and S&P 500 CEOs.
+- [Board committee chairs (JSON)](https://execscout.org/api/v1/committee-chairs.json): 1,420 records — Audit chairs, compensation chairs, nominating & governance chairs and lead independent directors across covered public boards with tenure and election support.
+- [Board committee chairs (CSV)](https://execscout.org/api/v1/committee-chairs.csv): 1,420 records — RFC 4180 CSV with UTF-8 BOM.
 - [S&P 500 executives and boards (JSON)](https://execscout.org/api/v1/sp500/companies.json): 399 records — The members without a full record: named executives with total pay, directors with age, first year and election support. Each record names its company’s file.
 - [GICS sector governance benchmarks (JSON)](https://execscout.org/api/v1/sectors.json): 11 records — Executive pay, say-on-pay votes, director election dissent, CEO turnover and board interlocks grouped by GICS sector across all covered companies.
 - [2026 S&P 500 corporate governance almanac (JSON)](https://execscout.org/api/v1/sp500/governance-almanac.json): 11 records — Annual S&P 500 benchmarks for CEO pay, say-on-pay failures, contested director votes, CEO turnover, overboarding and org models.
