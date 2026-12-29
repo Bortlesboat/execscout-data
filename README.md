@@ -19,6 +19,32 @@ tags:
 pretty_name: ExecScout — S&P 500 Executives, Boards, Pay & Shareholder Votes
 size_categories:
   - 1K<n<10K
+configs:
+  - config_name: ceo_changes
+    default: true
+    data_files:
+      - split: train
+        path: data/sp500/ceo-changes.csv
+  - config_name: say_on_pay
+    data_files:
+      - split: train
+        path: data/sp500/say-on-pay.csv
+  - config_name: director_votes
+    data_files:
+      - split: train
+        path: data/sp500/director-votes.csv
+  - config_name: ceo_pay
+    data_files:
+      - split: train
+        path: data/sp500/ceo-pay.csv
+  - config_name: board_interlocks
+    data_files:
+      - split: train
+        path: data/interlocks.csv
+  - config_name: committee_chairs
+    data_files:
+      - split: train
+        path: data/committee-chairs.csv
 ---
 
 # ExecScout Open Data
