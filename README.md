@@ -52,6 +52,9 @@ configs:
 [![Live Site](https://img.shields.io/badge/Live_Directory-execscout.org-111827)](https://execscout.org)
 [![Daily Atom Feed](https://img.shields.io/badge/Daily_Feed-Atom_1.0-d97706)](https://execscout.org/feeds/daily.atom)
 [![MCP Server](https://img.shields.io/badge/MCP_Server-11_Tools_(No_Key)-2563eb)](https://execscout.org/data#mcp)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ExecScout&connectorUrl=https%3A%2F%2Fexecscout.org%2Fmcp)
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Bortlesboat/execscout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Bortlesboat/execscout)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-f59e0b?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/bortles/execscout-sp500-leadership)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](LICENSE)
 [![Validate Data](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml)
 
