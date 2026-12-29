@@ -3,7 +3,7 @@
   "name": "io.github.Bortlesboat/execscout",
   "title": "ExecScout",
   "description": "SEC-sourced S&P 500 executives, boards, CEO pay, shareholder votes, interlocks & filings.",
-  "version": "0.44.0",
+  "version": "0.46.0",
   "websiteUrl": "https://execscout.org",
   "repository": {
     "url": "https://github.com/Bortlesboat/execscout-data",
