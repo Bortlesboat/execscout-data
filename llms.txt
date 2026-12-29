@@ -16,6 +16,10 @@ Latest filing check: 2026-12-28. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [Board committee chairs](https://execscout.org/boards/chairs): 443 audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and vote support.
 - [Unified person ledgers](https://execscout.org/people): 1,065 cross-company executive and multi-board director ledgers with boardroom co-service overlaps.
 - [January 2027 S&P 500 CEO handovers](https://execscout.org/reports/january-2027-ceo-handovers): Dated brief of all S&P 500 chief executive transitions scheduled for January 2027 with SEC Form 8-K links.
+- [2026 S&P 500 Corporate Governance Almanac](https://execscout.org/reports/sp500-governance-2026): Annual benchmark index covering S&P 500 CEO pay, pay ratios, say-on-pay failures, contested director votes, CEO turnover, overboarding and org models.
+- [GICS sector benchmarks](https://execscout.org/sectors): Dedicated executive pay, board, say-on-pay and interlock hubs for all 11 GICS sectors.
+- [Executive & board screener](https://execscout.org/screener): Multi-filter screener across all 542 covered companies with CSV export.
+- [Org charts & structures](https://execscout.org/structures): Executive org charts, title tiers, functional vs. divisional models and build/sell/run team balance across 143 companies.
 - [CEOs](https://execscout.org/roles/ceo): Chief executive tenure, age and whether each company promoted or hired its CEO.
 - [CFOs](https://execscout.org/roles/cfo): Chief financial officer tenure, previous employers and appointments.
 - [Leadership wire](https://execscout.org/wire): Reviewed leadership moves, director election signals and Form 4 purchases.
@@ -44,7 +48,7 @@ Latest filing check: 2026-12-28. All `/api/v1/` JSON and CSV endpoints, the `/mc
 
 ## API Endpoints (/api/v1/)
 
-- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 15 datasets (143 full records).
+- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 18 datasets (143 full records).
 - [Companies and sources (JSON)](https://execscout.org/api/v1/companies.json): 143 records — Issuer IDs, listings, verification dates and the source register for each dossier.
 - [People (JSON)](https://execscout.org/api/v1/persons.json): 2,473 records — Person identities and the company rosters where they appear.
 - [Role stints (JSON)](https://execscout.org/api/v1/role-stints.json): 3,183 records — Disclosed titles, positions, entry paths and service dates.
@@ -60,18 +64,21 @@ Latest filing check: 2026-12-28. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [S&P 500 director votes (CSV)](https://execscout.org/api/v1/sp500/director-votes.csv): 4,786 records — RFC 4180 CSV with UTF-8 BOM.
 - [S&P 500 CEO pay (JSON)](https://execscout.org/api/v1/sp500/ceo-pay.json): 554 records — Total pay in the latest fiscal year, the pay ratio, median employee pay, shareholder return and the pay vote.
 - [S&P 500 CEO pay (CSV)](https://execscout.org/api/v1/sp500/ceo-pay.csv): 554 records — RFC 4180 CSV with UTF-8 BOM.
-- [S&P 500 executives and boards (JSON)](https://execscout.org/api/v1/sp500/companies.json): 399 records — The members without a full record: named executives with total pay, directors with age, first year and election support. Each record names its company’s file.
 - [Board interlocks (JSON)](https://execscout.org/api/v1/interlocks.json): 775 records — Directors serving on two or more covered boards and pairs of companies sharing directors across all covered issuers.
 - [Board interlocks (CSV)](https://execscout.org/api/v1/interlocks.csv): 775 records — RFC 4180 CSV with UTF-8 BOM.
 - [Board committee chairs (JSON)](https://execscout.org/api/v1/committee-chairs.json): 443 records — Audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and election support.
 - [Board committee chairs (CSV)](https://execscout.org/api/v1/committee-chairs.csv): 443 records — RFC 4180 CSV with UTF-8 BOM.
 - [Unified person ledgers (JSON)](https://execscout.org/api/v1/people-index.json): 1,065 records — Cross-company career, board tenure, election history, compensation and boardroom co-service records for multi-board directors and S&P 500 CEOs.
+- [S&P 500 executives and boards (JSON)](https://execscout.org/api/v1/sp500/companies.json): 399 records — The members without a full record: named executives with total pay, directors with age, first year and election support. Each record names its company’s file.
+- [GICS sector governance benchmarks (JSON)](https://execscout.org/api/v1/sectors.json): 11 records — Executive pay, say-on-pay votes, director election dissent, CEO turnover and board interlocks grouped by GICS sector across all covered companies.
+- [2026 S&P 500 corporate governance almanac (JSON)](https://execscout.org/api/v1/sp500/governance-almanac.json): 11 records — Annual S&P 500 benchmarks for CEO pay, say-on-pay failures, contested director votes, CEO turnover, overboarding and org models.
+- [Global executive & board screener (JSON)](https://execscout.org/api/v1/screener.json): 542 records — Filterable table of all covered public companies with CEO pay, pay ratios, shareholder votes, board age, interlocks and org models.
 - [Governance watch (JSON)](https://execscout.org/api/v1/governance-watch.json): Active and resolved governance matters and board contests.
 - [Per-company Atom feeds](https://execscout.org/api/v1/companies.json): 143 Atom feeds at `https://execscout.org/feeds/{company-id}.atom`.
 
 ## URL Structure
 
-- Company page: `https://execscout.org/{company-id}` and `https://execscout.org/{company-id}/board/history` (full records also publish `/management`, `/board`, `/ownership`, `/alumni` and `/people/{person-id}`).
+- Company page: `https://execscout.org/{company-id}` and `https://execscout.org/{company-id}/board/history` (full records also publish `/management`, `/structure`, `/board`, `/ownership`, `/alumni` and `/people/{person-id}`).
 - Short company record JSON: `https://execscout.org/api/v1/sp500/companies/{company-id}.json`.
 - Sitemap: `https://execscout.org/sitemap.xml`.
 
