@@ -223,7 +223,7 @@ CSCO,Cisco,cisco,Information Technology,2026-12-15,92.9417,89.0178,3.9239,485278
 ETN,Eaton,eaton,Industrials,2026-04-22,92.9644,93.2272,-0.2628,13974141,283591183,21462305,855854,https://www.sec.gov/Archives/edgar/data/1551182/000114036126016399/ef20071273_8k.htm
 MAR,Marriott International,marriott-international,Consumer Discretionary,2026-05-08,92.9703,92.5154,0.4549,22970926,1895785665,143344423,6603212,https://www.sec.gov/Archives/edgar/data/1048286/000119312526220804/d152439d8k.htm
 MGM,MGM Resorts,mgm-resorts,Consumer Discretionary,2026-05-06,93.0127,96.9961,-3.9834,25329156,127327418,9565053,636348,https://www.sec.gov/Archives/edgar/data/789570/000078957026000037/mgm-20260506.htm
-DHR,Danaher,danaher,Health Care,2026-05-05,93.0195,94.8121,-1.7926,23795280,553754519,41555863,473274,https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm
+DHR,Danaher Corporation,danaher,Health Care,2026-05-05,93.0195,94.8121,-1.7926,23795280,553754519,41555863,473274,https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm
 AMAT,Applied Materials,applied-materials,Information Technology,2026-03-12,93.0199,92.0463,0.9736,29649352,552486796,41457649,5230272,https://www.sec.gov/Archives/edgar/data/6951/000119312526106339/d114932d8k.htm
 BRK-B,Berkshire Hathaway,berkshire-hathaway,Financials,2026-05-02,93.0233,,,389488,403351,30251,1703,https://www.sec.gov/Archives/edgar/data/1067983/000119312526212148/d74313d8k.htm
 DOV,Dover,dover,Industrials,2026-05-08,93.0278,91.8851,1.1427,18757706,107087961,8026009,294322,https://www.sec.gov/Archives/edgar/data/29905/000119312526219689/d150207d8k.htm
@@ -397,7 +397,7 @@ TER,Teradyne,teradyne,Information Technology,2026-05-08,96.0282,95.0629,0.9653,1
 WMT,Walmart,walmart,Consumer Staples,2026-06-04,96.0707,95.1969,0.8738,29240930,6263129484,256160712,11285240,https://www.sec.gov/Archives/edgar/data/104169/000010416926000111/wmt-20260604.htm
 FOX,Fox,fox,Communication Services,2026-11-04,96.0751,95.9345,0.1406,31019117,189964781,7760608,834278,https://www.sec.gov/Archives/edgar/data/1754301/000119312526447183/d85875d8k.htm
 AFL,Aflac,aflac,Financials,2026-05-04,96.1055,96.621,-0.5155,25033687,1082304402,43858310,5546788,https://www.sec.gov/Archives/edgar/data/4977/000162828026032022/afl-20260504.htm
-PGR,Progressive,progressive,Financials,2026-05-08,96.1107,94.0477,2.063,17705924,464140742,18782535,757270,https://www.sec.gov/Archives/edgar/data/80661/000008066126000200/pgr-20260508.htm
+PGR,Progressive Corporation,progressive,Financials,2026-05-08,96.1107,94.0477,2.063,17705924,464140742,18782535,757270,https://www.sec.gov/Archives/edgar/data/80661/000008066126000200/pgr-20260508.htm
 MKC,McCormick & Company,mccormick-company,Consumer Staples,2026-04-01,96.1159,97.9739,-1.858,10831581,6948728,280800,151428,https://www.sec.gov/Archives/edgar/data/63754/000006375426000196/mkc-20260401.htm
 KDP,Keurig Dr Pepper,keurig-dr-pepper,Consumer Staples,2026-06-16,96.1243,94.5031,1.6212,8217032,1248935833,50356862,667702,https://www.sec.gov/Archives/edgar/data/1418135/000141813526000041/kdp-20260616.htm
 RVTY,Revvity,revvity,Health Care,2026-04-28,96.1585,91.6621,4.4964,13809549,94377138,3770364,1454059,https://www.sec.gov/Archives/edgar/data/31791/000119312526201401/d146870d8k.htm

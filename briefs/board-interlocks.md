@@ -2,7 +2,7 @@
 
 Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://execscout.org/api/v1/interlocks.json) · [CSV](https://execscout.org/api/v1/interlocks.csv) · As of 2026-12-28
 
-**775** directors serve on 2+ covered boards (**115** on 3+ boards) creating **1,022** interlocked company pairs across 542 covered companies.
+**771** directors serve on 2+ covered boards (**115** on 3+ boards) creating **1,018** interlocked company pairs across 542 covered companies.
 
 ## Multi-Board Directors (top 100)
 
@@ -19,9 +19,9 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | [Mary Hogan Preusse](https://execscout.org/digital-realty#mary-hogan-preusse) | 4 | Digital Realty (DLR); Host Hotels & Resorts (HST); Kimco Realty (KIM); Realty Income (O) |
 | [Michael A. Todman](https://execscout.org/brown-forman#michael-a-todman) | 4 | Brown-Forman (BF-B); Carrier Global (CARR); Mondelez International (MDLZ); Prudential Financial (PRU) |
 | [Nancy McKinstry](https://execscout.org/abbott-laboratories/people/nancy-mckinstry) | 4 | Abbott Laboratories (ABT); Accenture (ACN); Automatic Data Processing (ADP); Mondelez International (MDLZ) |
-| [Nelda J. Connors](https://execscout.org/carnival#nelda-j-connors) | 4 | Carnival (CCL); ConocoPhillips (COP); Otis Worldwide (OTIS); Zebra Technologies (ZBRA) |
+| [Nelda J. Connors](https://execscout.org/conocophillips/people/nelda-connors) | 4 | ConocoPhillips (COP); Carnival (CCL); Otis Worldwide (OTIS); Zebra Technologies (ZBRA) |
 | [Patricia F. Russo](https://execscout.org/merck/people/patricia-russo) | 4 | Merck (MRK); General Motors (GM); Hewlett Packard Enterprise (HPE); KKR & Co. (KKR) |
-| [Teri List](https://execscout.org/lululemon/people/teri-list) | 4 | Lululemon (LULU); Microsoft (MSFT); Visa (V); Danaher (DHR) |
+| [Teri L. List](https://execscout.org/danaher/people/teri-list) | 4 | Danaher Corporation (DHR); Lululemon (LULU); Microsoft (MSFT); Visa (V) |
 | [Abhijit Y. Talwalkar](https://execscout.org/lam-research/people/abhijit-talwalkar) | 3 | Lam Research (LRCX); AMD (AMD); TE Connectivity (TEL) |
 | [Alex Gorsky](https://execscout.org/ibm/people/alex-gorsky) | 3 | IBM (IBM); Apple (AAPL); JPMorgan Chase (JPM) |
 | [Alfred W. Zollar](https://execscout.org/ibm/people/alfred-zollar) | 3 | IBM (IBM); BNY Mellon (BNY); Nasdaq (NDAQ) |
@@ -39,10 +39,10 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | [Christopher J. Williams](https://execscout.org/union-pacific/people/christopher-williams) | 3 | Union Pacific (UNP); Ameriprise Financial (AMP); Clorox (CLX) |
 | [Cynthia J. Warner](https://execscout.org/chevron/people/cynthia-warner) | 3 | Chevron (CVX); Bloom Energy (BE); Sempra (SRE) |
 | [Cynthia Jamison](https://execscout.org/sunbelt-rentals/people/cynthia-jamison) | 3 | Sunbelt Rentals (SUNB); Darden Restaurants (DRI); International Flavors & Fragrances (IFF) |
-| [Daniel L. Comas](https://execscout.org/danaher#daniel-l-comas) | 3 | Danaher (DHR); Fortive (FTV); Veralto (VLTO) |
+| [Daniel L. Comas](https://execscout.org/danaher/people/daniel-comas) | 3 | Danaher Corporation (DHR); Fortive (FTV); Veralto (VLTO) |
 | [Darryl L. Wilson](https://execscout.org/nextera-energy/people/darryl-wilson) | 3 | NextEra Energy (NEE); Eaton (ETN); Solventum (SOLV) |
 | [David P. Abney](https://execscout.org/freeport-mcmoran#david-p-abney) | 3 | Freeport-McMoRan (FCX); Northrop Grumman (NOC); Target (TGT) |
-| [David T. Seaton](https://execscout.org/conocophillips#david-t-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
+| [David T. Seaton](https://execscout.org/conocophillips/people/david-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
 | [Dawn C. Willoughby](https://execscout.org/international-flavors-fragrances#dawn-c-willoughby) | 3 | International Flavors & Fragrances (IFF); TE Connectivity (TEL); The J.M. Smucker Company (SJM) |
 | [Debra A. Sandler](https://execscout.org/archer-daniels-midland#debra-a-sandler) | 3 | Archer Daniels Midland (ADM); Dollar General (DG); Keurig Dr Pepper (KDP) |
 | [Debra L. Reed-Klages](https://execscout.org/caterpillar/people/debra-reed-klages) | 3 | Caterpillar (CAT); Chevron (CVX); Lockheed Martin (LMT) |
@@ -68,7 +68,7 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | [Kim K. W. Rucker](https://execscout.org/ge-vernova/people/kim-rucker) | 3 | GE Vernova (GEV); HP (HPQ); Marathon Petroleum (MPC) |
 | [Kimberly A. Ross](https://execscout.org/cigna/people/kimberly-ross) | 3 | Cigna (CI); KKR & Co. (KKR); Northrop Grumman (NOC) |
 | [Kirk S. Hachigian](https://execscout.org/nextera-energy/people/kirk-hachigian) | 3 | NextEra Energy (NEE); L3Harris (LHX); Paccar (PCAR) |
-| [Lewis Chew](https://execscout.org/arista-networks/people/lewis-chew) | 3 | Arista Networks (ANET); Cadence Design Systems (CDNS); Intuitive Surgical (ISRG) |
+| [Lewis Chew](https://execscout.org/arista-networks/people/lewis-chew) | 3 | Arista Networks (ANET); Intuitive Surgical (ISRG); Cadence Design Systems (CDNS) |
 | [Linda P. Jojo](https://execscout.org/bunge-global#linda-jojo) | 3 | Bunge Global (BG); Exelon (EXC); Norwegian Cruise Line Holdings (NCLH) |
 | [Lionel L. Nowell III](https://execscout.org/bank-of-america/people/lionel-nowell) | 3 | Bank of America (BAC); Ecolab (ECL); Textron (TXT) |
 | [Louis V. Pinkham](https://execscout.org/allegion#louis-v-pinkham) | 3 | Allegion (ALLE); Jacobs Solutions (J); Pentair (PNR) |
@@ -86,11 +86,11 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | [Monica Lozano](https://execscout.org/apple/people/monica-lozano) | 3 | Apple (AAPL); Bank of America (BAC); Target (TGT) |
 | [Moshe N. Gavrielov](https://execscout.org/tsmc/people/moshe-gavrielov) | 3 | TSMC (TSM); Cadence Design Systems (CDNS); NXP Semiconductors (NXPI) |
 | [Nicholas K. Akins](https://execscout.org/ge-vernova/people/nicholas-akins) | 3 | GE Vernova (GEV); DTE Energy (DTE); Fifth Third Bancorp (FITB) |
-| [Pamela J. Craig](https://execscout.org/merck/people/pamela-craig) | 3 | Merck (MRK); Corning (GLW); Progressive (PGR) |
+| [Pamela J. Craig](https://execscout.org/merck/people/pamela-craig) | 3 | Merck (MRK); Progressive Corporation (PGR); Corning (GLW) |
 | [Patricia A. Watson](https://execscout.org/global-payments#patricia-a-watson) | 3 | Global Payments (GPN); Rockwell Automation (ROK); Southwest Airlines (LUV) |
 | [Paul C. Hilal](https://execscout.org/air-products#paul-c-hilal) | 3 | Air Products (APD); CSX (CSX); Dollar Tree (DLTR) |
 | [Paul J. Fribourg](https://execscout.org/international-flavors-fragrances#paul-j-fribourg) | 3 | International Flavors & Fragrances (IFF); Loews (L); The Estée Lauder Companies (EL) |
-| [Paula A. Price](https://execscout.org/accenture#paula-a-price) | 3 | Accenture (ACN); Bristol Myers Squibb (BMY); Mondelez International (MDLZ) |
+| [Paula A. Price](https://execscout.org/accenture/people/paula-price) | 3 | Accenture (ACN); Bristol Myers Squibb (BMY); Mondelez International (MDLZ) |
 | [Perry M. Traquina](https://execscout.org/morgan-stanley/people/perry-traquina) | 3 | Morgan Stanley (MS); Allstate (ALL); eBay (EBAY) |
 | [Peter A. Shimer](https://execscout.org/cisco/people/peter-shimer) | 3 | Cisco (CSCO); Korn Ferry (KFY); Synopsys (SNPS) |
 | [Peter B. Henry](https://execscout.org/analog-devices/people/peter-henry) | 3 | Analog Devices (ADI); Citigroup (C); Nike (NKE) |
@@ -125,7 +125,7 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | Caterpillar (CAT) | Morgan Stanley (MS) | 2 | Lynn J. Good, Rayford Wilkins, Jr. |
 | CBRE Group (CBRE) | Realty Income (O) | 2 | Gerardo I. Lopez, Reginald H. Gilyard |
 | CSX (CSX) | Ecolab (ECL) | 2 | Suzanne M. Vautrinot, John J. Zillmer |
-| Danaher (DHR) | Veralto (VLTO) | 2 | Daniel L. Comas, Linda Filler |
+| Danaher Corporation (DHR) | Veralto (VLTO) | 2 | Daniel L. Comas, Linda Filler |
 | DTE Energy (DTE) | Omnicom Group (OMC) | 2 | Valerie M. Williams, Cassandra Santos |
 | Elevance Health (ELV) | Solventum (SOLV) | 2 | Steven H. Collis, Susan D. DeVore |
 | Emerson Electric (EMR) | Texas Instruments (TXN) | 2 | Mark Blinn, Martin Craighead |

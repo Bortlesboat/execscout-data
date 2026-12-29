@@ -56,7 +56,7 @@ configs:
 
 **Primary-source-linked open datasets of public company executives, boards of directors, tenure, committee chairs, board interlocks, CEO compensation, say-on-pay votes, individual director elections, and CEO transitions.**
 
-Covers all **500 S&P 500 companies** plus **143 full global company dossiers** (**542 companies total**). Every record links directly to its underlying SEC filing (DEF 14A, Form 8-K, Form 10-K, 20-F, 6-K) or official issuer disclosure.
+Covers all **500 S&P 500 companies** plus **151 full global company dossiers** (**542 companies total**). Every record links directly to its underlying SEC filing (DEF 14A, Form 8-K, Form 10-K, 20-F, 6-K) or official issuer disclosure.
 
 - **Interactive web directory:** [https://execscout.org](https://execscout.org)
 - **Free read-only MCP server (no API key):** `https://execscout.org/mcp` ([setup guide](mcp/README.md))
@@ -74,10 +74,10 @@ Covers all **500 S&P 500 companies** plus **143 full global company dossiers** (
 | **S&P 500 say-on-pay (2026)** | **5** failed (<50%), **25** under 70%, median **93.3%** across 485 votes | [Say on pay](https://execscout.org/sp500/say-on-pay) | [CSV](data/sp500/say-on-pay.csv) · [JSON](data/sp500/say-on-pay.json) |
 | **S&P 500 director votes (2026)** | **3** under 50%, **24** under 70%, **76** under 80%, median **98.1%** across 4,786 nominees | [Director votes](https://execscout.org/sp500/director-votes) | [CSV](data/sp500/director-votes.csv) · [JSON](data/sp500/director-votes.json) |
 | **S&P 500 CEO pay** | Median **$18.3M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ | [CEO pay](https://execscout.org/sp500/ceo-pay) | [CSV](data/sp500/ceo-pay.csv) · [JSON](data/sp500/ceo-pay.json) |
-| **Board interlocks** | **775** multi-board directors (**115** on 3+ boards), **1,022** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
-| **Board committee chairs** | **1,420** key seats (417 Comp, 431 Audit, 311 Nom/Gov, 261 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
-| **Unified person ledgers** | **1,065** cross-company executive & multi-board records with boardroom co-service overlaps | [People ledgers](https://execscout.org/people) | [JSON index](data/people-index.json) |
-| **Full company dossiers & stints** | **143** companies, **2,473** people, **3,183** role stints, **655** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
+| **Board interlocks** | **771** multi-board directors (**115** on 3+ boards), **1,018** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
+| **Board committee chairs** | **1,415** key seats (415 Comp, 429 Audit, 312 Nom/Gov, 259 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
+| **Unified person ledgers** | **1,055** cross-company executive & multi-board records with boardroom co-service overlaps | [People ledgers](https://execscout.org/people) | [JSON index](data/people-index.json) |
+| **Full company dossiers & stints** | **151** companies, **2,607** people, **3,357** role stints, **685** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
 
 See [SCHEMA.md](SCHEMA.md) for the complete field-by-field data dictionary and [briefs/](briefs/) for readable Markdown tables.
 

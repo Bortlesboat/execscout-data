@@ -1,7 +1,7 @@
 # ExecScout — S&P 500 Leadership, Pay & Governance Brief
 
 Canonical site: https://execscout.org/ · MCP endpoint: https://execscout.org/mcp · Machine index: https://execscout.org/llms.txt · Data license: CC BY 4.0
-Coverage: 143 full company dossiers + 399 S&P 500 short pages (542 companies total). Checked 2026-12-28.
+Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies total). Checked 2026-12-28.
 
 ## Headline Numbers
 
@@ -9,7 +9,7 @@ Coverage: 143 full company dossiers + 399 S&P 500 short pages (542 companies tot
 - S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 485 votes (https://execscout.org/sp500/say-on-pay).
 - S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,786 nominees (https://execscout.org/sp500/director-votes).
 - S&P 500 CEO pay: median **$18.3M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
-- Board interlocks: **775** directors on 2+ boards (**115** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
+- Board interlocks: **771** directors on 2+ boards (**115** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
 
 ## Upcoming S&P 500 CEO Handovers (22)
 
@@ -143,9 +143,9 @@ Coverage: 143 full company dossiers + 399 S&P 500 short pages (542 companies tot
 | [Mary Hogan Preusse](https://execscout.org/digital-realty#mary-hogan-preusse) | 4 | Digital Realty (DLR); Host Hotels & Resorts (HST); Kimco Realty (KIM); Realty Income (O) |
 | [Michael A. Todman](https://execscout.org/brown-forman#michael-a-todman) | 4 | Brown-Forman (BF-B); Carrier Global (CARR); Mondelez International (MDLZ); Prudential Financial (PRU) |
 | [Nancy McKinstry](https://execscout.org/abbott-laboratories/people/nancy-mckinstry) | 4 | Abbott Laboratories (ABT); Accenture (ACN); Automatic Data Processing (ADP); Mondelez International (MDLZ) |
-| [Nelda J. Connors](https://execscout.org/carnival#nelda-j-connors) | 4 | Carnival (CCL); ConocoPhillips (COP); Otis Worldwide (OTIS); Zebra Technologies (ZBRA) |
+| [Nelda J. Connors](https://execscout.org/conocophillips/people/nelda-connors) | 4 | ConocoPhillips (COP); Carnival (CCL); Otis Worldwide (OTIS); Zebra Technologies (ZBRA) |
 | [Patricia F. Russo](https://execscout.org/merck/people/patricia-russo) | 4 | Merck (MRK); General Motors (GM); Hewlett Packard Enterprise (HPE); KKR & Co. (KKR) |
-| [Teri List](https://execscout.org/lululemon/people/teri-list) | 4 | Lululemon (LULU); Microsoft (MSFT); Visa (V); Danaher (DHR) |
+| [Teri L. List](https://execscout.org/danaher/people/teri-list) | 4 | Danaher Corporation (DHR); Lululemon (LULU); Microsoft (MSFT); Visa (V) |
 | [Abhijit Y. Talwalkar](https://execscout.org/lam-research/people/abhijit-talwalkar) | 3 | Lam Research (LRCX); AMD (AMD); TE Connectivity (TEL) |
 | [Alex Gorsky](https://execscout.org/ibm/people/alex-gorsky) | 3 | IBM (IBM); Apple (AAPL); JPMorgan Chase (JPM) |
 | [Alfred W. Zollar](https://execscout.org/ibm/people/alfred-zollar) | 3 | IBM (IBM); BNY Mellon (BNY); Nasdaq (NDAQ) |
@@ -163,10 +163,10 @@ Coverage: 143 full company dossiers + 399 S&P 500 short pages (542 companies tot
 | [Christopher J. Williams](https://execscout.org/union-pacific/people/christopher-williams) | 3 | Union Pacific (UNP); Ameriprise Financial (AMP); Clorox (CLX) |
 | [Cynthia J. Warner](https://execscout.org/chevron/people/cynthia-warner) | 3 | Chevron (CVX); Bloom Energy (BE); Sempra (SRE) |
 | [Cynthia Jamison](https://execscout.org/sunbelt-rentals/people/cynthia-jamison) | 3 | Sunbelt Rentals (SUNB); Darden Restaurants (DRI); International Flavors & Fragrances (IFF) |
-| [Daniel L. Comas](https://execscout.org/danaher#daniel-l-comas) | 3 | Danaher (DHR); Fortive (FTV); Veralto (VLTO) |
+| [Daniel L. Comas](https://execscout.org/danaher/people/daniel-comas) | 3 | Danaher Corporation (DHR); Fortive (FTV); Veralto (VLTO) |
 | [Darryl L. Wilson](https://execscout.org/nextera-energy/people/darryl-wilson) | 3 | NextEra Energy (NEE); Eaton (ETN); Solventum (SOLV) |
 | [David P. Abney](https://execscout.org/freeport-mcmoran#david-p-abney) | 3 | Freeport-McMoRan (FCX); Northrop Grumman (NOC); Target (TGT) |
-| [David T. Seaton](https://execscout.org/conocophillips#david-t-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
+| [David T. Seaton](https://execscout.org/conocophillips/people/david-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
 | [Dawn C. Willoughby](https://execscout.org/international-flavors-fragrances#dawn-c-willoughby) | 3 | International Flavors & Fragrances (IFF); TE Connectivity (TEL); The J.M. Smucker Company (SJM) |
 | [Debra A. Sandler](https://execscout.org/archer-daniels-midland#debra-a-sandler) | 3 | Archer Daniels Midland (ADM); Dollar General (DG); Keurig Dr Pepper (KDP) |
 | [Debra L. Reed-Klages](https://execscout.org/caterpillar/people/debra-reed-klages) | 3 | Caterpillar (CAT); Chevron (CVX); Lockheed Martin (LMT) |

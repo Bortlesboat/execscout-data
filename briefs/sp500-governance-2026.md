@@ -2,7 +2,7 @@
 
 - Canonical URL: https://execscout.org/reports/sp500-governance-2026
 - Edition checked: 2026-12-28
-- Coverage: 542 public companies (all S&P 500 + 143 full global dossiers)
+- Coverage: 542 public companies (all S&P 500 + 151 full global dossiers)
 
 ## Headline Benchmarks
 
@@ -10,8 +10,8 @@
 - **Say-on-pay (2026):** 5 failed (<50%), 25 under 70%, median 93.3% across 485 votes
 - **Director elections (2026):** 3 under 50%, 24 under 70%, 76 under 80%, median 98.1% across 4786 nominees
 - **CEO transitions (2026–2027):** 61 in effect, 22 announced (9 in January 2027), 16 outside hires
-- **Board structure & interlocks:** Median board size 11, median director age 64, 775 multi-board directors (115 on 3+, 14 on 4+), 1022 shared boardroom pairs
-- **Executive org structures (142 full dossiers):** 42 functional, 73 divisional, 27 hybrid · 37 with a named COO, 105 without
+- **Board structure & interlocks:** Median board size 11, median director age 64, 771 multi-board directors (115 on 3+, 14 on 4+), 1018 shared boardroom pairs
+- **Executive org structures (150 full dossiers):** 44 functional, 79 divisional, 27 hybrid · 40 with a named COO, 110 without
 
 ## Failed 2026 Say-on-Pay Votes (<50%)
 
@@ -36,6 +36,6 @@
 - **Mary Hogan Preusse** (4 seats): Digital Realty, Host Hotels & Resorts, Kimco Realty, Realty Income — https://execscout.org/people/mary-hogan-preusse
 - **Michael A. Todman** (4 seats): Brown-Forman, Carrier Global, Mondelez International, Prudential Financial — https://execscout.org/people/michael-a-todman
 - **Nancy McKinstry** (4 seats): Abbott Laboratories, Accenture, Automatic Data Processing, Mondelez International — https://execscout.org/people/nancy-mckinstry
-- **Nelda J. Connors** (4 seats): Carnival, ConocoPhillips, Otis Worldwide, Zebra Technologies — https://execscout.org/people/nelda-j-connors
+- **Nelda J. Connors** (4 seats): ConocoPhillips, Carnival, Otis Worldwide, Zebra Technologies — https://execscout.org/people/nelda-connors
 - **Patricia F. Russo** (4 seats): Merck, General Motors, Hewlett Packard Enterprise, KKR & Co. — https://execscout.org/people/patricia-russo
-- **Teri List** (4 seats): Lululemon, Microsoft, Visa, Danaher — https://execscout.org/people/teri-list
+- **Teri L. List** (4 seats): Danaher Corporation, Lululemon, Microsoft, Visa — https://execscout.org/people/teri-list

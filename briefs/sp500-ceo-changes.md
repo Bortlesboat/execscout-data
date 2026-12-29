@@ -48,7 +48,7 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | Hormel Foods (HRL) | John F. Ghingo | Jeffrey M. Ettinger | inside | 2026-10-26 | Director | [Filing](https://www.sec.gov/Archives/edgar/data/48465/000004846526000047/hrl-20260727.htm) |
 | Skydance (SKYD) | Ynon Kreiz | — | outside | 2026-10-05 | — | [Filing](https://www.sec.gov/Archives/edgar/data/2041610/000110465926112829/tm2626659d2_8k.htm) |
 | Tyson Foods (TSN) | Jeffrey K. Schomburger | Donnie King | board | 2026-10-04 | Director | [Filing](https://www.sec.gov/Archives/edgar/data/100493/000010049326000026/tsn-20260528.htm) |
-| Danaher (DHR) | Julie Sawyer Montgomery | Rainer M. Blair | inside | 2026-10-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm) |
+| Danaher Corporation (DHR) | Julie Sawyer Montgomery | Rainer M. Blair | inside | 2026-10-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm) |
 | Domino's (DPZ) | Joseph H. Jordan | Russell J. Weiner | inside | 2026-10-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1286681/000119312526277510/d50178d8k.htm) |
 | Lululemon (LULU) | Heidi O'Neill | Meghan Frank and André Maestrini | outside | 2026-09-08 | — | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000070/lulu-20260421.htm) |
 | Apple (AAPL) | John Ternus | Tim Cook | inside | 2026-09-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm) |

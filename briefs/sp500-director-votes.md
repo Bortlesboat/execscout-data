@@ -40,7 +40,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Verisign (VRSN) | Matthew J. Desch | 72.7% | 55,667,984 | 20,863,958 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/1014473/000101447326000023/vrsn-20260521.htm) |
 | Welltower (WELL) | Johnese M. Spisso | 73.4% | 465,929,347 | 169,190,898 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/766704/000119312526237176/d113025d8k.htm) |
 | Veeva Systems (VEEV) | Gordon Ritter | 73.6% | 97,109,062 | 34,885,018 | 2026-06-17 | [Filing](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000029/veev-20260617.htm) |
-| Danaher (DHR) | A. Shane Sanders | 73.8% | 439,300,748 | 155,803,065 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
+| Danaher Corporation (DHR) | A. Shane Sanders | 73.8% | 439,300,748 | 155,803,065 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
 | Goldman Sachs (GS) | Kimberley Harris | 73.9% | 160,999,482 | 56,946,945 | 2026-04-29 | [Filing](https://www.sec.gov/Archives/edgar/data/886982/000119312526199988/gs-20260429.htm) |
 | Broadcom (AVGO) | Harry L. You | 74.0% | 2,713,064,484 | 954,686,330 | 2026-04-20 | [Filing](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000039/avgo-20260420.htm) |
 | Corpay (CPAY) | Thomas M. Hagerty | 74.3% | 43,082,703 | 14,907,926 | 2026-05-07 | [Filing](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
@@ -66,7 +66,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | ServiceNow (NOW) | Eric S. Yuan | 77.4% | 593,805,007 | 173,762,939 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000065/now-20260521.htm) |
 | Williams-Sonoma (WSM) | William Ready | 77.5% | 78,538,330 | 22,859,139 | 2026-06-18 | [Filing](https://www.sec.gov/Archives/edgar/data/719955/000071995526000164/wsm-20260618.htm) |
 | First Solar (FSLR) | Paul H. Stebbins | 77.7% | 61,656,306 | 17,745,590 | 2026-05-13 | [Filing](https://www.sec.gov/Archives/edgar/data/1274494/000127449426000138/fslr-20260513.htm) |
-| Danaher (DHR) | Teri List | 77.7% | 462,346,887 | 132,804,946 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
+| Danaher Corporation (DHR) | Teri List | 77.7% | 462,346,887 | 132,804,946 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
 | Fox (FOX) | Paul D. Ryan | 78.2% | 154,853,320 | 43,152,572 | 2026-11-04 | [Filing](https://www.sec.gov/Archives/edgar/data/1754301/000119312526447183/d85875d8k.htm) |
 | Expedia Group (EXPE) | Craig Jacobson | 78.2% | 116,582,254 | 32,421,325 | 2026-06-17 | [Filing](https://www.sec.gov/Archives/edgar/data/1324424/000132442426000042/expe-20260617.htm) |
 | Arista Networks (ANET) | Lewis Chew | 78.3% | 810,796,786 | 225,130,281 | 2026-05-29 | [Filing](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
@@ -80,7 +80,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Regeneron Pharmaceuticals (REGN) | Craig B. Thompson | 79.3% | 81,933,651 | 21,378,567 | 2026-06-12 | [Filing](https://www.sec.gov/Archives/edgar/data/872589/000110465926075127/tm2618117d1_8k.htm) |
 | Visa (V) | William Ready | 79.5% | 1,033,666,299 | 266,121,697 | 2026-01-27 | [Filing](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000029/v-20260127.htm) |
 | Uber (UBER) | Nikesh Arora | 79.7% | 1,205,210,055 | 307,126,841 | 2026-05-04 | [Filing](https://www.sec.gov/Archives/edgar/data/1543151/000155278126000314/e26243_uber-8k.htm) |
-| Danaher (DHR) | Raymond C. Stevens | 79.7% | 474,476,236 | 120,672,805 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
+| Danaher Corporation (DHR) | Raymond C. Stevens | 79.7% | 474,476,236 | 120,672,805 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
 | TKO Group Holdings (TKO) | Dwayne Johnson | 79.8% | 142,813,504 | 36,067,667 | 2026-06-10 | [Filing](https://www.sec.gov/Archives/edgar/data/1973266/000119312526269552/d80456d8k.htm) |
 | Oracle (ORCL) | Bruce R. Chizen | 79.9% | 1,880,415,308 | 473,352,530 | 2026-11-18 | [Filing](https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm) |
 | Veeva Systems (VEEV) | Mark Carges | 80.0% | 105,521,497 | 26,462,379 | 2026-06-17 | [Filing](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000029/veev-20260617.htm) |
@@ -96,7 +96,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Solventum (SOLV) | Bernard A. Harris Jr. | 81.0% | 115,208,575 | 26,957,258 | 2026-05-15 | [Filing](https://www.sec.gov/Archives/edgar/data/1964738/000196473826000027/solv-20260515.htm) |
 | Charles River Laboratories (CRL) | Abraham Ceesay | 81.2% | 35,798,426 | 8,288,770 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/1100682/000095010326007060/dp246529_8k.htm) |
 | American Express (AXP) | Thomas J. Baltimore | 81.3% | 448,760,573 | 103,113,243 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/4962/000000496226000231/axp-20260505.htm) |
-| Danaher (DHR) | Linda Filler | 81.4% | 484,585,744 | 110,431,359 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
+| Danaher Corporation (DHR) | Linda Filler | 81.4% | 484,585,744 | 110,431,359 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm) |
 | Kimco Realty (KIM) | Mary Hogan Preusse | 81.7% | 485,872,806 | 108,838,371 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/879101/000114036126022535/ef20074193_8k.htm) |
 | News Corp (NWS) | José María Aznar | 81.8% | 118,304,666 | 26,402,736 | 2026-11-05 | [Filing](https://www.sec.gov/Archives/edgar/data/1564708/000156470826000254/nws-20261105.htm) |
 | Ford Motor Company (F) | William E. Kennard | 81.8% | 4,106,188,982 | 911,533,499 | 2026-05-14 | [Filing](https://www.sec.gov/Archives/edgar/data/37996/000003799626000090/f-20260514.htm) |
