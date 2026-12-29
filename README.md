@@ -50,19 +50,33 @@ configs:
 # ExecScout Open Data
 
 [![Live Site](https://img.shields.io/badge/Live_Directory-execscout.org-111827)](https://execscout.org)
-[![MCP Server](https://img.shields.io/badge/MCP_Server-execscout.org%2Fmcp-2563eb)](https://execscout.org/data#mcp)
+[![Daily Atom Feed](https://img.shields.io/badge/Daily_Feed-Atom_1.0-d97706)](https://execscout.org/feeds/daily.atom)
+[![MCP Server](https://img.shields.io/badge/MCP_Server-11_Tools_(No_Key)-2563eb)](https://execscout.org/data#mcp)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](LICENSE)
 [![Validate Data](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml)
 
-**Primary-source-linked open datasets of public company executives, boards of directors, tenure, committee chairs, board interlocks, CEO compensation, say-on-pay votes, individual director elections, and CEO transitions.**
+**Primary-source-linked open datasets, daily SEC filing wire, and free MCP server covering executives, boards of directors, tenure, committee chairs, board interlocks, CEO compensation, say-on-pay votes, individual director elections, and CEO transitions across 542 public companies (100% of the S&P 500 + 161 full global dossiers).**
 
-Covers all **500 S&P 500 companies** plus **161 full global company dossiers** (**542 companies total**). Every record links directly to its underlying SEC filing (DEF 14A, Form 8-K, Form 10-K, 20-F, 6-K) or official issuer disclosure.
+<p align="center">
+  <a href="https://execscout.org">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/daily-brief-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/daily-brief-light.png">
+      <img src="assets/daily-brief-light.png" alt="ExecScout Daily Brief — live SEC filing wire, CEO handover countdown and shareholder revolts" width="100%">
+    </picture>
+  </a>
+</p>
 
-- **Interactive web directory:** [https://execscout.org](https://execscout.org)
+- **Daily SEC filing brief:** [https://execscout.org](https://execscout.org) · **Atom 1.0 RSS feed:** [`https://execscout.org/feeds/daily.atom`](https://execscout.org/feeds/daily.atom) · **JSON:** [`data/daily-brief.json`](data/daily-brief.json)
 - **Free read-only MCP server (no API key):** `https://execscout.org/mcp` ([setup guide](mcp/README.md))
-- **Live CORS-open JSON & CSV API:** [https://execscout.org/data](https://execscout.org/data)
-- **Agent-ready Markdown index:** [https://execscout.org/llms.txt](https://execscout.org/llms.txt) · [https://execscout.org/llms-full.txt](https://execscout.org/llms-full.txt)
-- **Edition checked:** `2026-12-28`
+- **Live CORS-open JSON & CSV API:** [https://execscout.org/data](https://execscout.org/data) · **Markdown index:** [`llms.txt`](https://execscout.org/llms.txt) · [`llms-full.txt`](https://execscout.org/llms-full.txt)
+- **Edition checked:** `2026-12-28` (automated weekday SEC scan & deploy at 06:45 ET)
+
+### Live Highlights (2026-12-28)
+
+- **Imminent CEO handovers:** **10** S&P 500 CEO transitions taking office in the next 14 days (`ALGN` 12-31, `DG` 01-01, `EXR` 01-01, `GD` 01-01, `GIS` 01-01, `STLD` 01-01, +4 more) — [full January 2027 brief](https://execscout.org/reports/january-2027-ceo-handovers).
+- **Lowest 2026 shareholder support:** `JBL` John C. Plant (**16.0%**) · `WELL` Say-on-pay (**18.9%**) · `MTN` M. Ashton Hudson (**25.2%**).
+- **Every record links directly to its primary SEC filing** (DEF 14A, Form 8-K, Form 10-K, Form 4, 20-F, 6-K) — zero paywalls, zero API keys, CC BY 4.0.
 
 ---
 
@@ -70,6 +84,7 @@ Covers all **500 S&P 500 companies** plus **161 full global company dossiers** (
 
 | Benchmark | Headline Figure | Interactive Hub | Raw Files |
 | --- | --- | --- | --- |
+| **Daily SEC filing brief** | **110** curated moves, board exits, revolts & Form 4 buys | [Daily Brief](https://execscout.org/) · [Atom feed](https://execscout.org/feeds/daily.atom) | [JSON](data/daily-brief.json) · [Atom](feeds/daily.atom) |
 | **S&P 500 CEO changes (2026–2027)** | **61** in effect, **22** announced (**9** in Jan 2027) | [CEO changes](https://execscout.org/sp500/ceo-changes) · [Jan 2027 brief](https://execscout.org/reports/january-2027-ceo-handovers) | [CSV](data/sp500/ceo-changes.csv) · [JSON](data/sp500/ceo-changes.json) |
 | **S&P 500 say-on-pay (2026)** | **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes | [Say on pay](https://execscout.org/sp500/say-on-pay) | [CSV](data/sp500/say-on-pay.csv) · [JSON](data/sp500/say-on-pay.json) |
 | **S&P 500 director votes (2026)** | **3** under 50%, **24** under 70%, **76** under 80%, median **98.1%** across 4,809 nominees | [Director votes](https://execscout.org/sp500/director-votes) | [CSV](data/sp500/director-votes.csv) · [JSON](data/sp500/director-votes.json) |
@@ -99,7 +114,7 @@ print("Failed director votes (<50%):")
 print(votes[votes["support"] < 50][["company", "ticker", "director", "support", "filing"]])
 ```
 
-More scripts in [examples/python_quickstart.py](examples/python_quickstart.py) and [examples/duckdb_queries.sql](examples/duckdb_queries.sql).
+More examples: [Jupyter notebook](examples/sp500_governance_explorer.ipynb) (renders directly on GitHub), [examples/python_quickstart.py](examples/python_quickstart.py), [examples/mcp_python.py](examples/mcp_python.py), and [examples/duckdb_queries.sql](examples/duckdb_queries.sql).
 
 ### 2. DuckDB SQL (query live CSVs with zero downloads)
 
@@ -110,9 +125,19 @@ WHERE effective LIKE '2027-01%'
 ORDER BY effective, company;
 ```
 
-### 3. Connect AI Agents via MCP (Claude, ChatGPT, Cursor)
+### 3. Connect AI Agents via MCP (Claude Code, Codex, Cursor, VS Code, Claude Desktop)
 
 ExecScout runs a free, stateless, read-only Streamable HTTP **Model Context Protocol** server at `https://execscout.org/mcp` with **11 tools** — no API key required:
+
+```bash
+# Claude Code (1 command)
+claude mcp add --transport http execscout https://execscout.org/mcp
+
+# Codex CLI (1 command)
+codex mcp add execscout --url https://execscout.org/mcp
+```
+
+**Cursor / Claude Desktop / Windsurf / VS Code (`mcp.json`):**
 
 ```json
 {
@@ -138,7 +163,7 @@ ExecScout runs a free, stateless, read-only Streamable HTTP **Model Context Prot
 | `get_sec_filings` | Search 28,000+ quoted SEC filing passages across 530 companies covering role changes, scheduled transitions, board service, leadership, and career history, each linked to the original EDGAR filing. |
 | `get_daily_brief` | Get the latest daily SEC filing wire (CEO transitions, executive moves, board appointments/exits, shareholder vote revolts, open-market Form 4 buys, governance watch events), imminent CEO handover countdowns, and lowest 2026 shareholder votes. |
 
-See [mcp/README.md](mcp/README.md) for Claude Desktop, Claude Code, Cursor, and curl examples, or run `node examples/mcp_client.mjs`.
+See [mcp/README.md](mcp/README.md) for full client setup and curl examples, or run `node examples/mcp_client.mjs` / `python examples/mcp_python.py`.
 
 ---
 

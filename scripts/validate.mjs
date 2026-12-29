@@ -32,10 +32,14 @@ for (const [jsonPath, csvPath, minRows] of checks) {
   console.log(`OK  ${jsonPath} (${j.records.length} records) + ${csvPath}`);
 }
 
-for (const jsonPath of ['data/companies.json', 'data/persons.json', 'data/role-stints.json', 'data/roster-events.json', 'data/people-index.json']) {
+for (const jsonPath of ['data/companies.json', 'data/persons.json', 'data/role-stints.json', 'data/roster-events.json', 'data/people-index.json', 'data/daily-brief.json']) {
   const j = await readJson(jsonPath);
   assert.equal(j.schemaVersion, 1, jsonPath);
   assert.ok(Array.isArray(j.records) && j.records.length > 0, jsonPath);
   console.log(`OK  ${jsonPath} (${j.records.length} records)`);
 }
+const atom = await readFile(new URL('feeds/daily.atom', root), 'utf8');
+assert.match(atom, /^<\?xml version="1\.0" encoding="utf-8"\?>/);
+assert.match(atom, /<entry>/);
+console.log('OK  feeds/daily.atom');
 console.log('All ExecScout Open Data checks passed.');
