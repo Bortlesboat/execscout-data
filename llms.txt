@@ -1,0 +1,84 @@
+# ExecScout
+
+> Sourced directory of executives, boards, compensation, shareholder votes and leadership changes covering all 500 S&P 500 companies and 143 full company dossiers (542 companies in total). Every record cites its primary SEC filing or company disclosure.
+
+Latest filing check: 2026-12-28. All `/api/v1/` JSON and CSV endpoints, the `/mcp` Model Context Protocol server, and Markdown mirrors are public, free, CORS-enabled (`Access-Control-Allow-Origin: *`) and require no API key.
+
+## Key Pages
+
+- [S&P 500 CEO changes (2026)](https://execscout.org/sp500/ceo-changes): 61 in effect and 22 announced (83 total across 78 companies, checked 2026-12-28).
+- [S&P 500 say on pay (2026)](https://execscout.org/sp500/say-on-pay): 485 advisory pay votes (5 failed under 50%, 25 under 70%, median 93.3%).
+- [S&P 500 director votes (2026)](https://execscout.org/sp500/director-votes): 4,786 director election tallies across 491 companies (3 under 50%, 24 under 70%, median 98.1%).
+- [S&P 500 CEO pay](https://execscout.org/sp500/ceo-pay): 554 CEO pay records across 497 companies (median $18.3M, median pay ratio 204:1).
+- [All companies](https://execscout.org/companies): Directory of all 542 covered issuers (143 full records and 399 S&P 500 short records).
+- [Board history](https://execscout.org/boards) covers 542 companies. Use /boards?year=2010 to find dated evidence by year. Director filings document service in a given year. Election tables may cover only part of the board. Gaps do not establish a departure.
+- [Board interlocks](https://execscout.org/boards/interlocks): 775 multi-board directors (115 on 3+ boards) and 1,022 interlocked company pairs across 542 companies.
+- [Board committee chairs](https://execscout.org/boards/chairs): 443 audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and vote support.
+- [Unified person ledgers](https://execscout.org/people): 1,065 cross-company executive and multi-board director ledgers with boardroom co-service overlaps.
+- [January 2027 S&P 500 CEO handovers](https://execscout.org/reports/january-2027-ceo-handovers): Dated brief of all S&P 500 chief executive transitions scheduled for January 2027 with SEC Form 8-K links.
+- [CEOs](https://execscout.org/roles/ceo): Chief executive tenure, age and whether each company promoted or hired its CEO.
+- [CFOs](https://execscout.org/roles/cfo): Chief financial officer tenure, previous employers and appointments.
+- [Leadership wire](https://execscout.org/wire): Reviewed leadership moves, director election signals and Form 4 purchases.
+- [Governance watch](https://execscout.org/governance): Active and resolved board contests, proxy disclosures and filing events.
+- [Compare companies](https://execscout.org/compare): Compare executives in the same position, management and board membership.
+- [Data and feeds](https://execscout.org/data): Public JSON/CSV dataset index, MCP server and per-company Atom feeds.
+
+## MCP Server (Model Context Protocol)
+
+- Endpoint: `https://execscout.org/mcp` (Streamable HTTP JSON-RPC 2.0, read-only, no API key required; discovery metadata at `https://execscout.org/.well-known/mcp.json`).
+- `search_execscout`: Search all 542 covered public companies (143 full dossiers and 399 S&P 500 short records) and 7,500+ executives and directors by name, ticker, or company.
+- `get_company`: Get a public company’s executives, board of directors, tenure, committees, compensation, recent leadership changes, and primary SEC filing links. Works for all 542 covered companies (full dossiers and S&P 500 short pages).
+- `get_person`: Look up an executive or board director across all covered companies, unifying multi-company roles, board seats, committees, career history, education, compensation, shareholder votes, and SEC filing URLs.
+- `get_board_votes`: Query 2026 S&P 500 director election tallies (4,786 nominees) and say-on-pay votes (485 companies), plus multi-year director election history for full-dossier companies. Every result links to its SEC filing.
+- `list_ceo_changes`: Query S&P 500 CEO handovers in effect or announced (2026–2027), including upcoming transitions, internal vs external hires, outgoing CEO board roles, and SEC Form 8-K links.
+- `rank_ceo_pay`: Query and rank S&P 500 CEO total compensation, CEO-to-median-employee pay ratios, 5-year shareholder return, and say-on-pay support from SEC proxy statements.
+- `find_board_interlocks`: Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all 542 covered issuers.
+- `list_committee_chairs`: Query Audit Chairs, Compensation Chairs, Nominating & Governance Chairs, and Lead Independent Directors across covered boards with board tenure and shareholder vote support.
+- `get_leadership_wire`: Query reviewed leadership moves, director election dissent signals, and Form 4 open-market insider purchases with SEC filing links.
+- `get_sec_filings`: Search 28,000+ quoted SEC filing passages across 530 companies covering role changes, scheduled transitions, board service, leadership, and career history, each linked to the original EDGAR filing.
+
+## Markdown Endpoints
+
+- [Complete executive brief (Markdown)](https://execscout.org/llms-full.txt): Summary tables for upcoming CEO changes, failed say-on-pay votes, lowest director votes, highest-paid CEOs and board interlocks.
+- Send `Accept: text/markdown` (or append `.md`) on `/sp500/ceo-changes`, `/sp500/say-on-pay`, `/sp500/director-votes`, `/sp500/ceo-pay`, `/boards/interlocks`, `/boards/chairs` and `/reports/january-2027-ceo-handovers` for compact citation-linked Markdown.
+
+## API Endpoints (/api/v1/)
+
+- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 15 datasets (143 full records).
+- [Companies and sources (JSON)](https://execscout.org/api/v1/companies.json): 143 records — Issuer IDs, listings, verification dates and the source register for each dossier.
+- [People (JSON)](https://execscout.org/api/v1/persons.json): 2,473 records — Person identities and the company rosters where they appear.
+- [Role stints (JSON)](https://execscout.org/api/v1/role-stints.json): 3,183 records — Disclosed titles, positions, entry paths and service dates.
+- [Roster events (JSON)](https://execscout.org/api/v1/roster-events.json): 655 records — Leadership changes with announcement dates, effective dates and evidence.
+- [Ownership snapshots (JSON)](https://execscout.org/api/v1/ownership-snapshots.json): 1,913 records — Reported holdings with their disclosure dates and units.
+- [Governance disclosures (JSON)](https://execscout.org/api/v1/governance.json): 143 records — Board policies, ballots, meeting votes and filing events grouped by issuer.
+- [Leadership wire (JSON)](https://execscout.org/api/v1/leadership-wire.json): 279 records — Reviewed moves, director election signals and Form 4 purchases with filing evidence.
+- [S&P 500 CEO changes (JSON)](https://execscout.org/api/v1/sp500/ceo-changes.json): 83 records — Every chief executive change in effect or announced this year: who left, who took over, where from and when, with the filing.
+- [S&P 500 CEO changes (CSV)](https://execscout.org/api/v1/sp500/ceo-changes.csv): 83 records — RFC 4180 CSV with UTF-8 BOM.
+- [S&P 500 say-on-pay votes (JSON)](https://execscout.org/api/v1/sp500/say-on-pay.json): 485 records — Advisory votes on executive pay: this year’s support and last year’s, the votes cast and the filing.
+- [S&P 500 say-on-pay votes (CSV)](https://execscout.org/api/v1/sp500/say-on-pay.csv): 485 records — RFC 4180 CSV with UTF-8 BOM.
+- [S&P 500 director votes (JSON)](https://execscout.org/api/v1/sp500/director-votes.json): 4,786 records — Votes for, against and withheld for each nominee in this year’s director elections, with the filing.
+- [S&P 500 director votes (CSV)](https://execscout.org/api/v1/sp500/director-votes.csv): 4,786 records — RFC 4180 CSV with UTF-8 BOM.
+- [S&P 500 CEO pay (JSON)](https://execscout.org/api/v1/sp500/ceo-pay.json): 554 records — Total pay in the latest fiscal year, the pay ratio, median employee pay, shareholder return and the pay vote.
+- [S&P 500 CEO pay (CSV)](https://execscout.org/api/v1/sp500/ceo-pay.csv): 554 records — RFC 4180 CSV with UTF-8 BOM.
+- [S&P 500 executives and boards (JSON)](https://execscout.org/api/v1/sp500/companies.json): 399 records — The members without a full record: named executives with total pay, directors with age, first year and election support. Each record names its company’s file.
+- [Board interlocks (JSON)](https://execscout.org/api/v1/interlocks.json): 775 records — Directors serving on two or more covered boards and pairs of companies sharing directors across all covered issuers.
+- [Board interlocks (CSV)](https://execscout.org/api/v1/interlocks.csv): 775 records — RFC 4180 CSV with UTF-8 BOM.
+- [Board committee chairs (JSON)](https://execscout.org/api/v1/committee-chairs.json): 443 records — Audit chairs, compensation chairs, nominating & governance chairs and lead independent directors with tenure and election support.
+- [Board committee chairs (CSV)](https://execscout.org/api/v1/committee-chairs.csv): 443 records — RFC 4180 CSV with UTF-8 BOM.
+- [Unified person ledgers (JSON)](https://execscout.org/api/v1/people-index.json): 1,065 records — Cross-company career, board tenure, election history, compensation and boardroom co-service records for multi-board directors and S&P 500 CEOs.
+- [Governance watch (JSON)](https://execscout.org/api/v1/governance-watch.json): Active and resolved governance matters and board contests.
+- [Per-company Atom feeds](https://execscout.org/api/v1/companies.json): 143 Atom feeds at `https://execscout.org/feeds/{company-id}.atom`.
+
+## URL Structure
+
+- Company page: `https://execscout.org/{company-id}` and `https://execscout.org/{company-id}/board/history` (full records also publish `/management`, `/board`, `/ownership`, `/alumni` and `/people/{person-id}`).
+- Short company record JSON: `https://execscout.org/api/v1/sp500/companies/{company-id}.json`.
+- Sitemap: `https://execscout.org/sitemap.xml`.
+
+## Citation Guidance
+
+- Cite ExecScout with the canonical page or `/api/v1/` URL and include the underlying primary filing URL (`filing` or `sources[].url` in the dataset record).
+- On a full company board page, cite the meeting date, the result for the named director and the linked filing. These are shareholder votes on directors. They do not describe individual votes cast inside board meetings.
+- On the board roster, “Since” means the current term. Tenure adds the recorded terms and excludes time away. “By” dates establish service on that date only. Historical rosters can be incomplete.
+- Preserve each record's observation dates (`checked`, `verifiedOn`, `fiscalYearEnd`, `announced`, `effective`).
+- Treat a missing field as unknown. The original filing may contain information that the directory has yet to record.

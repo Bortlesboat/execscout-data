@@ -1,0 +1,17 @@
+name: Request a dataset, metric, or MCP tool
+description: Suggest a new corporate governance dataset, S&P 500 tracker, or MCP tool capability.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What question are you trying to answer?
+      description: Describe the analyst, investor, researcher, or agent workflow.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Where is this disclosed in public filings?
+      placeholder: "e.g., Form DEF 14A, Form 8-K Item 5.02, Form 4..."

@@ -1,0 +1,36 @@
+name: Report a filing correction
+description: Flag a discrepancy between ExecScout and a primary SEC filing or official company report.
+title: "[Correction] "
+labels: ["data-correction"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company & Ticker
+      placeholder: "e.g., Broadcom (AVGO)"
+    validations:
+      required: true
+  - type: input
+    id: person
+    attributes:
+      label: Executive or Director (if applicable)
+      placeholder: "e.g., Harry L. You"
+  - type: input
+    id: url
+    attributes:
+      label: ExecScout URL
+      placeholder: "https://execscout.org/..."
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: State the current value and the corrected value clearly.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary SEC filing or official disclosure URL
+      placeholder: "https://www.sec.gov/Archives/edgar/..."
+    validations:
+      required: true

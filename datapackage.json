@@ -1,0 +1,71 @@
+{
+  "profile": "tabular-data-package",
+  "name": "execscout-open-data",
+  "title": "ExecScout — Public Company Executives, Boards, Pay & Shareholder Votes",
+  "description": "SEC-filing-sourced datasets covering all 500 S&P 500 companies and 143 full company dossiers (542 issuers total).",
+  "homepage": "https://execscout.org",
+  "version": "2026-12-28",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. SEC EDGAR & Issuer Disclosures",
+      "path": "https://www.sec.gov/edgar/searchedgar/companysearch"
+    }
+  ],
+  "resources": [
+    {
+      "name": "sp500-ceo-changes",
+      "path": "data/sp500/ceo-changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 CEO Changes (2026–2027)"
+    },
+    {
+      "name": "sp500-say-on-pay",
+      "path": "data/sp500/say-on-pay.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 Say-on-Pay Votes (2026)"
+    },
+    {
+      "name": "sp500-director-votes",
+      "path": "data/sp500/director-votes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 Director Election Votes (2026)"
+    },
+    {
+      "name": "sp500-ceo-pay",
+      "path": "data/sp500/ceo-pay.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 CEO Compensation"
+    },
+    {
+      "name": "board-interlocks",
+      "path": "data/interlocks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Public Company Board Interlocks"
+    },
+    {
+      "name": "committee-chairs",
+      "path": "data/committee-chairs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Board Committee Chairs & Lead Directors"
+    }
+  ]
+}

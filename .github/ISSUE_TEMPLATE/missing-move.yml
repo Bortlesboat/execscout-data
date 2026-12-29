@@ -1,0 +1,38 @@
+name: Report a CEO, CFO, or board change
+description: Submit a newly announced or effective executive transition or board appointment/departure.
+title: "[Move] "
+labels: ["leadership-move"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company & Ticker
+      placeholder: "e.g., General Dynamics (GD)"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Event Type
+      options:
+        - CEO change
+        - CFO / C-suite change
+        - Board appointment
+        - Board departure / retirement
+        - Committee chair / Lead director change
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: People, roles, and effective date
+      description: Include incoming/outgoing names, prior role, outgoing next role, announced date, and effective date.
+    validations:
+      required: true
+  - type: input
+    id: filing
+    attributes:
+      label: Primary SEC Form 8-K / DEF 14A / 6-K URL
+      placeholder: "https://www.sec.gov/Archives/edgar/..."
+    validations:
+      required: true

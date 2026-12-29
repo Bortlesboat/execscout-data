@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use ExecScout datasets or MCP endpoints in research, reporting, or software, please cite ExecScout alongside the primary SEC filing URLs in each record."
+title: "ExecScout Open Data: Public Company Executives, Boards, Compensation & Shareholder Votes"
+type: dataset
+authors:
+  - name: "ExecScout"
+    website: "https://execscout.org"
+repository-code: "https://github.com/Bortlesboat/execscout-data"
+url: "https://execscout.org"
+license: CC-BY-4.0
+version: "2026-12-28"
+date-released: "2026-12-28"
+keywords:
+  - corporate-governance
+  - sp500
+  - sec-filings
+  - executive-compensation
+  - board-of-directors
+  - say-on-pay
+  - board-interlocks
+  - model-context-protocol

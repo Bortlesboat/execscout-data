@@ -1,0 +1,24 @@
+name: Link multi-board director or Wikidata ID
+description: Report a director appearing on multiple covered boards or contribute a verified Wikidata QID.
+title: "[Identity] "
+labels: ["identity"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Person Name
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: ExecScout URLs and/or Wikidata QID
+      placeholder: "e.g., https://execscout.org/apple/people/tim-cook, https://execscout.org/nike, Wikidata Q265852"
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Supporting proxy or filing URL
+    validations:
+      required: true

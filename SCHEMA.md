@@ -1,0 +1,74 @@
+# Data Dictionary & Schema Reference
+
+All JSON files follow schema version `1` and expose a top-level `records` array alongside metadata (`checked` / `asOf`, `year`). All CSV files are RFC 4180 compliant with a UTF-8 BOM so international names open cleanly in Excel, DuckDB, Polars, and pandas.
+
+## S&P 500 Datasets (`data/sp500/`)
+
+### `ceo-changes.csv` / `ceo-changes.json`
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `ticker` | string | Primary exchange ticker |
+| `company` | string | Everyday company name |
+| `companyId` | string | ExecScout URL slug (`https://execscout.org/{companyId}`) |
+| `sector` | string | GICS sector |
+| `newCeo` | string \| null | Incoming CEO name (null if departure announced without successor) |
+| `cameFrom` | string \| null | Disclosed prior role or employer |
+| `origin` | string \| null | `inside`, `board`, or `outside` |
+| `interim` | boolean | Whether the appointment is interim/acting |
+| `newRole` | string \| null | `CEO` or `co-CEO` |
+| `oldCeo` | string \| null | Outgoing CEO name |
+| `oldCeoNext` | string \| null | Disclosed post-CEO role (e.g., `Executive Chair`, `Retiring`, `Adviser`) |
+| `announced` | string | Filing announcement date (`YYYY-MM-DD`) |
+| `effective` | string \| null | Effective handover date (`YYYY-MM-DD` or `YYYY-MM`) |
+| `filing` | string | Direct SEC Form 8-K / disclosure URL |
+
+### `say-on-pay.csv` / `say-on-pay.json`
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `ticker`, `company`, `companyId`, `sector` | string | Issuer identifiers |
+| `meeting` | string | Shareholder meeting date (`YYYY-MM-DD`) |
+| `support` | number | `for / (for + against)` as a percentage (0–100) |
+| `previous` | number \| null | Prior year's say-on-pay support percentage |
+| `change` | number \| null | Year-over-year percentage-point change |
+| `ceoPay` | number \| null | CEO total compensation (USD) for the fiscal year voted on |
+| `for`, `against`, `abstain` | number \| null | Reported share counts |
+| `filing` | string | Direct SEC Form 8-K Item 5.07 URL |
+
+### `director-votes.csv` / `director-votes.json`
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `ticker`, `company`, `companyId`, `sector` | string | Issuer identifiers |
+| `director` | string | Nominee name |
+| `directorId` | string \| null | ExecScout profile/anchor ID |
+| `meeting` | string | Shareholder meeting date (`YYYY-MM-DD`) |
+| `support` | number | `for / (for + against + withheld)` as a percentage (0–100) |
+| `for`, `against`, `withheld`, `abstain` | number \| null | Reported share counts |
+| `filing` | string | Direct SEC Form 8-K Item 5.07 URL |
+
+### `ceo-pay.csv` / `ceo-pay.json`
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `ticker`, `company`, `companyId`, `sector` | string | Issuer identifiers |
+| `ceo` | string | Principal Executive Officer name from the Summary Compensation Table |
+| `successor` | string \| null | Successor name if a permanent handover has taken effect since fiscal year end |
+| `fiscalYearEnd` | string | Fiscal year end date (`YYYY-MM-DD`) |
+| `total` | number | Total reported compensation in USD (Summary Compensation Table) |
+| `ratio` | number \| null | Disclosed CEO-to-median-employee pay ratio |
+| `medianEmployee` | number \| null | Disclosed median employee annual pay (USD) |
+| `tsr` | number \| null | Value of $100 invested over the proxy's pay-vs-performance window (typically 5 years) |
+| `support` | number \| null | Matching say-on-pay support percentage for that fiscal year |
+| `filing` | string | Direct SEC DEF 14A proxy statement URL |
+
+## Governance & Cross-Company Datasets (`data/`)
+
+### `interlocks.csv` / `interlocks.json`
+- `records[]`: Multi-board directors serving on 2+ covered boards (`id`, `name`, `seatCount`, `primaryPath`, `seats[]`).
+- `pairs[]` (JSON): Company pairs sharing 1+ active directors (`companies[]`, `sharedCount`, `directors[]`).
+
+### `committee-chairs.csv` / `committee-chairs.json`
+- `records[]`: Audit Chairs, Compensation Chairs, Nominating & Governance Chairs, and Lead Independent Directors across full-dossier companies (`company`, `ticker`, `roleKey`, `roleLabel`, `committee`, `name`, `since`, `tenureYears`, `supportPct`, `supportChangePts`, `meeting`, `path`, `filing`).
+
+### `people-index.json`, `companies.json`, `persons.json`, `role-stints.json`, `roster-events.json`
+- `people-index.json`: Index of all unified cross-company person ledgers at `https://execscout.org/people/{id}` and `https://execscout.org/api/v1/people/{id}.json`.
+- `companies.json`: Full-dossier issuer metadata, stock listings, verification dates, Atom feed URLs, and full `sources[]` registers.
+- `persons.json`, `role-stints.json`, `roster-events.json`: Normalized relational exports derived from the full company dossiers.

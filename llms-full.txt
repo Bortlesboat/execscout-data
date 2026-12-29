@@ -1,0 +1,174 @@
+# ExecScout — S&P 500 Leadership, Pay & Governance Brief
+
+Canonical site: https://execscout.org/ · MCP endpoint: https://execscout.org/mcp · Machine index: https://execscout.org/llms.txt · Data license: CC BY 4.0
+Coverage: 143 full company dossiers + 399 S&P 500 short pages (542 companies total). Checked 2026-12-28.
+
+## Headline Numbers
+
+- S&P 500 CEO changes (2026): **61** in effect across 57 companies; **22** announced still to come (https://execscout.org/sp500/ceo-changes).
+- S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 485 votes (https://execscout.org/sp500/say-on-pay).
+- S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,786 nominees (https://execscout.org/sp500/director-votes).
+- S&P 500 CEO pay: median **$18.3M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
+- Board interlocks: **775** directors on 2+ boards (**115** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
+
+## Upcoming S&P 500 CEO Handovers (22)
+
+| Company | New CEO | Replaces | Origin | Effective | Outgoing Role | Filing |
+| --- | --- | --- | --- | --- | --- | --- |
+| Align Technology (ALGN) | Jennifer L. Davis | Joseph M. Hogan | outside | 2026-12-31 | Adviser | [SEC](https://www.sec.gov/Archives/edgar/data/1097149/000109714926000078/algn-20261026.htm) |
+| Dollar General (DG) | Jerry W. "JJ" Fleeman, Jr. | Todd J. Vasos | outside | 2027-01-01 | Adviser | [SEC](https://www.sec.gov/Archives/edgar/data/29534/000110465926033643/tm269511d1_8k.htm) |
+| Extra Space Storage (EXR) | W. Noah Springer | Joseph D. Margolis | inside | 2027-01-01 | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/1289490/000128949026000058/exr-20260824.htm) |
+| General Dynamics (GD) | Danny Deep | Phebe N. Novakovic | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm) |
+| General Mills (GIS) | Dana M. McNabb | Jeffrey L. Harmening | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/40704/000162828026063892/gis-20260929.htm) |
+| Steel Dynamics (STLD) | Theresa E. Wagler | Mark D. Millett | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/1022671/000110465926090129/tm2622182d1_8k.htm) |
+| Stryker (SYK) | Spencer S. Stiles | Kevin A. Lobo | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |
+| HP (HPQ) | Emma Walmsley | Bruce Broussard | outside | 2027-01-04 | — | [SEC](https://www.sec.gov/Archives/edgar/data/47217/000114036126041969/ef20084915_8k.htm) |
+| Waste Management (WM) | John J. Morris, Jr. | James C. Fish, Jr. | inside | 2027-01-04 | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/823768/000110465926101077/tm2624023d1_8k.htm) |
+| Clorox (CLX) | Fabian Garcia | Linda Rendle | outside | 2027-01-05 | Adviser | [SEC](https://www.sec.gov/Archives/edgar/data/21076/000120677426000586/clx4708451-8k.htm) |
+| Albemarle (ALB) | Ragnar Udd | J. Kent Masters, Jr. | outside | 2027-02-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/915913/000114036126035623/ef20081522_8k.htm) |
+| Halliburton (HAL) | Shannon Slocum | Jeffrey A. Miller | inside | 2027-02-10 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/hal-20261201.htm) |
+| Edison International (EIX) | Steven D. Powell | Pedro J. Pizarro | inside | 2027-02-12 | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/827052/000082705226000079/eix-20261204x8k.htm) |
+| CME Group (CME) | Lynne C. Fitzpatrick | Terrence A. Duffy | inside | 2027-03 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/1156375/000119312526273442/d129556d8k.htm) |
+| The Hartford (HIG) | A. Morris Tooker | Christopher J. Swift | inside | 2027-03-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/874766/000087476626000067/hig-20260930.htm) |
+| Paccar (PCAR) | Kevin D. Baney | Preston Feight | inside | 2027-03-01 | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/pcar-20261208.htm) |
+| Mettler Toledo (MTD) | Roland Rott | Patrick Kaltenbach | outside | 2027-04-01 | Adviser | [SEC](https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/mtd-20261211.htm) |
+| Globe Life (GL) | J. Matthew Darden | Frank M. Svoboda | inside | 2027-04-29 | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/gl-20261216.htm) |
+| Nucor (NUE) | Stephen D. Laxton | Leon J. Topalian | inside | 2027-05-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm) |
+| Brown-Forman (BF-B) | None named | Lawson Whiting | — | No date | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/14693/000001469326000033/bfb-20260713.htm) |
+| Genuine Parts Company (GPC) | Court Carruthers | Will Stengel | board | No date | — | [SEC](https://www.sec.gov/Archives/edgar/data/40987/000119312526385959/d136093d8k.htm) |
+| Otis Worldwide (OTIS) | None named | Judith F. Marks | — | No date | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/1781335/000114036126036566/ef20081992_8k.htm) |
+
+## Failed & Contested S&P 500 Say-on-Pay Votes (<70%, 25 companies)
+
+| Company | Support | Prior Year | CEO Pay | Meeting | Filing |
+| --- | ---: | ---: | ---: | --- | --- |
+| Welltower (WELL) | 18.9% | 94.0% | $821.1M | 2026-05-21 | [SEC](https://www.sec.gov/Archives/edgar/data/766704/000119312526237176/d113025d8k.htm) |
+| Thermo Fisher Scientific (TMO) | 31.8% | 35.6% | $79.9M | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/97745/000009774526000117/tmo-20260520.htm) |
+| Aon (AON) | 38.7% | 89.1% | $73.7M | 2026-06-26 | [SEC](https://www.sec.gov/Archives/edgar/data/315293/000119312526292736/d76205d8k.htm) |
+| Gen Digital (GEN) | 40.6% | 93.3% | $83.6M | 2026-09-09 | [SEC](https://www.sec.gov/Archives/edgar/data/849399/000084939926000053/gen-20260909.htm) |
+| Skyworks Solutions (SWKS) | 49.8% | 91.2% | $24.7M | 2026-05-13 | [SEC](https://www.sec.gov/Archives/edgar/data/4127/000000412726000031/swks-20260513.htm) |
+| Adobe (ADBE) | 50.7% | 80.3% | $51.2M | 2026-04-15 | [SEC](https://www.sec.gov/Archives/edgar/data/796343/000079634326000101/adbe-20260415.htm) |
+| BNY Mellon (BNY) | 55.6% | 94.4% | $83.5M | 2026-04-14 | [SEC](https://www.sec.gov/Archives/edgar/data/1390777/000119312526161599/d885145d8ka.htm) |
+| Corpay (CPAY) | 55.7% | 53.5% | $3.4M | 2026-05-07 | [SEC](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
+| Marvell Technology (MRVL) | 55.9% | 83.4% | $25.1M | 2026-06-25 | [SEC](https://www.sec.gov/Archives/edgar/data/1835632/000162828026045564/mrvl-20260625.htm) |
+| Omnicom Group (OMC) | 56.6% | 89.7% | $69.9M | 2026-05-05 | [SEC](https://www.sec.gov/Archives/edgar/data/29989/000121390026053924/ea0289479-8k_omnicom.htm) |
+| Prologis (PLD) | 58.3% | 91.2% | $25.0M | 2026-04-28 | [SEC](https://www.sec.gov/Archives/edgar/data/1045609/000119312526197916/d112032d8k.htm) |
+| Comcast (CMCSA) | 58.4% | 89.9% | $35.1M | 2026-06-10 | [SEC](https://www.sec.gov/Archives/edgar/data/1166691/000162828026042848/cmcsa-20260610.htm) |
+| Arista Networks (ANET) | 60.4% | 62.1% | $2.9M | 2026-05-29 | [SEC](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
+| Citigroup (C) | 60.4% | 91.4% | $95.8M | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm) |
+| Lululemon (LULU) | 63.2% | 83.6% | $24.0M | 2026-06-24 | [SEC](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm) |
+| Oracle (ORCL) | 63.8% | 81.9% | $627.5M | 2026-11-18 | [SEC](https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm) |
+| Global Payments (GPN) | 64.8% | 85.1% | $20.3M | 2026-04-30 | [SEC](https://www.sec.gov/Archives/edgar/data/1123360/000110465926054479/tm2613397d1_8k.htm) |
+| BlackRock (BLK) | 65.0% | 67.6% | $37.7M | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/2012383/000119312526237027/d30456d8k.htm) |
+| Moderna (MRNA) | 65.1% | 77.3% | $19.9M | 2026-05-06 | [SEC](https://www.sec.gov/Archives/edgar/data/1682852/000168285226000101/mrna-20260506.htm) |
+| Wells Fargo (WFC) | 65.9% | 93.0% | $94.5M | 2026-04-28 | [SEC](https://www.sec.gov/Archives/edgar/data/72971/000007297126000227/wfc-20260428.htm) |
+| Broadcom (AVGO) | 66.4% | 92.5% | $205.3M | 2026-04-20 | [SEC](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000039/avgo-20260420.htm) |
+| Nike (NKE) | 67.8% | 93.6% | $36.3M | 2026-09-08 | [SEC](https://www.sec.gov/Archives/edgar/data/320187/000032018726000143/nke-20260908.htm) |
+| UDR (UDR) | 68.7% | 93.4% | $9.9M | 2026-05-21 | [SEC](https://www.sec.gov/Archives/edgar/data/74208/000007420826000060/udr-20260521x8k.htm) |
+| BXP (BXP) | 69.5% | 88.9% | $23.0M | 2026-05-21 | [SEC](https://www.sec.gov/Archives/edgar/data/1037540/000103754026000022/bxp-20260521.htm) |
+| Simon Property Group (SPG) | 69.6% | 47.5% | $11.7M | 2026-05-13 | [SEC](https://www.sec.gov/Archives/edgar/data/1063761/000110465926062012/tm2614706d1_8k.htm) |
+
+## Lowest 25 S&P 500 Director Election Votes (2026)
+
+| Company | Director | Support | Meeting | Filing |
+| --- | --- | ---: | --- | --- |
+| Jabil (JBL) | John C. Plant | 16.0% | 2026-01-22 | [SEC](https://www.sec.gov/Archives/edgar/data/898293/000119312526024377/d54848d8k.htm) |
+| Jabil (JBL) | N. V. “Tiger” Tyagarajan | 30.3% | 2026-01-22 | [SEC](https://www.sec.gov/Archives/edgar/data/898293/000119312526024377/d54848d8k.htm) |
+| A. O. Smith (AOS) | Ilham Kadri | 48.1% | 2026-04-13 | [SEC](https://www.sec.gov/Archives/edgar/data/91142/000009114226000078/aos-20260413.htm) |
+| Expedia Group (EXPE) | Alexandr Wang | 53.2% | 2026-06-17 | [SEC](https://www.sec.gov/Archives/edgar/data/1324424/000132442426000042/expe-20260617.htm) |
+| Vertiv (VRT) | Joseph van Dokkum | 54.2% | 2026-06-17 | [SEC](https://www.sec.gov/Archives/edgar/data/1674101/000162828026044317/vrt-20260617.htm) |
+| Everpure (P) | Roxanne Taylor | 54.5% | 2026-06-10 | [SEC](https://www.sec.gov/Archives/edgar/data/1474432/000147443226000066/pstg-20260610.htm) |
+| Copart (CPRT) | David J. Berger | 59.1% | 2026-12-01 | [SEC](https://www.sec.gov/Archives/edgar/data/900075/000119312526489724/d191794d8k.htm) |
+| Ball (BALL) | Todd A. Penegor | 60.3% | 2026-04-29 | [SEC](https://www.sec.gov/Archives/edgar/data/9389/000000938926000075/ball-20260429x8k.htm) |
+| Corpay (CPAY) | Joseph W. Farrelly | 60.6% | 2026-05-07 | [SEC](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
+| Southwest Airlines (LUV) | Christopher P. Reynolds | 61.2% | 2026-05-07 | [SEC](https://www.sec.gov/Archives/edgar/data/92380/000009238026000050/luv-20260507.htm) |
+| CrowdStrike (CRWD) | Denis J. O'Leary | 61.3% | 2026-06-17 | [SEC](https://www.sec.gov/Archives/edgar/data/1535527/000110465926076376/tm2618192d1_8k.htm) |
+| Supermicro (SMCI) | Sherman Tuan | 61.5% | 2026-04-15 | [SEC](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000012/smci-20260415.htm) |
+| Nike (NKE) | Thasunda Duckett | 61.5% | 2026-09-08 | [SEC](https://www.sec.gov/Archives/edgar/data/320187/000032018726000143/nke-20260908.htm) |
+| Arista Networks (ANET) | Mark B. Templeton | 63.3% | 2026-05-29 | [SEC](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
+| A. O. Smith (AOS) | Christopher L. Mapes | 63.6% | 2026-04-13 | [SEC](https://www.sec.gov/Archives/edgar/data/91142/000009114226000078/aos-20260413.htm) |
+| Veeva Systems (VEEV) | Matthew J. Wallach | 63.7% | 2026-06-17 | [SEC](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000029/veev-20260617.htm) |
+| Ralph Lauren (RL) | Darren Walker | 65.6% | 2026-07-30 | [SEC](https://www.sec.gov/Archives/edgar/data/1037038/000095014226002236/eh260814840_8k.htm) |
+| Trimble (TRMB) | Kaigham (Ken) Gabriel | 66.7% | 2026-05-26 | [SEC](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
+| Trimble (TRMB) | Thomas Sweet | 67.2% | 2026-05-26 | [SEC](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
+| Trimble (TRMB) | Kara Sprague | 67.2% | 2026-05-26 | [SEC](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
+| Corpay (CPAY) | Hala G. Moddelmog | 68.9% | 2026-05-07 | [SEC](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
+| Adobe (ADBE) | Daniel Rosensweig | 69.2% | 2026-04-15 | [SEC](https://www.sec.gov/Archives/edgar/data/796343/000079634326000101/adbe-20260415.htm) |
+| Universal Health Services (UHS) | Nina Chen-Langenmayr | 69.3% | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/352915/000119312526235480/uhs-20260520.htm) |
+| Essex Property Trust (ESS) | Keith R. Guericke | 69.6% | 2026-05-12 | [SEC](https://www.sec.gov/Archives/edgar/data/920522/000114036126021353/ef20073520_8k.htm) |
+| Regeneron Pharmaceuticals (REGN) | Joseph L. Goldstein | 70.1% | 2026-06-12 | [SEC](https://www.sec.gov/Archives/edgar/data/872589/000110465926075127/tm2618117d1_8k.htm) |
+
+## Top 25 Highest-Paid S&P 500 CEOs
+
+| Company | CEO | Total Pay | Pay Ratio | Say-on-Pay | Filing |
+| --- | --- | ---: | ---: | ---: | --- |
+| Tesla (TSLA) | Elon Musk | $158.4B | 2522203:1 | 86.6% | [SEC](https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm) |
+| Welltower (WELL) | Shankh Mitra | $821.1M | 6569:1 | 18.9% | [SEC](https://www.sec.gov/Archives/edgar/data/766704/000076670426000014/well-20260409.htm) |
+| Oracle (ORCL) | Clayton M. Magouyrk | $627.5M | 6623:1 | 63.8% | [SEC](https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm) |
+| CrowdStrike (CRWD) | George Kurtz | $247.6M | 1391:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1535527/000110465926055599/tm2532333-4_def14a.htm) |
+| Broadcom (AVGO) | Hock E. Tan | $205.3M | 543:1 | 66.4% | [SEC](https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm) |
+| Blackstone (BX) | Stephen A. Schwarzman | $125.6M | 457:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm) |
+| Goldman Sachs (GS) | David Solomon | $118.9M | 740:1 | 70.6% | [SEC](https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm) |
+| Citigroup (C) | Jane Fraser | $95.8M | 1309:1 | 60.4% | [SEC](https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm) |
+| Wells Fargo (WFC) | Charles W. Scharf | $94.5M | 1152:1 | 65.9% | [SEC](https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm) |
+| Intel (INTC) | Lip-Bu Tan | $93.0M | 812:1 | 86.9% | [SEC](https://www.sec.gov/Archives/edgar/data/50863/000005086326000066/intc-20260323.htm) |
+| Microsoft (MSFT) | Satya Nadella | $90.6M | 421:1 | 88.5% | [SEC](https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm) |
+| KKR & Co. (KKR) | Joseph Y. Bae | $84.3M | 392:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm) |
+| Gen Digital (GEN) | Vincent Pilette | $83.6M | 900:1 | 40.6% | [SEC](https://www.sec.gov/Archives/edgar/data/849399/000114036126029830/ny20070898x1_def14a.htm) |
+| BNY Mellon (BNY) | Robin Vince | $83.5M | 1018:1 | 55.6% | [SEC](https://www.sec.gov/Archives/edgar/data/1390777/000119312526092500/d52987ddef14a.htm) |
+| Palo Alto Networks (PANW) | Nikesh Arora | $80.3M | 308:1 | 83.3% | [SEC](https://www.sec.gov/Archives/edgar/data/1327567/000130817926000432/panw-20261027.htm) |
+| Thermo Fisher Scientific (TMO) | Marc N. Casper | $79.9M | 1120:1 | 31.8% | [SEC](https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm) |
+| Apple (AAPL) | Tim Cook | $74.3M | 533:1 | 91.4% | [SEC](https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm) |
+| Aon (AON) | Gregory C. Case | $73.7M | 826:1 | 38.7% | [SEC](https://www.sec.gov/Archives/edgar/data/315293/000119312526187428/aon-20260428.htm) |
+| Howmet Aerospace (HWM) | John C. Plant | $70.5M | 1110:1 | 71.1% | [SEC](https://www.sec.gov/Archives/edgar/data/4281/000110465926039940/tm261330-1_def14a.htm) |
+| Fiserv (FISV) | Michael P. Lyons | $70.3M | 798:1 | 77.7% | [SEC](https://www.sec.gov/Archives/edgar/data/798354/000114036126013003/ny20062579x1_def14a.htm) |
+| Omnicom Group (OMC) | John D. Wren | $69.9M | 1219:1 | 56.6% | [SEC](https://www.sec.gov/Archives/edgar/data/29989/000121390026034811/ea0274271-02.htm) |
+| Ares Management (ARES) | Michael J Arougheti | $68.3M | 346:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1176948/000162828026026286/ares-20260420.htm) |
+| TKO Group Holdings (TKO) | Ariel Emanuel | $67.4M | 813:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1973266/000119312526173833/d913980ddef14a.htm) |
+| Capital One (COF) | Richard D. Fairbank | $65.0M | 526:1 | 83.5% | [SEC](https://www.sec.gov/Archives/edgar/data/927628/000119312526124131/d701179ddef14a.htm) |
+| Skydance (SKYD) | David Ellison | $63.2M | 1109:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/2041610/000114036126016758/ef20071103_10ka.htm) |
+
+## Directors Sitting on 3+ Covered Boards
+
+| Director | Seats | Boards |
+| --- | ---: | --- |
+| [Craig Arnold](https://execscout.org/medtronic/people/craig-arnold) | 4 | Medtronic (MDT); Procter & Gamble (PG); Honeywell Aerospace (HONA); KKR & Co. (KKR) |
+| [Frank A. D'Amelio](https://execscout.org/hewlett-packard-enterprise#frank-a-d-amelio) | 4 | Hewlett Packard Enterprise (HPE); Humana (HUM); Viatris (VTRS); Zoetis (ZTS) |
+| [Kelly J. Grier](https://execscout.org/att#kelly-j-grier) | 4 | AT&T (T); Booking Holdings (BKNG); CDW (CDW); Illinois Tool Works (ITW) |
+| [Lori J. Ryerkerk](https://execscout.org/norfolk-southern/people/lori-ryerkerk) | 4 | Norfolk Southern (NSC); Cencora (COR); Eaton (ETN); International Paper (IP) |
+| [Marianne C. Brown](https://execscout.org/charles-schwab/people/marianne-brown) | 4 | Charles Schwab (SCHW); IBM (IBM); Akamai Technologies (AKAM); Northrop Grumman (NOC) |
+| [Marissa A. Mayer](https://execscout.org/walmart/people/marissa-mayer) | 4 | Walmart (WMT); AT&T (T); Hilton Worldwide (HLT); Starbucks (SBUX) |
+| [Mark A. Weinberger](https://execscout.org/johnson-johnson/people/mark-weinberger) | 4 | Johnson & Johnson (JNJ); JPMorgan Chase (JPM); Saudi Aramco (2222); MetLife (MET) |
+| [Mark Blinn](https://execscout.org/texas-instruments/people/mark-blinn) | 4 | Texas Instruments (TXN); Emerson Electric (EMR); Globe Life (GL); Qnity Electronics (Q) |
+| [Mary Hogan Preusse](https://execscout.org/digital-realty#mary-hogan-preusse) | 4 | Digital Realty (DLR); Host Hotels & Resorts (HST); Kimco Realty (KIM); Realty Income (O) |
+| [Michael A. Todman](https://execscout.org/brown-forman#michael-a-todman) | 4 | Brown-Forman (BF-B); Carrier Global (CARR); Mondelez International (MDLZ); Prudential Financial (PRU) |
+| [Nancy McKinstry](https://execscout.org/abbott-laboratories/people/nancy-mckinstry) | 4 | Abbott Laboratories (ABT); Accenture (ACN); Automatic Data Processing (ADP); Mondelez International (MDLZ) |
+| [Nelda J. Connors](https://execscout.org/carnival#nelda-j-connors) | 4 | Carnival (CCL); ConocoPhillips (COP); Otis Worldwide (OTIS); Zebra Technologies (ZBRA) |
+| [Patricia F. Russo](https://execscout.org/merck/people/patricia-russo) | 4 | Merck (MRK); General Motors (GM); Hewlett Packard Enterprise (HPE); KKR & Co. (KKR) |
+| [Teri List](https://execscout.org/lululemon/people/teri-list) | 4 | Lululemon (LULU); Microsoft (MSFT); Visa (V); Danaher (DHR) |
+| [Abhijit Y. Talwalkar](https://execscout.org/lam-research/people/abhijit-talwalkar) | 3 | Lam Research (LRCX); AMD (AMD); TE Connectivity (TEL) |
+| [Alex Gorsky](https://execscout.org/ibm/people/alex-gorsky) | 3 | IBM (IBM); Apple (AAPL); JPMorgan Chase (JPM) |
+| [Alfred W. Zollar](https://execscout.org/ibm/people/alfred-zollar) | 3 | IBM (IBM); BNY Mellon (BNY); Nasdaq (NDAQ) |
+| [Amy L. Chang](https://execscout.org/procter-gamble/people/amy-chang) | 3 | Procter & Gamble (PG); Salesforce (CRM); Walt Disney (DIS) |
+| [Anders Gustafsson](https://execscout.org/international-paper#anders-gustafsson) | 3 | International Paper (IP); NetApp (NTAP); Zebra Technologies (ZBRA) |
+| [Anne Gates](https://execscout.org/kroger#anne-gates) | 3 | Kroger (KR); Raymond James Financial (RJF); Tapestry (TPR) |
+| [Anthony R. Foxx](https://execscout.org/cdw#anthony-r-foxx) | 3 | CDW (CDW); Martin Marietta Materials (MLM); NXP Semiconductors (NXPI) |
+| [Arnold Donald](https://execscout.org/salesforce/people/arnold-donald) | 3 | Salesforce (CRM); Bank of America (BAC); GE Vernova (GEV) |
+| [Bertram L. Scott](https://execscout.org/becton-dickinson#bertram-l-scott) | 3 | Becton Dickinson (BDX); Dollar Tree (DLTR); Lowe's (LOW) |
+| [Carla A. Harris](https://execscout.org/walmart/people/carla-harris) | 3 | Walmart (WMT); Cummins (CMI); MetLife (MET) |
+| [Carmine Di Sibio](https://execscout.org/microsoft/people/carmine-sibio) | 3 | Microsoft (MSFT); PayPal (PYPL); Prudential Financial (PRU) |
+| [Cesar Conde](https://execscout.org/pepsico/people/cesar-conde) | 3 | PepsiCo (PEP); Walmart (WMT); Ralph Lauren (RL) |
+| [Charles K. Stevens, III](https://execscout.org/flex#charles-k-stevens-iii) | 3 | Flex (FLEX); Genuine Parts Company (GPC); Masco (MAS) |
+| [Charles M. Holley, Jr.](https://execscout.org/amgen/people/charles-holley) | 3 | Amgen (AMGN); Carrier Global (CARR); Phillips 66 (PSX) |
+| [Christopher J. Williams](https://execscout.org/union-pacific/people/christopher-williams) | 3 | Union Pacific (UNP); Ameriprise Financial (AMP); Clorox (CLX) |
+| [Cynthia J. Warner](https://execscout.org/chevron/people/cynthia-warner) | 3 | Chevron (CVX); Bloom Energy (BE); Sempra (SRE) |
+| [Cynthia Jamison](https://execscout.org/sunbelt-rentals/people/cynthia-jamison) | 3 | Sunbelt Rentals (SUNB); Darden Restaurants (DRI); International Flavors & Fragrances (IFF) |
+| [Daniel L. Comas](https://execscout.org/danaher#daniel-l-comas) | 3 | Danaher (DHR); Fortive (FTV); Veralto (VLTO) |
+| [Darryl L. Wilson](https://execscout.org/nextera-energy/people/darryl-wilson) | 3 | NextEra Energy (NEE); Eaton (ETN); Solventum (SOLV) |
+| [David P. Abney](https://execscout.org/freeport-mcmoran#david-p-abney) | 3 | Freeport-McMoRan (FCX); Northrop Grumman (NOC); Target (TGT) |
+| [David T. Seaton](https://execscout.org/conocophillips#david-t-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
+| [Dawn C. Willoughby](https://execscout.org/international-flavors-fragrances#dawn-c-willoughby) | 3 | International Flavors & Fragrances (IFF); TE Connectivity (TEL); The J.M. Smucker Company (SJM) |
+| [Debra A. Sandler](https://execscout.org/archer-daniels-midland#debra-a-sandler) | 3 | Archer Daniels Midland (ADM); Dollar General (DG); Keurig Dr Pepper (KDP) |
+| [Debra L. Reed-Klages](https://execscout.org/caterpillar/people/debra-reed-klages) | 3 | Caterpillar (CAT); Chevron (CVX); Lockheed Martin (LMT) |
+| [Derek T. Kan](https://execscout.org/toll-brothers/people/derek-kan) | 3 | Toll Brothers (TOL); Fortinet (FTNT); Globe Life (GL) |
+| [Derica W. Rice](https://execscout.org/walt-disney/people/derica-rice) | 3 | Walt Disney (DIS); Bristol Myers Squibb (BMY); Target (TGT) |
