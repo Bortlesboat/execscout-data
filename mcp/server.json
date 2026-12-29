@@ -3,7 +3,7 @@
   "name": "io.github.Bortlesboat/execscout",
   "title": "ExecScout",
   "description": "Read-only corporate leadership, board tenure, committee chairs, board interlocks, CEO pay, shareholder votes, and quoted SEC filing records across 542 public companies (all S&P 500 + global top 50).",
-  "version": "0.37.0",
+  "version": "0.38.0",
   "websiteUrl": "https://execscout.org",
   "repository": {
     "url": "https://github.com/Bortlesboat/execscout-data",

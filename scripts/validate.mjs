@@ -24,7 +24,7 @@ for (const [jsonPath, csvPath, minRows] of checks) {
   assert.ok(Array.isArray(j.records) && j.records.length >= minRows, `${jsonPath}: expected >= ${minRows} rows, got ${j.records?.length}`);
   const csvText = await readFile(new URL(csvPath, root), 'utf8');
   assert.ok(csvText.startsWith('\ufeff'), `${csvPath}: missing UTF-8 BOM`);
-  const lines = csvText.trimEnd().split('\r\n');
+  const lines = csvText.trimEnd().split(/\r?\n/);
   assert.equal(lines.length, j.records.length + 1, `${csvPath}: CSV row count mismatch`);
   for (const r of j.records) {
     if (r.filing) assert.match(r.filing, /^https:\/\//, `${jsonPath}: non-HTTPS filing URL`);
