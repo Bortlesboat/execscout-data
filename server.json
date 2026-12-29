@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Bortlesboat/execscout",
+  "title": "ExecScout",
+  "description": "SEC-sourced S&P 500 executives, boards, CEO pay, shareholder votes, interlocks & filings.",
+  "version": "0.39.0",
+  "websiteUrl": "https://execscout.org",
+  "repository": {
+    "url": "https://github.com/Bortlesboat/execscout-data",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://execscout.org/mcp"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Bortlesboat/execscout",
   "title": "ExecScout",
-  "description": "Read-only corporate leadership, board tenure, committee chairs, board interlocks, CEO pay, shareholder votes, and quoted SEC filing records across 542 public companies (all S&P 500 + global top 50).",
-  "version": "0.38.0",
+  "description": "SEC-sourced S&P 500 executives, boards, CEO pay, shareholder votes, interlocks & filings.",
+  "version": "0.39.0",
   "websiteUrl": "https://execscout.org",
   "repository": {
     "url": "https://github.com/Bortlesboat/execscout-data",
