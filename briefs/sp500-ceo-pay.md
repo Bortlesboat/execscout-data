@@ -1,8 +1,8 @@
 # S&P 500 CEO Pay (2026)
 
-Source: [ExecScout](https://execscout.org/sp500/ceo-pay) · [JSON](https://execscout.org/api/v1/sp500/ceo-pay.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-pay.csv) · Checked 2026-12-22
+Source: [ExecScout](https://execscout.org/sp500/ceo-pay) · [JSON](https://execscout.org/api/v1/sp500/ceo-pay.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-pay.csv) · Checked 2026-12-29
 
-Median CEO total pay **$18.3M** across 497 companies (554 CEO records); median pay ratio **204:1**; **33** at $50M+.
+Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median pay ratio **204:1**; **33** at $50M+.
 
 ## Top 100 Highest-Paid S&P 500 CEOs (full 554-row dataset in JSON/CSV)
 
@@ -62,6 +62,7 @@ Median CEO total pay **$18.3M** across 497 companies (554 CEO records); median p
 | CoStar Group (CSGP) | Andrew C. Florance | $36.4M | 303:1 | $120,170 | 71.4% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1057352/000119312526197205/d903159ddef14a.htm) |
 | NVIDIA (NVDA) | Jensen Huang | $36.3M | 129:1 | $282,050 | 93.6% | 2026-01-25 | [Filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm) |
 | Nike (NKE) | Elliott Hill | $36.3M | 746:1 | $48,695 | 67.8% | 2026-05-31 | [Filing](https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm) |
+| Franklin Resources (BEN) | Jennifer M. Johnson | $36.1M | 254:1 | $142,108 | — | 2026-09-30 | [Filing](https://www.sec.gov/Archives/edgar/data/38777/000114036126049254/ny20081871x771_def14a.htm) |
 | Fair Isaac (FICO) | William Lansing | $36.0M | 368:1 | $98,000 | 84.9% | 2025-09-30 | [Filing](https://www.sec.gov/Archives/edgar/data/814547/000119312526024403/d27709ddef14a.htm) |
 | Uber (UBER) | Dara Khosrowshahi | $35.6M | 360:1 | $98,826 | 93.8% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1543151/000130817926000303/uber014597-defr14a.htm) |
 | Mastercard (MA) | Michael Miebach | $35.4M | 284:1 | $124,650 | 94.9% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000021/ma-20260427.htm) |
@@ -107,4 +108,3 @@ Median CEO total pay **$18.3M** across 497 companies (554 CEO records); median p
 | Coherent (COHR) | James R. Anderson | $28.3M | 1381:1 | $20,527 | 90.6% | 2026-06-30 | [Filing](https://www.sec.gov/Archives/edgar/data/820318/000110465926114847/tm264288-6_def14a.htm) |
 | Southern Company (SO) | Christopher C. Womack | $28.2M | 163:1 | $173,100 | 95.2% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/92122/000009212226000028/so-20260402.htm) |
 | IQVIA (IQV) | Ari Bousbib | $28.1M | 275:1 | $102,424 | 80.1% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1478242/000162828026012892/iqv-20260227.htm) |
-| Deere & Company (DE) | John C. May | $27.9M | 190:1 | $147,019 | 92.2% | 2025-11-02 | [Filing](https://www.sec.gov/Archives/edgar/data/315189/000110465926003618/de-20260225xdef14a.htm) |

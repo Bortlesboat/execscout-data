@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "execscout-open-data",
   "title": "ExecScout — Public Company Executives, Boards, Pay & Shareholder Votes",
-  "description": "SEC-filing-sourced datasets covering all 500 S&P 500 companies and 151 full company dossiers (542 issuers total).",
+  "description": "SEC-filing-sourced datasets covering all 500 S&P 500 companies and 161 full company dossiers (542 issuers total).",
   "homepage": "https://execscout.org",
   "version": "2026-12-28",
   "licenses": [

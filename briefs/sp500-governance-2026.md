@@ -2,16 +2,16 @@
 
 - Canonical URL: https://execscout.org/reports/sp500-governance-2026
 - Edition checked: 2026-12-28
-- Coverage: 542 public companies (all S&P 500 + 151 full global dossiers)
+- Coverage: 542 public companies (all S&P 500 + 161 full global dossiers)
 
 ## Headline Benchmarks
 
-- **Median S&P 500 CEO pay:** $18.3M · **Median pay ratio:** 204:1 · **CEOs at $50M+:** 33
-- **Say-on-pay (2026):** 5 failed (<50%), 25 under 70%, median 93.3% across 485 votes
-- **Director elections (2026):** 3 under 50%, 24 under 70%, 76 under 80%, median 98.1% across 4786 nominees
+- **Median S&P 500 CEO pay:** $18.5M · **Median pay ratio:** 204:1 · **CEOs at $50M+:** 33
+- **Say-on-pay (2026):** 5 failed (<50%), 25 under 70%, median 93.3% across 487 votes
+- **Director elections (2026):** 3 under 50%, 24 under 70%, 76 under 80%, median 98.1% across 4809 nominees
 - **CEO transitions (2026–2027):** 61 in effect, 22 announced (9 in January 2027), 16 outside hires
-- **Board structure & interlocks:** Median board size 11, median director age 64, 771 multi-board directors (115 on 3+, 14 on 4+), 1018 shared boardroom pairs
-- **Executive org structures (150 full dossiers):** 44 functional, 79 divisional, 27 hybrid · 40 with a named COO, 110 without
+- **Board structure & interlocks:** Median board size 11, median director age 64, 805 multi-board directors (118 on 3+, 14 on 4+), 1054 shared boardroom pairs
+- **Executive org structures (160 full dossiers):** 45 functional, 85 divisional, 30 hybrid · 44 with a named COO, 116 without
 
 ## Failed 2026 Say-on-Pay Votes (<50%)
 
@@ -27,10 +27,10 @@
 
 - **Craig Arnold** (4 seats): Medtronic, Procter & Gamble, Honeywell Aerospace, KKR & Co. — https://execscout.org/people/craig-arnold
 - **Frank A. D'Amelio** (4 seats): Hewlett Packard Enterprise, Humana, Viatris, Zoetis — https://execscout.org/people/frank-a-d-amelio
-- **Kelly J. Grier** (4 seats): AT&T, Booking Holdings, CDW, Illinois Tool Works — https://execscout.org/people/kelly-j-grier
-- **Lori J. Ryerkerk** (4 seats): Norfolk Southern, Cencora, Eaton, International Paper — https://execscout.org/people/lori-ryerkerk
+- **Kelly J. Grier** (4 seats): AT&T, Booking Holdings, CDW, Illinois Tool Works — https://execscout.org/people/kelly-grier
+- **Lori J. Ryerkerk** (4 seats): Eaton Corporation, Norfolk Southern, Cencora, International Paper — https://execscout.org/people/lori-ryerkerk
 - **Marianne C. Brown** (4 seats): Charles Schwab, IBM, Akamai Technologies, Northrop Grumman — https://execscout.org/people/marianne-brown
-- **Marissa A. Mayer** (4 seats): Walmart, AT&T, Hilton Worldwide, Starbucks — https://execscout.org/people/marissa-mayer
+- **Marissa A. Mayer** (4 seats): AT&T, Walmart, Hilton Worldwide, Starbucks — https://execscout.org/people/marissa-mayer-att
 - **Mark A. Weinberger** (4 seats): Johnson & Johnson, JPMorgan Chase, Saudi Aramco, MetLife — https://execscout.org/people/mark-weinberger
 - **Mark Blinn** (4 seats): Texas Instruments, Emerson Electric, Globe Life, Qnity Electronics — https://execscout.org/people/mark-blinn
 - **Mary Hogan Preusse** (4 seats): Digital Realty, Host Hotels & Resorts, Kimco Realty, Realty Income — https://execscout.org/people/mary-hogan-preusse

@@ -1,10 +1,10 @@
 ﻿id,name,seatCount,companies,tickers,roles,url
 craig-arnold,Craig Arnold,4,Medtronic; Procter & Gamble; Honeywell Aerospace; KKR & Co.,MDT; PG; HONA; KKR,Medtronic: Lead Independent Director; Procter & Gamble: Independent director; Honeywell Aerospace: Director; KKR & Co.: Director,/medtronic/people/craig-arnold
 frank-a-d-amelio,Frank A. D'Amelio,4,Hewlett Packard Enterprise; Humana; Viatris; Zoetis,HPE; HUM; VTRS; ZTS,Hewlett Packard Enterprise: Director; Humana: Director; Viatris: Director; Zoetis: Director,/hewlett-packard-enterprise#frank-a-d-amelio
-kelly-j-grier,Kelly J. Grier,4,AT&T; Booking Holdings; CDW; Illinois Tool Works,T; BKNG; CDW; ITW,AT&T: Director; Booking Holdings: Director; CDW: Director; Illinois Tool Works: Director,/att#kelly-j-grier
-lori-ryerkerk,Lori J. Ryerkerk,4,Norfolk Southern; Cencora; Eaton; International Paper,NSC; COR; ETN; IP,Norfolk Southern: Independent director; Cencora: Director; Eaton: Director; International Paper: Director,/norfolk-southern/people/lori-ryerkerk
+kelly-grier,Kelly J. Grier,4,AT&T; Booking Holdings; CDW; Illinois Tool Works,T; BKNG; CDW; ITW,AT&T: Independent director; Booking Holdings: Director; CDW: Director; Illinois Tool Works: Director,/att/people/kelly-grier
+lori-ryerkerk,Lori J. Ryerkerk,4,Eaton Corporation; Norfolk Southern; Cencora; International Paper,ETN; NSC; COR; IP,Eaton Corporation: Independent director; Norfolk Southern: Independent director; Cencora: Director; International Paper: Director,/eaton/people/lori-ryerkerk
 marianne-brown,Marianne C. Brown,4,Charles Schwab; IBM; Akamai Technologies; Northrop Grumman,SCHW; IBM; AKAM; NOC,Charles Schwab: Independent director; IBM: Independent director; Akamai Technologies: Director; Northrop Grumman: Director,/charles-schwab/people/marianne-brown
-marissa-mayer,Marissa A. Mayer,4,Walmart; AT&T; Hilton Worldwide; Starbucks,WMT; T; HLT; SBUX,Walmart: Independent director; AT&T: Director; Hilton Worldwide: Director; Starbucks: Director,/walmart/people/marissa-mayer
+marissa-mayer-att,Marissa A. Mayer,4,AT&T; Walmart; Hilton Worldwide; Starbucks,T; WMT; HLT; SBUX,AT&T: Independent director; Walmart: Independent director; Hilton Worldwide: Director; Starbucks: Director,/att/people/marissa-mayer-att
 mark-weinberger,Mark A. Weinberger,4,Johnson & Johnson; JPMorgan Chase; Saudi Aramco; MetLife,JNJ; JPM; 2222; MET,Johnson & Johnson: Independent director; JPMorgan Chase: Independent director; Saudi Aramco: Independent director; MetLife: Director,/johnson-johnson/people/mark-weinberger
 mark-blinn,Mark Blinn,4,Texas Instruments; Emerson Electric; Globe Life; Qnity Electronics,TXN; EMR; GL; Q,Texas Instruments: Independent director; Emerson Electric: Director; Globe Life: Director; Qnity Electronics: Director,/texas-instruments/people/mark-blinn
 mary-hogan-preusse,Mary Hogan Preusse,4,Digital Realty; Host Hotels & Resorts; Kimco Realty; Realty Income,DLR; HST; KIM; O,Digital Realty: Director; Host Hotels & Resorts: Director; Kimco Realty: Director; Realty Income: Director,/digital-realty#mary-hogan-preusse
@@ -21,7 +21,7 @@ anders-gustafsson,Anders Gustafsson,3,International Paper; NetApp; Zebra Technol
 anne-gates,Anne Gates,3,Kroger; Raymond James Financial; Tapestry,KR; RJF; TPR,Kroger: Director; Raymond James Financial: Director; Tapestry: Director,/kroger#anne-gates
 anthony-r-foxx,Anthony R. Foxx,3,CDW; Martin Marietta Materials; NXP Semiconductors,CDW; MLM; NXPI,CDW: Director; Martin Marietta Materials: Director; NXP Semiconductors: Director,/cdw#anthony-r-foxx
 arnold-donald,Arnold Donald,3,Salesforce; Bank of America; GE Vernova,CRM; BAC; GEV,Salesforce: Lead Independent Director; Bank of America: Independent director; GE Vernova: Independent director,/salesforce/people/arnold-donald
-bertram-l-scott,Bertram L. Scott,3,Becton Dickinson; Dollar Tree; Lowe's,BDX; DLTR; LOW,Becton Dickinson: Director; Dollar Tree: Director; Lowe's: Director,/becton-dickinson#bertram-l-scott
+bertram-scott,Bertram L. Scott,3,Lowe's; Becton Dickinson; Dollar Tree,LOW; BDX; DLTR,Lowe's: Independent director; Becton Dickinson: Director; Dollar Tree: Director,/lowes/people/bertram-scott
 carla-harris,Carla A. Harris,3,Walmart; Cummins; MetLife,WMT; CMI; MET,Walmart: Independent director; Cummins: Director; MetLife: Director,/walmart/people/carla-harris
 carmine-sibio,Carmine Di Sibio,3,Microsoft; PayPal; Prudential Financial,MSFT; PYPL; PRU,Microsoft: Independent director; PayPal: Director; Prudential Financial: Director,/microsoft/people/carmine-sibio
 cesar-conde,Cesar Conde,3,PepsiCo; Walmart; Ralph Lauren,PEP; WMT; RL,PepsiCo: Presiding Director · Independent; Walmart: Independent director; Ralph Lauren: Director,/pepsico/people/cesar-conde
@@ -31,7 +31,7 @@ christopher-williams,Christopher J. Williams,3,Union Pacific; Ameriprise Financi
 cynthia-warner,Cynthia J. Warner,3,Chevron; Bloom Energy; Sempra,CVX; BE; SRE,Chevron: Independent director; Bloom Energy: Director; Sempra: Director,/chevron/people/cynthia-warner
 cynthia-jamison,Cynthia Jamison,3,Sunbelt Rentals; Darden Restaurants; International Flavors & Fragrances,SUNB; DRI; IFF,Sunbelt Rentals: Independent director; Darden Restaurants: Director; International Flavors & Fragrances: Director,/sunbelt-rentals/people/cynthia-jamison
 daniel-comas,Daniel L. Comas,3,Danaher Corporation; Fortive; Veralto,DHR; FTV; VLTO,Danaher Corporation: Director; Fortive: Director; Veralto: Director,/danaher/people/daniel-comas
-darryl-wilson,Darryl L. Wilson,3,NextEra Energy; Eaton; Solventum,NEE; ETN; SOLV,NextEra Energy: Independent director; Eaton: Director; Solventum: Director,/nextera-energy/people/darryl-wilson
+darryl-wilson,Darryl L. Wilson,3,Eaton Corporation; NextEra Energy; Solventum,ETN; NEE; SOLV,Eaton Corporation: Independent director; NextEra Energy: Independent director; Solventum: Director,/eaton/people/darryl-wilson
 david-p-abney,David P. Abney,3,Freeport-McMoRan; Northrop Grumman; Target,FCX; NOC; TGT,Freeport-McMoRan: Director; Northrop Grumman: Director; Target: Director,/freeport-mcmoran#david-p-abney
 david-seaton,David T. Seaton,3,ConocoPhillips; Newmont; The Mosaic Company,COP; NEM; MOS,ConocoPhillips: Independent director; Newmont: Director; The Mosaic Company: Director,/conocophillips/people/david-seaton
 dawn-c-willoughby,Dawn C. Willoughby,3,International Flavors & Fragrances; TE Connectivity; The J.M. Smucker Company,IFF; TEL; SJM,International Flavors & Fragrances: Director; TE Connectivity: Director; The J.M. Smucker Company: Director,/international-flavors-fragrances#dawn-c-willoughby
@@ -59,17 +59,19 @@ kermit-crawford,Kermit R. Crawford,3,Visa; Allstate; C.H. Robinson,V; ALL; CHRW,
 kim-rucker,Kim K. W. Rucker,3,GE Vernova; HP; Marathon Petroleum,GEV; HPQ; MPC,GE Vernova: Independent director; HP: Director; Marathon Petroleum: Director,/ge-vernova/people/kim-rucker
 kimberly-ross,Kimberly A. Ross,3,Cigna; KKR & Co.; Northrop Grumman,CI; KKR; NOC,Cigna: Independent director; KKR & Co.: Director; Northrop Grumman: Director,/cigna/people/kimberly-ross
 kirk-hachigian,Kirk S. Hachigian,3,NextEra Energy; L3Harris; Paccar,NEE; LHX; PCAR,NextEra Energy: Independent director; L3Harris: Director; Paccar: Director,/nextera-energy/people/kirk-hachigian
+leanne-caret,Leanne G. Caret,3,Deere & Company; RTX; Keurig Dr Pepper,DE; RTX; KDP,Deere & Company: Independent director; RTX: Independent director; Keurig Dr Pepper: Director,/deere-company/people/leanne-caret
 lewis-chew,Lewis Chew,3,Arista Networks; Intuitive Surgical; Cadence Design Systems,ANET; ISRG; CDNS,Arista Networks: Independent director; Intuitive Surgical: Independent director; Cadence Design Systems: Director,/arista-networks/people/lewis-chew
 linda-jojo,Linda P. Jojo,3,Bunge Global; Exelon; Norwegian Cruise Line Holdings,BG; EXC; NCLH,Bunge Global: Director; Exelon: Director; Norwegian Cruise Line Holdings: Director,/bunge-global#linda-jojo
+linnie-haynesworth,Linnie M. Haynesworth,3,Micron; Automatic Data Processing; Truist Financial,MU; ADP; TFC,Micron: Independent director; Automatic Data Processing: Director; Truist Financial: Director,/micron/people/linnie-haynesworth
 lionel-nowell,Lionel L. Nowell III,3,Bank of America; Ecolab; Textron,BAC; ECL; TXT,Bank of America: Lead Independent Director; Ecolab: Director; Textron: Director,/bank-of-america/people/lionel-nowell
 louis-v-pinkham,Louis V. Pinkham,3,Allegion; Jacobs Solutions; Pentair,ALLE; J; PNR,Allegion: Director; Jacobs Solutions: Director; Pentair: Director,/allegion#louis-v-pinkham
 lydia-h-kennard,Lydia H. Kennard,3,Freeport-McMoRan; Prologis; Vulcan Materials Company,FCX; PLD; VMC,Freeport-McMoRan: Director; Prologis: Director; Vulcan Materials Company: Director,/freeport-mcmoran#lydia-h-kennard
 lynn-dugle,Lynn A. Dugle,3,Micron; EOG Resources; TE Connectivity,MU; EOG; TEL,Micron: Lead Independent Director; EOG Resources: Independent director; TE Connectivity: Director,/micron/people/lynn-dugle
-lynn-good,Lynn J. Good,3,Caterpillar; Morgan Stanley; Boeing,CAT; MS; BA,Caterpillar: Independent director; Morgan Stanley: Independent director; Boeing: Director,/caterpillar/people/lynn-good
-lynne-m-doughtie,Lynne M. Doughtie,3,Boeing; McKesson; Workday,BA; MCK; WDAY,Boeing: Director; McKesson: Director; Workday: Director,/boeing#lynne-m-doughtie
+lynn-good,Lynn J. Good,3,Boeing; Caterpillar; Morgan Stanley,BA; CAT; MS,Boeing: Independent director; Caterpillar: Independent director; Morgan Stanley: Independent director,/boeing/people/lynn-good
+lynne-doughtie,Lynne M. Doughtie,3,Boeing; McKesson; Workday,BA; MCK; WDAY,Boeing: Independent director; McKesson: Director; Workday: Director,/boeing/people/lynne-doughtie
 maria-henry,Maria G. Henry,3,NextEra Energy; General Mills; Nike,NEE; GIS; NKE,NextEra Energy: Independent director; General Mills: Director; Nike: Director,/nextera-energy/people/maria-henry
 maria-martinez,Maria Martinez,3,Bank of America; McKesson; Tyson Foods,BAC; MCK; TSN,Bank of America: Independent director; McKesson: Director; Tyson Foods: Director,/bank-of-america/people/maria-martinez
-maria-morris,Maria R. Morris,3,Wells Fargo; Allstate; S&P Global,WFC; ALL; SPGI,Wells Fargo: Independent director; Allstate: Director; S&P Global: Director,/wells-fargo/people/maria-morris
+maria-morris,Maria Morris,3,S&P Global; Wells Fargo; Allstate,SPGI; WFC; ALL,S&P Global: Independent director; Wells Fargo: Independent director; Allstate: Director,/sp-global/people/maria-morris
 martina-hund-mejean,Martina Hund-Mejean,3,GE Vernova; Colgate-Palmolive; Prudential Financial,GEV; CL; PRU,GE Vernova: Independent director; Colgate-Palmolive: Director; Prudential Financial: Director,/ge-vernova/people/martina-hund-mejean
 mercedes-johnson,Mercedes Johnson,3,Analog Devices; Synopsys; Teradyne,ADI; SNPS; TER,Analog Devices: Independent director; Synopsys: Independent director; Teradyne: Director,/analog-devices/people/mercedes-johnson
 michael-w-lamach,Michael W. Lamach,3,Honeywell Technologies; Nucor; PPG Industries,HON; NUE; PPG,Honeywell Technologies: Director; Nucor: Director; PPG Industries: Director,/honeywell-technologies#michael-w-lamach
@@ -86,17 +88,18 @@ perry-traquina,Perry M. Traquina,3,Morgan Stanley; Allstate; eBay,MS; ALL; EBAY,
 peter-shimer,Peter A. Shimer,3,Cisco; Korn Ferry; Synopsys,CSCO; KFY; SNPS,Cisco: Independent director; Korn Ferry: Independent director; Synopsys: Independent director,/cisco/people/peter-shimer
 peter-henry,Peter B. Henry,3,Analog Devices; Citigroup; Nike,ADI; C; NKE,Analog Devices: Independent director; Citigroup: Independent director; Nike: Director,/analog-devices/people/peter-henry
 pierre-r-breber,Pierre R. Breber,3,Clorox; Paccar; Southwest Airlines,CLX; PCAR; LUV,Clorox: Director; Paccar: Director; Southwest Airlines: Director,/clorox#pierre-r-breber
+priscilla-almodovar,Priscilla Almodovar,3,Fifth Third Bancorp; Realty Income; The Hartford,FITB; O; HIG,Fifth Third Bancorp: Director; Realty Income: Director; The Hartford: Director,/fifth-third-bancorp#priscilla-almodovar
 rayford-wilkins,"Rayford Wilkins, Jr.",3,Caterpillar; Morgan Stanley; Valero Energy,CAT; MS; VLO,Caterpillar: Independent director; Morgan Stanley: Independent director; Valero Energy: Director,/caterpillar/people/rayford-wilkins
 richard-davis,Richard K. Davis,3,Mastercard; Wells Fargo; Dow,MA; WFC; DOW,Mastercard: Independent director; Wells Fargo: Independent director; Dow: Director,/mastercard/people/richard-davis
 richard-l-clemmer,Richard L. Clemmer,3,HP; Seagate Technology; Skyworks Solutions,HPQ; STX; SWKS,HP: Director; Seagate Technology: Director; Skyworks Solutions: Director,/hp#richard-l-clemmer
-robert-moritz,"Robert E. Moritz, Jr.",3,Walmart; Northern Trust; S&P Global,WMT; NTRS; SPGI,Walmart: Independent director; Northern Trust: Director; S&P Global: Director,/walmart/people/robert-moritz
 robert-swan,Robert H. Swan,3,Micron; Automatic Data Processing; Nike,MU; ADP; NKE,Micron: Independent director; Automatic Data Processing: Director; Nike: Director,/micron/people/robert-swan
+robert-moritz-sp-global,Robert Moritz,3,S&P Global; Walmart; Northern Trust,SPGI; WMT; NTRS,S&P Global: Independent director; Walmart: Independent director; Northern Trust: Director,/sp-global/people/robert-moritz-sp-global
 roland-a-hernandez,Roland A. Hernandez,3,Fox; Take-Two Interactive; U.S. Bancorp,FOX; TTWO; USB,Fox: Director; Take-Two Interactive: Director; U.S. Bancorp: Director,/fox#roland-a-hernandez
 roxanne-austin,Roxanne S. Austin,3,AbbVie; CrowdStrike; Verizon,ABBV; CRWD; VZ,AbbVie: Lead Independent Director; CrowdStrike: Independent director; Verizon: Independent director,/abbvie/people/roxanne-austin
 sandra-s-wijnberg,Sandra S. Wijnberg,3,Automatic Data Processing; Cognizant; T. Rowe Price,ADP; CTSH; TROW,Automatic Data Processing: Director; Cognizant: Director; T. Rowe Price: Director,/automatic-data-processing#sandra-s-wijnberg
 sara-lewis,Sara Grootwassink Lewis,3,Weyerhaeuser; Freeport-McMoRan; Healthpeak Properties,WY; FCX; DOC,Weyerhaeuser: Independent director; Freeport-McMoRan: Director; Healthpeak Properties: Director,/weyerhaeuser/people/sara-lewis
 scott-gottlieb,Scott Gottlieb,3,Pfizer; UnitedHealth Group; Illumina,PFE; UNH; ILMN,Pfizer: Independent director; UnitedHealth Group: Independent director; Illumina: Director,/pfizer/people/scott-gottlieb
-sheri-mccoy,Sheri McCoy,3,AstraZeneca; Kimberly-Clark; Stryker,AZN; KMB; SYK,AstraZeneca: Independent director; Kimberly-Clark: Director; Stryker: Director,/astrazeneca/people/sheri-mccoy
+sherilyn-mccoy,Sherilyn S. McCoy,3,Stryker Corporation; AstraZeneca; Kimberly-Clark,SYK; AZN; KMB,Stryker Corporation: Lead Independent Director; AstraZeneca: Independent director; Kimberly-Clark: Director,/stryker/people/sherilyn-mccoy
 stephen-pagliuca,Stephen G. Pagliuca,3,Coherent; Gartner; Norwegian Cruise Line Holdings,COHR; IT; NCLH,Coherent: Director; Gartner: Director; Norwegian Cruise Line Holdings: Director,/coherent#stephen-pagliuca
 susan-schwab,Susan C. Schwab,3,Caterpillar; FedEx; Marriott International,CAT; FDX; MAR,Caterpillar: Independent director; FedEx: Director; Marriott International: Director,/caterpillar/people/susan-schwab
 susan-carter,Susan K. Carter,3,Amcor; ON Semiconductor; Stanley Black & Decker,AMCR; ON; SWK,Amcor: Director; ON Semiconductor: Director; Stanley Black & Decker: Director,/amcor#susan-carter
@@ -113,14 +116,14 @@ warner-l-baxter,Warner L. Baxter,3,Quanta Services; U.S. Bancorp; WEC Energy Gro
 wayne-a-i-frederick,Wayne A. I. Frederick,3,Humana; Insulet; Workday,HUM; PODD; WDAY,Humana: Director; Insulet: Director; Workday: Director,/humana#wayne-a-i-frederick
 wayne-hewett,Wayne M. Hewett,3,Home Depot; Wells Fargo; United Parcel Service,HD; WFC; UPS,Home Depot: Independent director; Wells Fargo: Independent director; United Parcel Service: Director,/home-depot/people/wayne-hewett
 wesley-bush,Wesley Bush,3,GE Aerospace; Dow; General Motors,GE; DOW; GM,GE Aerospace: Lead Independent Director; Dow: Director; General Motors: Director,/ge-aerospace/people/wesley-bush
-william-e-kennard,William E. Kennard,3,AT&T; Ford Motor Company; MetLife,T; F; MET,AT&T: Director; Ford Motor Company: Director; MetLife: Director,/att#william-e-kennard
+william-kennard,William E. Kennard,3,AT&T; Ford Motor Company; MetLife,T; F; MET,AT&T: Lead Independent Director; Ford Motor Company: Director; MetLife: Director,/att/people/william-kennard
 christine-simons,A. Christine Simons,2,Micron; Autodesk,MU; ADSK,Micron: Independent director; Autodesk: Director,/micron/people/christine-simons
 aart-de-geus,Aart J. de Geus,2,Synopsys; Applied Materials,SNPS; AMAT,"Synopsys: CHAIR, Executive Chair; Applied Materials: Independent director",/synopsys/people/aart-de-geus
 abraham-schot,Abraham Schot,2,Shell; Cognizant,SHEL; CTSH,Shell: Independent director; Cognizant: Director,/shell/people/abraham-schot
 adam-h-schechter,Adam H. Schechter,2,Labcorp; DaVita,LH; DVA,"Labcorp: CEO, CEO & Director; DaVita: Director",/labcorp#adam-h-schechter
 adena-t-friedman,Adena T. Friedman,2,Nasdaq; Intuit,NDAQ; INTU,"Nasdaq: CEO, CEO & Director; Intuit: Director",/nasdaq#adena-t-friedman
 adriane-brown,Adriane M. Brown,2,Axon Enterprise; eBay,AXON; EBAY,Axon Enterprise: Director; eBay: Director,/axon-enterprise#adriane-brown
-akhil-johri,Akhil Johri,2,Boeing; Cardinal Health,BA; CAH,Boeing: Director; Cardinal Health: Director,/boeing#akhil-johri
+akhil-johri,Akhil Johri,2,Boeing; Cardinal Health,BA; CAH,Boeing: Independent director; Cardinal Health: Director,/boeing/people/akhil-johri
 alan-wilson,Alan D. Wilson,2,Smurfit Westrock; T. Rowe Price,SW; TROW,Smurfit Westrock: Independent director; T. Rowe Price: Director,/smurfit-westrock/people/alan-wilson
 alberto-weisser,Alberto Weisser,2,Linde plc; PepsiCo,LIN; PEP,Linde plc: Independent director; PepsiCo: Independent director,/linde-plc/people/alberto-weisser
 alexander-karsner,Alexander A. Karsner,2,Applied Materials; ExxonMobil,AMAT; XOM,Applied Materials: Independent director; ExxonMobil: Independent director,/applied-materials/people/alexander-karsner
@@ -128,7 +131,6 @@ alexander-cutler,Alexander M. Cutler,2,KeyCorp; DuPont,KEY; DD,KeyCorp: Independ
 alfred-f-kelly-jr,"Alfred F. Kelly, Jr.",2,General Motors; Prologis,GM; PLD,General Motors: Director; Prologis: Director,/general-motors#alfred-f-kelly-jr
 alfred-lin,Alfred Lin,2,Airbnb; DoorDash,ABNB; DASH,Airbnb: Independent director; DoorDash: Director,/airbnb/people/alfred-lin
 alyssa-henry,Alyssa H. Henry,2,Intel; PayPal,INTC; PYPL,Intel: Independent director; PayPal: Director,/intel/people/alyssa-henry
-amal-johnson,Amal M. Johnson,2,Intuitive Surgical; Essex Property Trust,ISRG; ESS,Intuitive Surgical: Independent director; Essex Property Trust: Director,/intuitive-surgical/people/amal-johnson
 amin-nasser,Amin H. Nasser,2,Saudi Aramco; BlackRock,2222; BLK,"Saudi Aramco: CEO, Executive director; BlackRock: Independent director",/saudi-aramco/people/amin-nasser
 amy-a-wendell,Amy A. Wendell,2,Baxter International; Solventum,BAX; SOLV,Baxter International: Director; Solventum: Director,/baxter-international#amy-a-wendell
 amy-banse,Amy Banse,2,Adobe; Lennar,ADBE; LEN,Adobe: Independent director; Lennar: Director,/adobe/people/amy-banse
@@ -137,7 +139,7 @@ andre-j-hawaux,André J. Hawaux,2,PulteGroup; Tractor Supply,PHM; TSCO,PulteGrou
 andrea-goldsmith,Andrea J. Goldsmith,2,Intel; Crown Castle,INTC; CCI,Intel: Independent director; Crown Castle: Director,/intel/people/andrea-goldsmith
 andres-r-gluski,Andrés R. Gluski,2,AES; Waste Management,AES; WM,AES: Director; Waste Management: Director,/aes#andres-r-gluski
 andrew-campion,Andrew Campion,2,Skydance; Williams-Sonoma,SKYD; WSM,Skydance: Director; Williams-Sonoma: Director,/skydance#andrew-campion
-andrew-k-silvernail,Andrew K. Silvernail,2,International Paper; Stryker,IP; SYK,"International Paper: CEO, CEO & Director; Stryker: Director",/international-paper#andrew-k-silvernail
+andrew-silvernail,Andrew K. Silvernail,2,International Paper; Stryker Corporation,IP; SYK,"International Paper: CEO, CEO & Director; Stryker Corporation: Independent director",/international-paper#andrew-k-silvernail
 andrew-liveris,Andrew N. Liveris,2,IBM; Saudi Aramco,IBM; 2222,IBM: Independent director; Saudi Aramco: Independent director,/ibm/people/andrew-liveris
 angela-ahrendts,Angela Ahrendts,2,Airbnb; Ralph Lauren,ABNB; RL,Airbnb: Independent director; Ralph Lauren: Director,/airbnb/people/angela-ahrendts
 anil-chakravarthy,Anil Chakravarthy,2,Adobe; Fidelity National Information Services,ADBE; FIS,"Adobe: CEO, Executive director; Fidelity National Information Services: Director",/adobe/people/anil-chakravarthy
@@ -152,6 +154,7 @@ annette-k-clayton,Annette K. Clayton,2,Duke Energy; NXP Semiconductors,DUK; NXPI
 anthony-capuano,Anthony Capuano,2,Marriott International; McDonald’s,MAR; MCD,"Marriott International: CEO, CEO & Director; McDonald’s: Independent director",/marriott-international#anthony-g-capuano
 anthony-j-guzzi,Anthony J. Guzzi,2,Emcor; Hubbell Incorporated,EME; HUBB,"Emcor: CEO, CEO & Director; Hubbell Incorporated: Director",/emcor#anthony-j-guzzi
 antonio-f-neri,Antonio F. Neri,2,Hewlett Packard Enterprise; Elevance Health,HPE; ELV,"Hewlett Packard Enterprise: CEO, CEO & Director; Elevance Health: Director",/hewlett-packard-enterprise#antonio-f-neri
+anya-weaving,Anya Weaving,2,APA; Sempra,APA; SRE,APA: Director; Sempra: Director,/apa#anya-weaving
 archana-deskus,Archana Deskus,2,Cognizant; Global Payments,CTSH; GPN,Cognizant: Director; Global Payments: Director,/cognizant#archana-deskus
 ari-bousbib,Ari Bousbib,2,IQVIA; Home Depot,IQV; HD,"IQVIA: CEO, CEO & Director; Home Depot: Independent director",/iqvia#ari-bousbib
 art-a-garcia,Art A. Garcia,2,American Electric Power; Raymond James Financial,AEP; RJF,American Electric Power: Director; Raymond James Financial: Director,/american-electric-power#art-a-garcia
@@ -165,15 +168,15 @@ barbara-snyder,Barbara R. Snyder,2,KeyCorp; Progressive Corporation,KEY; PGR,Key
 barry-diller,Barry Diller,2,Expedia Group; MGM Resorts,EXPE; MGM,Expedia Group: Director; MGM Resorts: Director,/expedia-group#barry-diller
 benjamin-w-schall,Benjamin W. Schall,2,Vivmark Residential; PulteGroup,VMRK; PHM,"Vivmark Residential: CEO, CEO & Director; PulteGroup: Director",/vivmark-residential#benjamin-w-schall
 bernard-harris,"Bernard A. Harris, Jr.",2,RTX; Solventum,RTX; SOLV,RTX: Independent director; Solventum: Director,/rtx/people/bernard-harris
-beth-e-mooney,Beth E. Mooney,2,AT&T; Ford Motor Company,T; F,AT&T: Director; Ford Motor Company: Director,/att#beth-e-mooney
+beth-mooney,Beth E. Mooney,2,AT&T; Ford Motor Company,T; F,AT&T: Independent director; Ford Motor Company: Director,/att/people/beth-mooney
 bethany-mayer,Bethany J. Mayer,2,Lam Research; Hewlett Packard Enterprise,LRCX; HPE,Lam Research: Independent director; Hewlett Packard Enterprise: Director,/lam-research/people/bethany-mayer
 birgit-conix,Birgit Conix,2,ASML; AstraZeneca,ASML; AZN,ASML: Member of the Supervisory Board · Independent; AstraZeneca: Independent director,/asml/people/birgit-conix
+borje-ekholm,Börje Ekholm,2,Nasdaq; Trimble,NDAQ; TRMB,Nasdaq: Director; Trimble: Director,/nasdaq#borje-ekholm
 brad-smith,Brad D. Smith,2,Amazon; JPMorgan Chase,AMZN; JPM,Amazon: Independent director; JPMorgan Chase: Independent director,/amazon/people/brad-smith
 bradley-halverson,Bradley M. Halverson,2,Constellation Energy; Sysco,CEG; SYY,Constellation Energy: Director; Sysco: Director,/constellation-energy#bradley-halverson
 brendan-t-cavanagh,Brendan T. Cavanagh,2,SBA Communications; Consolidated Edison,SBAC; ED,"SBA Communications: CEO, CEO & Director; Consolidated Edison: Director",/sba-communications#brendan-t-cavanagh
 brett-biggs,Brett Biggs,2,Procter & Gamble; J.B. Hunt,PG; JBHT,Procter & Gamble: Independent director; J.B. Hunt: Director,/procter-gamble/people/brett-biggs
 brian-c-cornell,Brian C. Cornell,2,Target; Yum! Brands,TGT; YUM,Target: Director; Yum! Brands: Director,/target#brian-c-cornell
-brian-rogers,Brian C. Rogers,2,RTX; Lowe's,RTX; LOW,RTX: Independent director; Lowe's: Director,/rtx/people/brian-rogers
 brian-h-sharples,Brian H. Sharples,2,eBay; GoDaddy,EBAY; GDDY,eBay: Director; GoDaddy: Director,/ebay#brian-h-sharples
 brian-j-lee,Brian J. Lee,2,KKR & Co.; PayPal,KKR; PYPL,KKR & Co.: Director; PayPal: Director,/kkr#brian-j-lee
 brian-s-tyler,Brian S. Tyler,2,McKesson; Republic Services,MCK; RSG,"McKesson: CEO, CEO & Director; Republic Services: Director",/mckesson#brian-s-tyler
@@ -192,13 +195,17 @@ calvin-g-butler-jr,"Calvin G. Butler, Jr.",2,Exelon; Emerson Electric,EXC; EMR,"
 carol-j-burt,Carol J. Burt,2,IQVIA; ResMed,IQV; RMD,IQVIA: Director; ResMed: Director,/iqvia#carol-j-burt
 carol-tome,Carol Tomé,2,United Parcel Service; Verizon,UPS; VZ,"United Parcel Service: CEO, CEO & Director; Verizon: Independent director",/united-parcel-service#carol-b-tome
 caroline-dorsa,Caroline Dorsa,2,Duke Energy; Illumina,DUK; ILMN,Duke Energy: Director; Illumina: Director,/duke-energy#caroline-dorsa
+carolyn-everson,Carolyn Everson,2,Coca-Cola; Walt Disney,KO; DIS,Coca-Cola: Independent director; Walt Disney: Independent director,/coca-cola/people/carolyn-everson
 carrie-cox,Carrie Cox,2,Texas Instruments; Solventum,TXN; SOLV,Texas Instruments: Independent director; Solventum: Director,/texas-instruments/people/carrie-cox
 cassandra-santos,Cassandra Santos,2,DTE Energy; Omnicom Group,DTE; OMC,DTE Energy: Director; Omnicom Group: Director,/dte-energy#cassandra-santos
 catherine-lesjak,Catherine Lesjak,2,GE Aerospace; GE HealthCare,GE; GEHC,GE Aerospace: Independent director; GE HealthCare: Director,/ge-aerospace/people/catherine-lesjak
 charlene-t-begley,Charlene T. Begley,2,Hilton Worldwide; Nasdaq,HLT; NDAQ,Hilton Worldwide: Director; Nasdaq: Director,/hilton-worldwide#charlene-t-begley
 charles-bergh,Charles (Chip) Bergh,2,Lululemon; HP,LULU; HPQ,Lululemon: Independent director; HP: Director,/lululemon/people/charles-bergh
+charles-phillips,Charles E. Phillips,2,American Express; Verizon,AXP; VZ,American Express: Independent director; Verizon: Independent director,/american-express/people/charles-phillips
+charles-giancarlo,Charles Giancarlo,2,Everpure; Arista Networks,P; ANET,"Everpure: CEO, CEO & Director; Arista Networks: Independent director",/everpure#charles-giancarlo
 charles-h-noski,Charles H. Noski,2,Booking Holdings; Hewlett Packard Enterprise,BKNG; HPE,Booking Holdings: Director; Hewlett Packard Enterprise: Director,/booking-holdings#charles-h-noski
 charles-robbins,Charles H. Robbins,2,Cisco; BlackRock,CSCO; BLK,"Cisco: CEO, Executive chair; BlackRock: Independent director",/cisco/people/charles-robbins
+charles-j-meyers,Charles J. Meyers,2,American Electric Power; Equinix,AEP; EQIX,American Electric Power: Director; Equinix: Director,/american-electric-power#charles-j-meyers
 charles-crisp,Charles R. Crisp,2,EOG Resources; Targa Resources,EOG; TRGP,EOG Resources: Independent director; Targa Resources: Director,/eog-resources/people/charles-crisp
 charles-w-hooper,Charles W. Hooper,2,APA; General Dynamics,APA; GD,APA: Director; General Dynamics: Director,/apa#charles-w-hooper
 charles-scharf,Charles W. Scharf,2,Wells Fargo; Microsoft,WFC; MSFT,"Wells Fargo: CEO, Executive chair; Microsoft: Independent director",/wells-fargo/people/charles-scharf
@@ -229,6 +236,7 @@ craig-macnab,Craig Macnab,2,American Tower; Vici Properties,AMT; VICI,American T
 craig-s-billings,Craig S. Billings,2,Wynn Resorts; AppLovin,WYNN; APP,"Wynn Resorts: CEO, CEO & Director; AppLovin: Director",/wynn-resorts#craig-s-billings
 cristiano-amon,Cristiano R. Amon,2,Qualcomm; Adobe,QCOM; ADBE,"Qualcomm: CEO, Executive director; Adobe: Independent director",/qualcomm/people/cristiano-amon
 cyrus-taraporevala,Cyrus Taraporevala,2,Pfizer; Shell,PFE; SHEL,Pfizer: Independent director; Shell: Independent director,/pfizer/people/cyrus-taraporevala
+dallas-clement,Dallas S. Clement,2,Charter Communications; Truist Financial,CHTR; TFC,Charter Communications: Director; Truist Financial: Director,/charter-communications#dallas-clement
 dambisa-moyo,Dambisa F. Moyo,2,Chevron; Starbucks,CVX; SBUX,Chevron: Independent director; Starbucks: Director,/chevron/people/dambisa-moyo
 daniel-pinto,Daniel E. Pinto,2,Johnson & Johnson; Intercontinental Exchange,JNJ; ICE,Johnson & Johnson: Independent director; Intercontinental Exchange: Director,/johnson-johnson/people/daniel-pinto
 daniel-j-brutto,Daniel J. Brutto,2,Illinois Tool Works; Sysco,ITW; SYY,Illinois Tool Works: Director; Sysco: Director,/illinois-tool-works#daniel-j-brutto
@@ -242,7 +250,7 @@ david-c-habiger,David C. Habiger,2,Boston Scientific; Reddit,BSX; RDDT,Boston Sc
 david-g-dewalt,David G. DeWalt,2,Delta Air Lines; Exelon,DAL; EXC,Delta Air Lines: Director; Exelon: Director,/delta-air-lines#david-g-dewalt
 david-grain,David Grain,2,Dell Technologies; Southern Company,DELL; SO,Dell Technologies: Independent director; Southern Company: Director,/dell-technologies/people/david-grain
 david-b-smith-jr,"David H. B. Smith, Jr.",2,Illinois Tool Works; Northern Trust,ITW; NTRS,Illinois Tool Works: Director; Northern Trust: Director,/illinois-tool-works#david-b-smith-jr
-david-l-gitlin,David L. Gitlin,2,Carrier Global; Boeing,CARR; BA,"Carrier Global: CEO, CEO & Director; Boeing: Director",/carrier-global#david-l-gitlin
+david-gitlin,David L. Gitlin,2,Carrier Global; Boeing,CARR; BA,"Carrier Global: CEO, CEO & Director; Boeing: Independent director",/carrier-global#david-l-gitlin
 david-m-moffett,David M. Moffett,2,CSX; PayPal,CSX; PYPL,CSX: Director; PayPal: Director,/csx#david-m-moffett
 david-p-bozeman,David P. Bozeman,2,C.H. Robinson; 3M,CHRW; MMM,"C.H. Robinson: CEO, CEO & Director; 3M: Director",/ch-robinson#david-p-bozeman
 david-ricks,David Ricks,2,Eli Lilly; Adobe,LLY; ADBE,"Eli Lilly: CEO, Executive chair; Adobe: Independent director",/eli-lilly/people/david-ricks
@@ -253,6 +261,7 @@ david-dorman,David W. Dorman,2,Dell Technologies; PayPal,DELL; PYPL,Dell Technol
 david-gibbs,David W. Gibbs,2,Amgen; PepsiCo,AMGN; PEP,Amgen: Independent director; PepsiCo: Independent director,/amgen/people/david-gibbs
 david-w-kenny,David W. Kenny,2,Automatic Data Processing; Best Buy,ADP; BBY,Automatic Data Processing: Director; Best Buy: Director,/automatic-data-processing#david-w-kenny
 david-maclennan,David W. MacLennan,2,Caterpillar; Ecolab,CAT; ECL,Caterpillar: Independent director; Ecolab: Director,/caterpillar/people/david-maclennan
+dean-seavers,Dean L. Seavers,2,Ametek; CenterPoint Energy,AME; CNP,Ametek: Director; CenterPoint Energy: Director,/ametek#dean-seavers
 deborah-hopkins,Deborah C. Hopkins,2,Union Pacific; Marsh McLennan,UNP; MRSH,Union Pacific: Independent director; Marsh McLennan: Director,/union-pacific/people/deborah-hopkins
 deborah-ellinger,Deborah Ellinger,2,Chewy; Synchrony Financial,CHWY; SYF,Chewy: Independent director; Synchrony Financial: Director,/chewy/people/deborah-ellinger
 deborah-caplan,Deborah H. Caplan,2,Arthur J. Gallagher & Co.; Mid-America Apartment Communities,AJG; MAA,Arthur J. Gallagher & Co.: Director; Mid-America Apartment Communities: Director,/arthur-j-gallagher#deborah-caplan
@@ -267,7 +276,7 @@ denise-morrison,Denise M. Morrison,2,Visa; Quest Diagnostics,V; DGX,Visa: Indepe
 dennis-nally,Dennis M. Nally,2,Morgan Stanley; Cencora,MS; COR,Morgan Stanley: Independent director; Cencora: Director,/morgan-stanley/people/dennis-nally
 devin-stockfish,Devin W. Stockfish,2,Weyerhaeuser; Xcel Energy,WY; XEL,"Weyerhaeuser: CEO, Executive director; Xcel Energy: Director",/weyerhaeuser/people/devin-stockfish
 devinder-kumar,Devinder Kumar,2,Ciena; Sandisk,CIEN; SNDK,Ciena: Independent director; Sandisk: Director,/ciena/people/devinder-kumar
-diana-l-mckenzie,Diana L. McKenzie,2,MetLife; Vertex Pharmaceuticals,MET; VRTX,MetLife: Director; Vertex Pharmaceuticals: Director,/metlife#diana-l-mckenzie
+diana-mckenzie,Diana McKenzie,2,Vertex Pharmaceuticals; MetLife,VRTX; MET,Vertex Pharmaceuticals: Independent director; MetLife: Director,/vertex-pharmaceuticals/people/diana-mckenzie
 dina-dublon,Dina Dublon,2,PepsiCo; T. Rowe Price,PEP; TROW,PepsiCo: Independent director; T. Rowe Price: Director,/pepsico/people/dina-dublon
 dion-weisler,Dion J. Weisler,2,Intel; Thermo Fisher Scientific,INTC; TMO,Intel: Independent director; Thermo Fisher Scientific: Independent director,/intel/people/dion-weisler
 dmitri-stockton,Dmitri L. Stockton,2,Deere & Company; Target,DE; TGT,Deere & Company: Independent director; Target: Director,/deere-company/people/dmitri-stockton
@@ -282,16 +291,19 @@ edward-d-breen,Edward D. Breen,2,Comcast; DuPont,CMCSA; DD,Comcast: Director; Du
 edward-g-cannizzaro,Edward G. Cannizzaro,2,PG&E; Ross Stores,PCG; ROST,PG&E: Director; Ross Stores: Director,/pge#edward-g-cannizzaro
 edward-j-kelly-iii,"Edward J. Kelly, III",2,Citizens Financial Group; Dollar Tree,CFG; DLTR,Citizens Financial Group: Director; Dollar Tree: Director,/citizens-financial-group#edward-j-kelly-iii
 egon-durban,Egon Durban,2,Dell Technologies; TKO Group Holdings,DELL; TKO,Dell Technologies: Non-independent director; TKO Group Holdings: Director,/dell-technologies/people/egon-durban
+eileen-mallesch,Eileen A. Mallesch,2,Arch Capital Group; Fifth Third Bancorp,ACGL; FITB,Arch Capital Group: Director; Fifth Third Bancorp: Director,/arch-capital-group#eileen-mallesch
 eileen-serra,Eileen M. Serra,2,Capital One; Gartner,COF; IT,Capital One: Director; Gartner: Director,/capital-one#eileen-serra
 eileen-murray,Eileen Murray,2,HSBC; Broadridge Financial Solutions,HSBC; BR,HSBC: Senior Independent Director; Broadridge Financial Solutions: Director,/hsbc/people/eileen-murray
 eileen-paterson,Eileen P. Paterson,2,Constellation Energy; Marathon Petroleum,CEG; MPC,Constellation Energy: Director; Marathon Petroleum: Director,/constellation-energy#eileen-paterson
 elinor-mertz,Elinor Mertz,2,Netflix; DoorDash,NFLX; DASH,Netflix: Independent director; DoorDash: Director,/netflix/people/elinor-mertz
+elisha-w-finney,Elisha W. Finney,2,Mettler Toledo; Viatris,MTD; VTRS,Mettler Toledo: Director; Viatris: Director,/mettler-toledo#elisha-w-finney
 elizabeth-a-smith,Elizabeth A. Smith,2,Brown-Forman; Hilton Worldwide,BF-B; HLT,Brown-Forman: Director; Hilton Worldwide: Director,/brown-forman#elizabeth-a-smith
 elizabeth-e-robinson,Elizabeth E. Robinson,2,BNY Mellon; The Travelers Companies,BNY; TRV,BNY Mellon: Director; The Travelers Companies: Director,/bny#elizabeth-e-robinson
 elizabeth-nabel,Elizabeth G. Nabel,2,Medtronic; Moderna,MDT; MRNA,Medtronic: Independent director; Moderna: Director,/medtronic/people/elizabeth-nabel
 elizabeth-i-holland,Elizabeth I. Holland,2,Federal Realty Investment Trust; Vici Properties,FRT; VICI,Federal Realty Investment Trust: Director; Vici Properties: Director,/federal-realty-investment-trust#elizabeth-i-holland
 elizabeth-l-buse,Elizabeth L. Buse,2,F5; U.S. Bancorp,FFIV; USB,F5: Director; U.S. Bancorp: Director,/f5#elizabeth-l-buse
 ellen-m-zane,Ellen M. Zane,2,Boston Scientific; Synchrony Financial,BSX; SYF,Boston Scientific: Director; Synchrony Financial: Director,/boston-scientific#ellen-m-zane
+ellen-rubin,Ellen Rubin,2,Allegion; Quanta Services,ALLE; PWR,Allegion: Director; Quanta Services: Director,/allegion#ellen-rubin
 elon-musk,Elon Musk,2,SpaceX; Tesla,SPCX; TSLA,"SpaceX: CEO, Executive chair; Tesla: CEO, Executive director",/spacex/people/elon-musk
 eric-brandt,Eric K. Brandt,2,Lam Research; Gen Digital,LRCX; GEN,Lam Research: Independent director; Gen Digital: Director,/lam-research/people/eric-brandt
 eric-l-zinterhofer,Eric L. Zinterhofer,2,Charter Communications; The Estée Lauder Companies,CHTR; EL,Charter Communications: Director; The Estée Lauder Companies: Director,/charter-communications#eric-l-zinterhofer
@@ -321,9 +333,9 @@ geoffrey-martha,Geoffrey S. Martha,2,Medtronic; NextEra Energy,MDT; NEE,"Medtron
 george-kurian,George Kurian,2,NetApp; Cigna,NTAP; CI,"NetApp: CEO, CEO & Director; Cigna: Independent director",/netapp#george-kurian
 george-mrkonic,"George R. Mrkonic, Jr.",2,AutoZone; Ulta Beauty,AZO; ULTA,AutoZone: Independent director; Ulta Beauty: Director,/autozone/people/george-mrkonic
 georgette-d-kiser,Georgette D. Kiser,2,Aflac; Jacobs Solutions,AFL; J,Aflac: Director; Jacobs Solutions: Director,/aflac#georgette-d-kiser
-gerald-johnson,Gerald Johnson,2,Caterpillar; Eaton,CAT; ETN,Caterpillar: Independent director; Eaton: Director,/caterpillar/people/gerald-johnson
+gerald-johnson,Gerald Johnson,2,Caterpillar; Eaton Corporation,CAT; ETN,Caterpillar: Independent director; Eaton Corporation: Independent director,/caterpillar/people/gerald-johnson
 gerardo-i-lopez,Gerardo I. Lopez,2,CBRE Group; Realty Income,CBRE; O,CBRE Group: Director; Realty Income: Director,/cbre-group#gerardo-i-lopez
-giovanni-caforio,Giovanni Caforio,2,Novartis; Stryker,NVS; SYK,Novartis: Independent chair; Stryker: Director,/novartis/people/giovanni-caforio
+glenn-boehnlein,Glenn S. Boehnlein,2,Agilent Technologies; Dexcom,A; DXCM,Agilent Technologies: Director; Dexcom: Director,/agilent-technologies#glenn-boehnlein
 glynis-a-bryan,Glynis A. Bryan,2,Ameriprise Financial; Pinnacle West Capital,AMP; PNW,Ameriprise Financial: Director; Pinnacle West Capital: Director,/ameriprise-financial#glynis-a-bryan
 gordon-nixon,Gordon M. Nixon,2,BlackRock; Fiserv,BLK; FISV,BlackRock: Independent director; Fiserv: Director,/blackrock/people/gordon-nixon
 gordon-smith,Gordon Smith,2,Comcast; Humana,CMCSA; HUM,Comcast: Director; Humana: Director,/comcast#gordon-smith
@@ -333,7 +345,7 @@ graham-smith,Graham Smith,2,Axon Enterprise; GoDaddy,AXON; GDDY,Axon Enterprise:
 gregory-brenneman,Gregory D. Brenneman,2,Home Depot; Baker Hughes,HD; BKR,Home Depot: Lead Independent Director; Baker Hughes: Director,/home-depot/people/gregory-brenneman
 gregory-j-hayes,Gregory J. Hayes,2,Becton Dickinson; Phillips 66,BDX; PSX,Becton Dickinson: Director; Phillips 66: Director,/becton-dickinson#gregory-j-hayes
 gregory-j-moore,Gregory J. Moore,2,DaVita; Fortive,DVA; FTV,DaVita: Director; Fortive: Director,/davita#gregory-j-moore
-gregory-page,Gregory R. Page,2,Deere & Company; Eaton,DE; ETN,Deere & Company: Independent director; Eaton: Director,/deere-company/people/gregory-page
+gregory-page,Gregory R. Page,2,Eaton Corporation; Deere & Company,ETN; DE,Eaton Corporation: Independent chair; Deere & Company: Independent director,/eaton/people/gregory-page
 guy-a-metcalfe,Guy A. Metcalfe,2,CBRE Group; Prologis,CBRE; PLD,CBRE Group: Director; Prologis: Director,/cbre-group#guy-a-metcalfe
 james-dallas,H. James Dallas,2,KeyCorp; Centene,KEY; CNC,KeyCorp: Independent director; Centene: Director,/keycorp/people/james-dallas
 lawrence-culp,"H. Lawrence Culp, Jr.",2,GE Aerospace; GE HealthCare,GE; GEHC,"GE Aerospace: CEO, Executive chair; GE HealthCare: Director",/ge-aerospace/people/lawrence-culp
@@ -342,11 +354,11 @@ herald-chen,Herald Chen,2,AppLovin; GoDaddy,APP; GDDY,AppLovin: Director; GoDadd
 herman-e-bulls,Herman E. Bulls,2,Comfort Systems USA; Host Hotels & Resorts,FIX; HST,Comfort Systems USA: Director; Host Hotels & Resorts: Director,/comfort-systems-usa#herman-e-bulls
 howard-buffett,Howard G. Buffett,2,Berkshire Hathaway; Coca-Cola,BRK-B; KO,Berkshire Hathaway: Non-independent chair; Coca-Cola: Director,/berkshire-hathaway/people/howard-buffett
 howard-ungerleider,Howard I. Ungerleider,2,Air Products; Phillips 66,APD; PSX,Air Products: Director; Phillips 66: Director,/air-products#howard-ungerleider
-hubert-joly,Hubert Joly,2,Johnson & Johnson; S&P Global,JNJ; SPGI,Johnson & Johnson: Independent director; S&P Global: Director,/johnson-johnson/people/hubert-joly
 hugh-grant,Hugh Grant,2,Linde plc; Freeport-McMoRan,LIN; FCX,Linde plc: Independent director; Freeport-McMoRan: Director,/linde-plc/people/hugh-grant
 ilham-kadri,Ilham Kadri,2,A. O. Smith; Baker Hughes,AOS; BKR,A. O. Smith: Director; Baker Hughes: Director,/ao-smith#ilham-kadri
 indra-nooyi,Indra K. Nooyi,2,Amazon; Honeywell Technologies,AMZN; HON,Amazon: Independent director; Honeywell Technologies: Director,/amazon/people/indra-nooyi
 ira-ehrenpreis,Ira Ehrenpreis,2,SpaceX; Tesla,SPCX; TSLA,SpaceX: Independent director; Tesla: Independent director,/spacex/people/ira-ehrenpreis
+irene-esteves,Irene M. Esteves,2,Johnson Controls; Roper Technologies,JCI; ROP,Johnson Controls: Director; Roper Technologies: Director,/johnson-controls#irene-esteves
 iris-knobloch,Iris Knobloch,2,Vail Resorts; Zoetis,MTN; ZTS,Vail Resorts: Independent director; Zoetis: Director,/vail-resorts/people/iris-knobloch
 isabella-goren,Isabella Goren,2,GE Aerospace; Marriott International,GE; MAR,GE Aerospace: Independent director; Marriott International: Director,/ge-aerospace/people/isabella-goren
 erik-fyrwald,J. Erik Fyrwald,2,International Flavors & Fragrances; Eli Lilly,IFF; LLY,"International Flavors & Fragrances: CEO, CEO & Director; Eli Lilly: Independent director",/international-flavors-fragrances#j-erik-fyrwald
@@ -358,6 +370,7 @@ james-a-lico,James A. Lico,2,DuPont; PTC,DD; PTC,DuPont: Director; PTC: Director
 james-b-connor,James B. Connor,2,Healthpeak Properties; Prologis,DOC; PLD,Healthpeak Properties: Director; Prologis: Director,/healthpeak-properties#james-b-connor
 james-fish,"James C. Fish, Jr.",2,Waste Management; Caterpillar,WM; CAT,"Waste Management: CEO, CEO & Director; Caterpillar: Independent director",/waste-management#james-c-fish-jr
 james-farley,"James Farley, Jr.",2,Ford Motor Company; McDonald’s,F; MCD,"Ford Motor Company: CEO, CEO & Director; McDonald’s: Independent director",/ford#james-d-farley-jr
+james-fitterling,James Fitterling,2,Bank of America; 3M,BAC; MMM,Bank of America: Independent director; 3M: Director,/bank-of-america/people/james-fitterling
 james-goetz,James J. Goetz,2,Intel; Palo Alto Networks,INTC; PANW,Intel: Independent director; Palo Alto Networks: Independent director,/intel/people/james-goetz
 james-l-wainscott,James L. Wainscott,2,CSX; Parker Hannifin,CSX; PH,CSX: Director; Parker Hannifin: Director,/csx#james-l-wainscott
 james-mckelvey,James M. McKelvey,2,Block; Emerson Electric,XYZ; EMR,Block: Director; Emerson Electric: Director,/block#james-mckelvey
@@ -382,6 +395,7 @@ jeffrey-immelt,Jeffrey Immelt,2,Bloom Energy; Twilio,BE; TWLO,Bloom Energy: Dire
 jeffrey-n-edwards,Jeffrey N. Edwards,2,American Water Works; Raymond James Financial,AWK; RJF,American Water Works: Director; Raymond James Financial: Director,/american-water-works#jeffrey-n-edwards
 jeffrey-henderson,Jeffrey W. Henderson,2,Qualcomm; Becton Dickinson,QCOM; BDX,Qualcomm: Independent director; Becton Dickinson: Director,/qualcomm/people/jeffrey-henderson
 jennifer-a-parmentier,Jennifer A. Parmentier,2,Parker Hannifin; Nordson,PH; NDSN,"Parker Hannifin: CEO, CEO & Director; Nordson: Director",/parker-hannifin#jennifer-a-parmentier
+jennifer-m-daniels,Jennifer M. Daniels,2,Constellation Brands; Keurig Dr Pepper,STZ; KDP,Constellation Brands: Director; Keurig Dr Pepper: Director,/constellation-brands#jennifer-m-daniels
 jennifer-johnson,Jennifer M. Johnson,2,Franklin Resources; Thermo Fisher Scientific,BEN; TMO,"Franklin Resources: CEO, CEO & Director; Thermo Fisher Scientific: Independent director",/franklin-resources#jennifer-m-johnson
 jennifer-m-kirk,Jennifer M. Kirk,2,Republic Services; Sempra,RSG; SRE,Republic Services: Director; Sempra: Director,/republic-services#jennifer-m-kirk
 jennifer-nason,Jennifer Nason,2,Accenture; Hewlett Packard Enterprise,ACN; HPE,Accenture: Independent director; Hewlett Packard Enterprise: Director,/accenture/people/jennifer-nason
@@ -403,7 +417,7 @@ john-j-zillmer,John J. Zillmer,2,CSX; Ecolab,CSX; ECL,CSX: Director; Ecolab: Dir
 john-l-thornton,John L. Thornton,2,Ford Motor Company; Skydance,F; SKYD,Ford Motor Company: Director; Skydance: Director,/ford#john-l-thornton
 john-dineen,John M. Dineen,2,Lam Research; Cognizant,LRCX; CTSH,Lam Research: Independent director; Cognizant: Director,/lam-research/people/john-dineen
 john-donovan,John M. Donovan,2,Palo Alto Networks; Lockheed Martin,PANW; LMT,Palo Alto Networks: Lead Independent Director; Lockheed Martin: Independent director,/palo-alto-networks/people/john-donovan
-john-m-richardson,John M. Richardson,2,Boeing; Constellation Energy,BA; CEG,Boeing: Director; Constellation Energy: Director,/boeing#john-m-richardson
+john-richardson,John M. Richardson,2,Boeing; Constellation Energy,BA; CEG,Boeing: Independent director; Constellation Energy: Director,/boeing/people/john-richardson
 john-m-turner-jr,"John M. Turner, Jr.",2,Regions Financial; Southern Company,RF; SO,"Regions Financial: CEO, CEO & Director; Southern Company: Director",/regions-financial#john-m-turner-jr
 john-wiehoff,John P. Wiehoff,2,Union Pacific; U.S. Bancorp,UNP; USB,Union Pacific: Independent director; U.S. Bancorp: Director,/union-pacific/people/john-wiehoff
 john-w-chidsey,"John W. Chidsey, III",2,Norwegian Cruise Line Holdings; HCA Healthcare,NCLH; HCA,"Norwegian Cruise Line Holdings: CEO, CEO & Director; HCA Healthcare: Director",/norwegian-cruise-line-holdings#john-w-chidsey
@@ -429,6 +443,7 @@ juan-luciano,Juan R. Luciano,2,Archer Daniels Midland; Eli Lilly,ADM; LLY,"Arche
 juan-r-perez,Juan R. Perez,2,American International Group; Wabtec,AIG; WAB,American International Group: Director; Wabtec: Director,/american-international-group#juan-r-perez
 judith-a-miscik,Judith A. Miscik,2,General Motors; HP,GM; HPQ,General Motors: Director; HP: Director,/general-motors#judith-a-miscik
 judith-marks,Judith F. Marks,2,Otis Worldwide; Caterpillar,OTIS; CAT,"Otis Worldwide: CEO, CEO & Director; Caterpillar: Independent director",/otis-worldwide#judith-f-marks
+judson-althoff,Judson Althoff,2,GE Aerospace; Ecolab,GE; ECL,GE Aerospace: Independent director; Ecolab: Director,/ge-aerospace/people/judson-althoff
 julie-richardson,Julie Richardson,2,Datadog; BXP,DDOG; BXP,Datadog: Independent director; BXP: Director,/datadog/people/julie-richardson
 june-yang,June Yang,2,MSCI; NetApp,MSCI; NTAP,MSCI: Director; NetApp: Director,/msci#june-yang
 kaisa-hietala,Kaisa H. Hietala,2,ExxonMobil; Smurfit Westrock,XOM; SW,ExxonMobil: Independent director; Smurfit Westrock: Senior Independent Director,/exxonmobil/people/kaisa-hietala
@@ -439,6 +454,7 @@ karen-h-quintos,Karen H. Quintos,2,Cummins; Lennox International,CMI; LII,Cummin
 karen-lynch,Karen S. Lynch,2,Thermo Fisher Scientific; Automatic Data Processing,TMO; ADP,Thermo Fisher Scientific: Independent director; Automatic Data Processing: Director,/thermo-fisher-scientific/people/karen-lynch
 katherine-sandstrom,Katherine M. Sandstrom,2,Toll Brothers; Healthpeak Properties,TOL; DOC,Toll Brothers: Independent director; Healthpeak Properties: Director,/toll-brothers/people/katherine-sandstrom
 kathleen-l-quirk,Kathleen L. Quirk,2,Freeport-McMoRan; Vulcan Materials Company,FCX; VMC,"Freeport-McMoRan: CEO, CEO & Director; Vulcan Materials Company: Director",/freeport-mcmoran#kathleen-l-quirk
+kathleen-oberg,Kathleen Oberg,2,Adobe; Yum! Brands,ADBE; YUM,Adobe: Independent director; Yum! Brands: Director,/adobe/people/kathleen-oberg
 kathleen-wilson-thompson,Kathleen Wilson-Thompson,2,Tesla; McKesson,TSLA; MCK,Tesla: Independent director; McKesson: Director,/tesla/people/kathleen-wilson-thompson
 kathy-warden,Kathy J. Warden,2,Northrop Grumman; Merck,NOC; MRK,"Northrop Grumman: CEO, CEO & Director; Merck: Independent director",/northrop-grumman#kathy-j-warden
 kc-mcclure,KC McClure,2,AMD; Goldman Sachs,AMD; GS,AMD: Independent director; Goldman Sachs: Independent director,/amd/people/kc-mcclure
@@ -450,8 +466,9 @@ kenneth-denman,Kenneth D. Denman,2,Costco; Motorola Solutions,COST; MSI,Costco: 
 kenneth-bacon,Kenneth J. Bacon,2,Welltower; Comcast,WELL; CMCSA,Welltower: Independent chair; Comcast: Director,/welltower/people/kenneth-bacon
 kenneth-y-tanji,Kenneth Y. Tanji,2,Centene; Public Service Enterprise Group,CNC; PEG,Centene: Director; Public Service Enterprise Group: Director,/centene#kenneth-y-tanji
 kerrii-b-anderson,Kerrii B. Anderson,2,Labcorp; Sherwin-Williams,LH; SHW,Labcorp: Director; Sherwin-Williams: Director,/labcorp#kerrii-b-anderson
-kevin-a-lobo,Kevin A. Lobo,2,Stryker; GE HealthCare,SYK; GEHC,"Stryker: CEO, CEO & Director; GE HealthCare: Director",/stryker#kevin-a-lobo
+kevin-lobo,Kevin A. Lobo,2,Stryker Corporation; GE HealthCare,SYK; GEHC,"Stryker Corporation: CEO, Executive chair; GE HealthCare: Director",/stryker/people/kevin-lobo
 kevin-a-stephens,Kevin A. Stephens,2,Crown Castle; Keysight Technologies,CCI; KEYS,Crown Castle: Director; Keysight Technologies: Director,/crown-castle#kevin-a-stephens
+kevin-conroy,Kevin Conroy,2,Abbott Laboratories; Align Technology,ABT; ALGN,Abbott Laboratories: Director; Align Technology: Director,/abbott-laboratories/people/kevin-conroy
 kevin-kennedy,Kevin Kennedy,2,KLA Corporation; Digital Realty,KLAC; DLR,KLA Corporation: Independent director; Digital Realty: Director,/kla-corporation/people/kevin-kennedy
 kevin-m-ozan,Kevin M. Ozan,2,McKesson; The Hershey Company,MCK; HSY,McKesson: Director; The Hershey Company: Director,/mckesson#kevin-m-ozan
 kevin-p-clark,Kevin P. Clark,2,Aptiv; United Parcel Service,APTV; UPS,"Aptiv: CEO, CEO & Director; United Parcel Service: Director",/aptiv#kevin-p-clark
@@ -459,6 +476,7 @@ kevin-p-hourican,Kevin P. Hourican,2,Sysco; Tapestry,SYY; TPR,"Sysco: CEO, CEO &
 kevin-t-kabat,Kevin T. Kabat,2,Crown Castle; NiSource,CCI; NI,Crown Castle: Director; NiSource: Director,/crown-castle#kevin-t-kabat
 kimberly-a-nelson,Kimberly A. Nelson,2,Colgate-Palmolive; Cummins,CL; CMI,Colgate-Palmolive: Director; Cummins: Director,/colgate-palmolive#kimberly-a-nelson
 kimberly-n-ellison-taylor,Kimberly N. Ellison-Taylor,2,Marathon Petroleum; U.S. Bancorp,MPC; USB,Marathon Petroleum: Director; U.S. Bancorp: Director,/marathon-petroleum#kimberly-n-ellison-taylor
+kirk-l-perry,Kirk L. Perry,2,Kimberly-Clark; The J.M. Smucker Company,KMB; SJM,Kimberly-Clark: Director; The J.M. Smucker Company: Director,/kimberly-clark#kirk-l-perry
 kirkland-h-donald,Kirkland H. Donald,2,Entergy; Huntington Ingalls Industries,ETR; HII,Entergy: Director; Huntington Ingalls Industries: Director,/entergy#kirkland-h-donald
 kirsten-m-kliphouse,Kirsten M. Kliphouse,2,Global Payments; Labcorp,GPN; LH,Global Payments: Director; Labcorp: Director,/global-payments#kirsten-m-kliphouse
 kristin-peck,Kristin C. Peck,2,Zoetis; BlackRock,ZTS; BLK,"Zoetis: CEO, CEO & Director; BlackRock: Independent director",/zoetis#kristin-c-peck
@@ -474,8 +492,8 @@ laura-wright,Laura H. Wright,2,CMS Energy; TE Connectivity,CMS; TEL,CMS Energy: 
 laura-hay,Laura Hay,2,Everest Group; MetLife,EG; MET,Everest Group: Independent director; MetLife: Director,/everest-group/people/laura-hay
 laura-schumacher,Laura J. Schumacher,2,CrowdStrike; General Dynamics,CRWD; GD,CrowdStrike: Independent director; General Dynamics: Director,/crowdstrike/people/laura-schumacher
 laurel-j-richie,Laurel J. Richie,2,Hasbro; Synchrony Financial,HAS; SYF,Hasbro: Director; Synchrony Financial: Director,/hasbro#laurel-j-richie
+lauren-m-tyler,Lauren M. Tyler,2,Cencora; Centene,COR; CNC,Cencora: Director; Centene: Director,/cencora#lauren-m-tyler
 lawson-e-whiting,Lawson E. Whiting,2,Brown-Forman; Keurig Dr Pepper,BF-B; KDP,"Brown-Forman: CEO, CEO & Director; Keurig Dr Pepper: Director",/brown-forman#lawson-e-whiting
-leanne-caret,Leanne G. Caret,2,Deere & Company; RTX,DE; RTX,Deere & Company: Independent director; RTX: Independent director,/deere-company/people/leanne-caret
 lee-j-styslinger-iii,"Lee J. Styslinger, III",2,Regions Financial; Vulcan Materials Company,RF; VMC,Regions Financial: Director; Vulcan Materials Company: Director,/regions-financial#lee-j-styslinger-iii
 lee-m-shavel,Lee M. Shavel,2,Verisk Analytics; FactSet,VRSK; FDS,"Verisk Analytics: CEO, CEO & Director; FactSet: Director",/verisk-analytics#lee-m-shavel
 leo-p-denault,Leo P. Denault,2,Huntington Ingalls Industries; PG&E,HII; PCG,Huntington Ingalls Industries: Director; PG&E: Director,/huntington-ingalls-industries#leo-p-denault
@@ -484,15 +502,14 @@ leon-j-topalian,Leon J. Topalian,2,Nucor; PPG Industries,NUE; PPG,"Nucor: CEO, C
 lewis-hay-iii,"Lewis Hay, III",2,Elevance Health; L3Harris,ELV; LHX,Elevance Health: Director; L3Harris: Director,/elevance-health#lewis-hay-iii
 liane-j-pelletier,Liane J. Pelletier,2,Ameriprise Financial; Expeditors International,AMP; EXPD,Ameriprise Financial: Director; Expeditors International: Director,/ameriprise-financial#liane-j-pelletier
 linda-a-harty,Linda A. Harty,2,Parker Hannifin; Wabtec,PH; WAB,Parker Hannifin: Director; Wabtec: Director,/parker-hannifin#linda-a-harty
-linda-filler,Linda Filler,2,Danaher Corporation; Veralto,DHR; VLTO,Danaher Corporation: Independent director; Veralto: Director,/danaher/people/linda-filler
+linda-filler,Linda Filler,2,Danaher Corporation; Veralto,DHR; VLTO,Danaher Corporation: Lead Independent Director; Veralto: Director,/danaher/people/linda-filler
 linda-h-riefler,Linda H. Riefler,2,CSX; MSCI,CSX; MSCI,CSX: Director; MSCI: Director,/csx#linda-h-riefler
 linda-rendle,Linda J. Rendle,2,Clorox; Visa,CLX; V,"Clorox: CEO, CEO & Director; Visa: Independent director",/clorox#linda-rendle
 linda-w-clement-holmes,Linda W. Clement-Holmes,2,Cincinnati Financial; Fifth Third Bancorp,CINF; FITB,Cincinnati Financial: Director; Fifth Third Bancorp: Director,/cincinnati-financial#linda-w-clement-holmes
-linnie-m-haynesworth,Linnie M. Haynesworth,2,Automatic Data Processing; Truist Financial,ADP; TFC,Automatic Data Processing: Director; Truist Financial: Director,/automatic-data-processing#linnie-m-haynesworth
 lisa-hook,Lisa A. Hook,2,Philip Morris International; Fidelity National Information Services,PM; FIS,Philip Morris International: Independent director; Fidelity National Information Services: Director,/philip-morris/people/lisa-hook
 lisa-a-payne,Lisa A. Payne,2,Masco; Rockwell Automation,MAS; ROK,Masco: Director; Rockwell Automation: Director,/masco#lisa-a-payne
 lisa-m-atherton,Lisa M. Atherton,2,Textron; Southwest Airlines,TXT; LUV,"Textron: CEO, CEO & Director; Southwest Airlines: Director",/textron#lisa-m-atherton
-lloyd-carney,Lloyd A. Carney,2,Visa; Vertex Pharmaceuticals,V; VRTX,Visa: Independent director; Vertex Pharmaceuticals: Director,/visa/people/lloyd-carney
+lloyd-carney,Lloyd Carney,2,Vertex Pharmaceuticals; Visa,VRTX; V,Vertex Pharmaceuticals: Director; Visa: Independent director,/vertex-pharmaceuticals/people/lloyd-carney
 lloyd-m-yates,Lloyd M. Yates,2,NiSource; Marsh McLennan,NI; MRSH,"NiSource: CEO, CEO & Director; Marsh McLennan: Director",/nisource#lloyd-m-yates
 louis-a-shapiro,Louis A. Shapiro,2,Steris; Zimmer Biomet,STE; ZBH,Steris: Director; Zimmer Biomet: Director,/steris#louis-a-shapiro
 louise-s-sams,Louise S. Sams,2,CoStar Group; Rollins,CSGP; ROL,CoStar Group: Director; Rollins: Director,/costar-group#louise-s-sams
@@ -500,6 +517,7 @@ lynn-elsenhans,Lynn L. Elsenhans,2,Saudi Aramco; TSMC,2222; TSM,Saudi Aramco: In
 lynn-blake,Lynn S. Blake,2,United Natural Foods; Assurant,UNFI; AIZ,United Natural Foods: Independent director; Assurant: Director,/united-natural-foods/people/lynn-blake
 lynn-vojvodich-radakovich,Lynn Vojvodich Radakovich,2,Dell Technologies; Ford Motor Company,DELL; F,Dell Technologies: Independent director; Ford Motor Company: Director,/dell-technologies/people/lynn-vojvodich-radakovich
 susan-hardwick,M. Susan Hardwick,2,Core & Main; Edison International,CNM; EIX,Core & Main: Independent director; Edison International: Director,/core-main/people/susan-hardwick
+madeline-bell,Madeline Bell,2,UnitedHealth Group; Comcast,UNH; CMCSA,UnitedHealth Group: Independent director; Comcast: Director,/unitedhealth/people/madeline-bell
 manuel-kadre,Manuel Kadre,2,Home Depot; Republic Services,HD; RSG,Home Depot: Independent director; Republic Services: Director,/home-depot/people/manuel-kadre
 marc-e-jones,Marc E. Jones,2,CDW; Ingersoll Rand,CDW; IR,CDW: Director; Ingersoll Rand: Director,/cdw#marc-e-jones
 marc-andreessen,Marc L. Andreessen,2,Meta; Coinbase,META; COIN,Meta: Independent director; Coinbase: Director,/meta/people/marc-andreessen
@@ -523,6 +541,7 @@ mark-emmert,Mark A. Emmert,2,Weyerhaeuser; Expeditors International,WY; EXPD,Wey
 mark-mcclellan,Mark B. McClellan,2,Cigna; Johnson & Johnson,CI; JNJ,Cigna: Independent director; Johnson & Johnson: Independent director,/cigna/people/mark-mcclellan
 mark-durcan,Mark Durcan,2,ASML; Cencora,ASML; COR,ASML: Member of the Supervisory Board · Independent; Cencora: Director,/asml/people/mark-durcan
 mark-e-lashier,Mark E. Lashier,2,Phillips 66; Motorola Solutions,PSX; MSI,"Phillips 66: CEO, CEO & Director; Motorola Solutions: Director",/phillips-66#mark-e-lashier
+mark-f-mulhern,Mark F. Mulhern,2,Intercontinental Exchange; Pinnacle West Capital,ICE; PNW,Intercontinental Exchange: Director; Pinnacle West Capital: Director,/intercontinental-exchange#mark-f-mulhern
 mark-fields,Mark Fields,2,Lam Research; Qualcomm,LRCX; QCOM,Lam Research: Independent director; Qualcomm: Independent director,/lam-research/people/mark-fields
 mark-garrett,Mark Garrett,2,Cisco; GoDaddy,CSCO; GDDY,Cisco: Independent director; GoDaddy: Director,/cisco/people/mark-garrett
 mark-goodburn,Mark Goodburn,2,Palo Alto Networks; C.H. Robinson,PANW; CHRW,Palo Alto Networks: Independent director; C.H. Robinson: Director,/palo-alto-networks/people/mark-goodburn
@@ -537,7 +556,7 @@ marta-r-stewart,Marta R. Stewart,2,Sherwin-Williams; Simon Property Group,SHW; S
 martin-craighead,Martin Craighead,2,Texas Instruments; Emerson Electric,TXN; EMR,Texas Instruments: Independent director; Emerson Electric: Director,/texas-instruments/people/martin-craighead
 martin-j-lyons-jr,"Martin J. Lyons, Jr.",2,Ameren; Martin Marietta Materials,AEE; MLM,"Ameren: CEO, CEO & Director; Martin Marietta Materials: Director",/ameren#martin-j-lyons-jr
 martin-mucci,Martin Mucci,2,Cintas; Paychex,CTAS; PAYX,Cintas: Director; Paychex: Director,/cintas#martin-mucci
-marvin-r-ellison,Marvin R. Ellison,2,Lowe's; FedEx,LOW; FDX,"Lowe's: CEO, CEO & Director; FedEx: Director",/lowes#marvin-r-ellison
+marvin-ellison,Marvin R. Ellison,2,Lowe's; FedEx,LOW; FDX,"Lowe's: CEO, Executive chair; FedEx: Director",/lowes/people/marvin-ellison
 mary-winston,Mary A. Winston,2,Chipotle Mexican Grill; Northrop Grumman,CMG; NOC,Chipotle Mexican Grill: Director; Northrop Grumman: Director,/chipotle-mexican-grill#mary-winston
 mary-baglivo,Mary Baglivo,2,Ollie's Bargain Outlet; Host Hotels & Resorts,OLLI; HST,Ollie's Bargain Outlet: Independent director; Host Hotels & Resorts: Director,/ollies-bargain-outlet/people/mary-baglivo
 mary-hedley,Mary Lynne Hedley,2,Eli Lilly; Veeva Systems,LLY; VEEV,Eli Lilly: Independent director; Veeva Systems: Director,/eli-lilly/people/mary-hedley
@@ -546,6 +565,7 @@ maryann-t-mannen,Maryann T. Mannen,2,Marathon Petroleum; Prudential Financial,MP
 maryrose-sylvester,Maryrose T. Sylvester,2,Flex; Waste Management,FLEX; WM,Flex: Director; Waste Management: Director,/flex#maryrose-sylvester
 matthew-carey,Matthew Carey,2,Chipotle Mexican Grill; Genuine Parts Company,CMG; GPC,Chipotle Mexican Grill: Director; Genuine Parts Company: Director,/chipotle-mexican-grill#matthew-carey
 matthew-f-pine,Matthew F. Pine,2,Xylem; Trane Technologies,XYL; TT,"Xylem: CEO, CEO & Director; Trane Technologies: Director",/xylem#matthew-f-pine
+matthew-j-flannery,Matthew J. Flannery,2,United Rentals; Cintas,URI; CTAS,"United Rentals: CEO, CEO & Director; Cintas: Director",/united-rentals#matthew-j-flannery
 matthew-j-lustig,Matthew J. Lustig,2,BXP; Ventas,BXP; VTR,BXP: Director; Ventas: Director,/bxp#matthew-j-lustig
 matthew-thornton-iii,"Matthew Thornton, III",2,Crown Castle; Sherwin-Williams,CCI; SHW,Crown Castle: Director; Sherwin-Williams: Director,/crown-castle#matthew-thornton-iii
 maurice-s-smith,Maurice S. Smith,2,Halliburton; Ventas,HAL; VTR,Halliburton: Director; Ventas: Director,/halliburton#maurice-s-smith
@@ -553,7 +573,7 @@ maynard-webb,"Maynard G. Webb, Jr.",2,Visa; AppLovin,V; APP,Visa: Independent di
 melanie-l-healey,Melanie L. Healey,2,Hilton Worldwide; PPG Industries,HLT; PPG,Hilton Worldwide: Director; PPG Industries: Director,/hilton-worldwide#melanie-l-healey
 merit-janow,Merit E. Janow,2,Mastercard; Aptiv,MA; APTV,Mastercard: Independent chair; Aptiv: Director,/mastercard/people/merit-janow
 michael-george,Michael A. George,2,AutoZone; Ralph Lauren,AZO; RL,AutoZone: Independent director; Ralph Lauren: Director,/autozone/people/michael-george
-michael-b-mccallister,Michael B. McCallister,2,AT&T; Zoetis,T; ZTS,AT&T: Director; Zoetis: Director,/att#michael-b-mccallister
+michael-mccallister,Michael B. McCallister,2,AT&T; Zoetis,T; ZTS,AT&T: Independent director; Zoetis: Director,/att/people/michael-mccallister
 michael-c-creedon-jr,"Michael C. Creedon, Jr.",2,Dollar Tree; Domino's,DLTR; DPZ,"Dollar Tree: CEO, CEO & Director; Domino's: Director",/dollar-tree#michael-c-creedon-jr
 michael-e-hurlston,Michael E. Hurlston,2,Lumentum; Flex,LITE; FLEX,"Lumentum: CEO, CEO & Director; Flex: Director",/lumentum#michael-e-hurlston
 michael-f-mahoney,Michael F. Mahoney,2,Boston Scientific; CVS Health,BSX; CVS,"Boston Scientific: CEO, CEO & Director; CVS Health: Director",/boston-scientific#michael-f-mahoney
@@ -565,13 +585,17 @@ michael-larson,Michael Larson,2,Ecolab; Republic Services,ECL; RSG,Ecolab: Direc
 michael-m-mcnamara,Michael M. McNamara,2,Carrier Global; Workday,CARR; WDAY,Carrier Global: Director; Workday: Director,/carrier-global#michael-m-mcnamara
 michael-mcmullen,Michael McMullen,2,KLA Corporation; Bristol Myers Squibb,KLAC; BMY,KLA Corporation: Independent director; Bristol Myers Squibb: Director,/kla-corporation/people/michael-mcmullen
 michael-miebach,Michael Miebach,2,Mastercard; IBM,MA; IBM,"Mastercard: CEO, Executive director; IBM: Independent director",/mastercard/people/michael-miebach
+michael-p-zechmeister,Michael P. Zechmeister,2,Hormel Foods; Keurig Dr Pepper,HRL; KDP,Hormel Foods: Director; Keurig Dr Pepper: Director,/hormel-foods#michael-p-zechmeister
+michael-r-mcdonnell,Michael R. McDonnell,2,Baxter International; Moderna,BAX; MRNA,Baxter International: Director; Moderna: Director,/baxter-international#michael-r-mcdonnell
 michael-splinter,Michael R. Splinter,2,TSMC; Nasdaq,TSM; NDAQ,TSMC: Independent director; Nasdaq: Director,/tsmc/people/michael-splinter
 michel-combes,Michel Combes,2,Philip Morris International; F5,PM; FFIV,Philip Morris International: Independent director; F5: Director,/philip-morris/people/michel-combes
 michelle-kumbier,Michelle A. Kumbier,2,Abbott Laboratories; Teledyne Technologies,ABT; TDY,Abbott Laboratories: Independent director; Teledyne Technologies: Director,/abbott-laboratories/people/michelle-kumbier
+mirian-graddick-weir,Mirian M. Graddick-Weir,2,Booking Holdings; Yum! Brands,BKNG; YUM,Booking Holdings: Director; Yum! Brands: Director,/booking-holdings#mirian-graddick-weir
 mitchell-butier,Mitchell R. Butier,2,Avery Dennison; Kroger,AVY; KR,Avery Dennison: Director; Kroger: Director,/avery-dennison#mitchell-butier
 miyuki-suzuki,Miyuki Suzuki,2,Sandisk; Twilio,SNDK; TWLO,Sandisk: Director; Twilio: Director,/sandisk#miyuki-suzuki
 mohsen-m-sohi,Mohsen M. Sohi,2,Baker Hughes; Steris,BKR; STE,Baker Hughes: Director; Steris: Director,/baker-hughes#mohsen-m-sohi
-mortimer-buckley,Mortimer J. Buckley,2,Pfizer; Boeing,PFE; BA,Pfizer: Independent director; Boeing: Director,/pfizer/people/mortimer-buckley
+monte-e-ford,Monte E. Ford,2,Centene; Iron Mountain,CNC; IRM,Centene: Director; Iron Mountain: Director,/centene#monte-e-ford
+mortimer-buckley,Mortimer “Tim” J. Buckley,2,Boeing; Pfizer,BA; PFE,Boeing: Independent director; Pfizer: Independent director,/boeing/people/mortimer-buckley
 murry-gerber,Murry S. Gerber,2,BlackRock; Halliburton,BLK; HAL,BlackRock: Lead Independent Director; Halliburton: Director,/blackrock/people/murry-gerber
 nadja-west,Nadja Y. West,2,Johnson & Johnson; Nucor,JNJ; NUE,Johnson & Johnson: Independent director; Nucor: Director,/johnson-johnson/people/nadja-west
 nancy-a-norton,Nancy A. Norton,2,FedEx; Leidos,FDX; LDOS,FedEx: Director; Leidos: Director,/fedex#nancy-a-norton
@@ -579,6 +603,7 @@ nancy-andrews,Nancy C. Andrews,2,Novartis; Charles River Laboratories,NVS; CRL,N
 nancy-killefer,Nancy Killefer,2,Meta; Cardinal Health,META; CAH,Meta: Independent director; Cardinal Health: Director,/meta/people/nancy-killefer
 nazzic-keene,Nazzic S. Keene,2,Caterpillar; Automatic Data Processing,CAT; ADP,Caterpillar: Independent director; Automatic Data Processing: Director,/caterpillar/people/nazzic-keene
 necip-sayiner,Necip Sayiner,2,Sandisk; Teradyne,SNDK; TER,Sandisk: Director; Teradyne: Director,/sandisk#necip-sayiner
+neil-barua,Neil Barua,2,PTC; Carrier Global,PTC; CARR,"PTC: CEO, CEO & Director; Carrier Global: Director",/ptc#neil-barua
 nelson-chai,Nelson J. Chai,2,Chubb Limited; Thermo Fisher Scientific,CB; TMO,Chubb Limited: Independent director; Thermo Fisher Scientific: Independent director,/chubb-limited/people/nelson-chai
 nick-l-stanage,Nick L. Stanage,2,Ametek; Huntington Ingalls Industries,AME; HII,Ametek: Director; Huntington Ingalls Industries: Director,/ametek#nick-l-stanage
 nicole-m-anasenes,Nicole M. Anasenes,2,Fidelity National Information Services; Motorola Solutions,FIS; MSI,Fidelity National Information Services: Director; Motorola Solutions: Director,/fidelity-national-information-services#nicole-m-anasenes
@@ -586,7 +611,9 @@ nikesh-arora,Nikesh Arora,2,Palo Alto Networks; Uber,PANW; UBER,"Palo Alto Netwo
 nina-p-jones,Nina P. Jones,2,Simon Property Group; Vivmark Residential,SPG; VMRK,Simon Property Group: Director; Vivmark Residential: Director,/simon-property-group#nina-p-jones
 noel-wallace,Noel Wallace,2,Colgate-Palmolive; American Express,CL; AXP,"Colgate-Palmolive: CEO, CEO & Director; American Express: Independent director",/colgate-palmolive#noel-wallace
 nora-denzel,Nora M. Denzel,2,AMD; Gen Digital,AMD; GEN,AMD: Lead Independent Director; Gen Digital: Director,/amd/people/nora-denzel
+olumide-o-soroye,Olumide O. Soroye,2,Fortive; Verisk Analytics,FTV; VRSK,"Fortive: CEO, CEO & Director; Verisk Analytics: Director",/fortive#olumide-o-soroye
 otis-w-brawley,Otis W. Brawley,2,Agilent Technologies; Incyte,A; INCY,Agilent Technologies: Director; Incyte: Director,/agilent-technologies#otis-w-brawley
+p-russell-hardin,P. Russell Hardin,2,Genuine Parts Company; Rollins,GPC; ROL,Genuine Parts Company: Director; Rollins: Director,/genuine-parts#p-russell-hardin
 paget-l-alves,Paget L. Alves,2,Synchrony Financial; Yum! Brands,SYF; YUM,Synchrony Financial: Director; Yum! Brands: Director,/synchrony-financial#paget-l-alves
 pamela-m-arway,Pamela M. Arway,2,DaVita; Iron Mountain,DVA; IRM,DaVita: Director; Iron Mountain: Director,/davita#pamela-m-arway
 pamela-murphy,Pamela Murphy,2,Visa; Rockwell Automation,V; ROK,Visa: Independent director; Rockwell Automation: Director,/visa/people/pamela-murphy
@@ -598,6 +625,7 @@ patrick-siewert,Patrick T. Siewert,2,Avery Dennison; Mondelez International,AVY;
 paul-rothman,Paul B. Rothman,2,Merck; Labcorp,MRK; LH,Merck: Independent director; Labcorp: Director,/merck/people/paul-rothman
 paul-c-reilly,Paul C. Reilly,2,Raymond James Financial; Willis Towers Watson,RJF; WTW,Raymond James Financial: Director; Willis Towers Watson: Director,/raymond-james-financial#paul-c-reilly
 paul-clancy,Paul J. Clancy,2,Align Technology; Incyte,ALGN; INCY,Align Technology: Director; Incyte: Director,/align-technology#paul-clancy
+paul-diaz,Paul J. Diaz,2,Merck; Centene,MRK; CNC,Merck: Independent director; Centene: Director,/merck/people/paul-diaz
 paul-ryan,Paul Ryan,2,JPMorgan Chase; Fox,JPM; FOX,JPMorgan Chase: Director; Fox: Director,/jpmorgan-chase/people/paul-ryan
 paul-walsh,Paul Walsh,2,McDonald’s; FedEx,MCD; FDX,McDonald’s: Independent director; FedEx: Director,/mcdonalds/people/paul-walsh
 paula-c-tolliver,Paula C. Tolliver,2,C.H. Robinson; Invesco,CHRW; IVZ,C.H. Robinson: Director; Invesco: Director,/ch-robinson#paula-c-tolliver
@@ -611,7 +639,6 @@ philip-davidson,Philip S. Davidson,2,AeroVironment; Norfolk Southern,AVAV; NSC,A
 phoebe-a-wood,Phoebe A. Wood,2,Invesco; PPL,IVZ; PPL,Invesco: Director; PPL: Director,/invesco#phoebe-a-wood
 phyllis-r-yale,Phyllis R. Yale,2,Bristol Myers Squibb; DaVita,BMY; DVA,Bristol Myers Squibb: Director; DaVita: Director,/bristol-myers-squibb#phyllis-r-yale
 prahlad-singh,Prahlad Singh,2,Revvity; Amphenol,RVTY; APH,"Revvity: CEO, CEO & Director; Amphenol: Independent director",/revvity#prahlad-r-singh
-priscilla-almodovar,Priscilla Almodovar,2,Fifth Third Bancorp; Realty Income,FITB; O,Fifth Third Bancorp: Director; Realty Income: Director,/fifth-third-bancorp#priscilla-almodovar
 r-brad-martin,R. Brad Martin,2,FedEx; FedEx Freight,FDX; FDXF,FedEx: Director; FedEx Freight: Director,/fedex#r-brad-martin
 preston-feight,R. Preston Feight,2,Paccar; Deere & Company,PCAR; DE,"Paccar: CEO, CEO & Director; Deere & Company: Lead Independent Director",/paccar#r-preston-feight
 raj-seshadri,Raj Seshadri,2,Fiserv; Raymond James Financial,FISV; RJF,Fiserv: Director; Raymond James Financial: Director,/fiserv#raj-seshadri
@@ -629,12 +656,11 @@ richard-dierker,Richard A. Dierker,2,Church & Dwight; McCormick & Company,CHD; M
 richard-fearon,Richard Fearon,2,CRH; Waters,CRH; WAT,CRH: Director; Waters: Director,/crh#richard-fearon
 richard-j-harshman,Richard J. Harshman,2,Ameren; PNC Financial Services,AEE; PNC,Ameren: Director; PNC Financial Services: Director,/ameren#richard-j-harshman
 richard-tobin,Richard J. Tobin,2,Dover; KeyCorp,DOV; KEY,"Dover: CEO, CEO & Director; KeyCorp: Independent director",/dover#richard-j-tobin
-richard-s-stoddart,Richard S. Stoddart,2,Altria; Hasbro,MO; HAS,Altria: Director; Hasbro: Director,/altria#richard-s-stoddart
-richard-wallace,Richard Wallace,2,KLA Corporation; Marvell Technology,KLAC; MRVL,"KLA Corporation: CEO, Executive director; Marvell Technology: Director",/kla-corporation/people/richard-wallace
+richard-stoddart,Richard S. Stoddart,2,Altria; Hasbro,MO; HAS,Altria: Director; Hasbro: Director,/altria/people/richard-stoddart
 richard-zannino,Richard Zannino,2,Ollie's Bargain Outlet; The Estée Lauder Companies,OLLI; EL,Ollie's Bargain Outlet: Lead Independent Director; The Estée Lauder Companies: Director,/ollies-bargain-outlet/people/richard-zannino
 richelle-p-parham,Richelle P. Parham,2,Best Buy; Labcorp,BBY; LH,Best Buy: Director; Labcorp: Director,/best-buy#richelle-p-parham
 rick-beckwitt,Rick Beckwitt,2,Weyerhaeuser; Ferguson Enterprises,WY; FERG,Weyerhaeuser: Independent director; Ferguson Enterprises: Director,/weyerhaeuser/people/rick-beckwitt
-robert-bradway,Robert A. Bradway,2,Amgen; Boeing,AMGN; BA,"Amgen: CEO, Executive chair; Boeing: Director",/amgen/people/robert-bradway
+robert-bradway,Robert A. Bradway,2,Amgen; Boeing,AMGN; BA,"Amgen: CEO, Executive chair; Boeing: Independent director",/amgen/people/robert-bradway
 robert-eckert,Robert A. Eckert,2,Amgen; Uber,AMGN; UBER,Amgen: Lead Independent Director; Uber: Independent director,/amgen/people/robert-eckert
 robert-a-malone,Robert A. Malone,2,Halliburton; Teledyne Technologies,HAL; TDY,Halliburton: Director; Teledyne Technologies: Director,/halliburton#robert-a-malone
 robert-a-mcnamara,Robert A. McNamara,2,Jacobs Solutions; UDR,J; UDR,Jacobs Solutions: Director; UDR: Director,/jacobs-solutions#robert-a-mcnamara
@@ -643,14 +669,17 @@ robert-calderoni,Robert Calderoni,2,KLA Corporation; Hewlett Packard Enterprise,
 robert-friel,Robert F. Friel,2,West Pharmaceutical Services; Xylem,WST; XYL,West Pharmaceutical Services: Independent chair; Xylem: Director,/west-pharmaceutical-services/people/robert-friel
 robert-f-vagt,Robert F. Vagt,2,EQT; Kinder Morgan,EQT; KMI,EQT: Director; Kinder Morgan: Director,/eqt#robert-f-vagt
 robert-painter,Robert G. Painter,2,Trimble; Synopsys,TRMB; SNPS,"Trimble: CEO, CEO & Director; Synopsys: Independent director",/trimble#robert-g-painter
-robert-kelly-ortberg,Robert Kelly Ortberg,2,Boeing; Aptiv,BA; APTV,"Boeing: CEO, CEO & Director; Aptiv: Director",/boeing#robert-kelly-ortberg
+robert-ortberg,Robert Kelly Ortberg,2,Boeing; Aptiv,BA; APTV,"Boeing: CEO, Executive director; Aptiv: Director",/boeing/people/robert-ortberg
 robert-l-huffines,Robert L. Huffines,2,Becton Dickinson; Insulet,BDX; PODD,Becton Dickinson: Director; Insulet: Director,/becton-dickinson#robert-l-huffines
 robert-davis,Robert M. Davis,2,Merck; Duke Energy,MRK; DUK,"Merck: CEO, Executive chair; Duke Energy: Director",/merck/people/robert-davis
-robert-v-pragada,Robert V. Pragada,2,Jacobs Solutions; Eaton,J; ETN,"Jacobs Solutions: CEO, CEO & Director; Eaton: Director",/jacobs-solutions#robert-v-pragada
+robert-sanchez,Robert Sanchez,2,Texas Instruments; Cencora,TXN; COR,Texas Instruments: Independent director; Cencora: Director,/texas-instruments/people/robert-sanchez
+robert-pragada,Robert V. Pragada,2,Jacobs Solutions; Eaton Corporation,J; ETN,"Jacobs Solutions: CEO, CEO & Director; Eaton Corporation: Independent director",/jacobs-solutions#robert-v-pragada
 robert-dudley,Robert W. Dudley,2,Saudi Aramco; LyondellBasell,2222; LYB,Saudi Aramco: Independent director; LyondellBasell: Director,/saudi-aramco/people/robert-dudley
 robert-w-musslewhite,Robert W. Musslewhite,2,Cardinal Health; CoStar Group,CAH; CSGP,Cardinal Health: Director; CoStar Group: Director,/cardinal-health#robert-w-musslewhite
+robin-l-matlock,Robin L. Matlock,2,Iron Mountain; MSCI,IRM; MSCI,Iron Mountain: Director; MSCI: Director,/iron-mountain#robin-l-matlock
 robin-washington,Robin Washington,2,Salesforce; Alphabet,CRM; GOOGL,"Salesforce: CFO, Executive director; Alphabet: Independent director",/salesforce/people/robin-washington
 rodney-adkins,Rodney C. Adkins,2,United Parcel Service; W. W. Grainger,UPS; GWW,United Parcel Service: Director; W. W. Grainger: Director,/united-parcel-service#rodney-adkins
+roelof-botha,Roelof Botha,2,SpaceX; Block,SPCX; XYZ,SpaceX: Independent director; Block: Director,/spacex/people/roelof-botha
 roger-fradin,Roger Fradin,2,L3Harris; Vertiv,LHX; VRT,L3Harris: Director; Vertiv: Director,/l3harris#roger-fradin
 roger-ferguson,Roger W. Ferguson Jr.,2,Alphabet; Corning,GOOGL; GLW,Alphabet: Independent director; Corning: Director,/alphabet/people/roger-ferguson
 ronald-blaylock,Ronald E. Blaylock,2,Pfizer; W. R. Berkley,PFE; WRB,Pfizer: Independent director; W. R. Berkley: Director,/pfizer/people/ronald-blaylock
@@ -662,13 +691,14 @@ ryan-lance,Ryan M. Lance,2,ConocoPhillips; Freeport-McMoRan,COP; FCX,"ConocoPhil
 safra-catz,Safra A. Catz,2,Oracle; Skydance,ORCL; SKYD,"Oracle: EVP, Executive vice chair; Skydance: Director",/oracle/people/safra-catz
 sallie-bailey,Sallie B. Bailey,2,L3Harris; NVR,LHX; NVR,L3Harris: Director; NVR: Director,/l3harris#sallie-bailey
 sandra-horning,Sandra J. Horning,2,Gilead Sciences; Moderna,GILD; MRNA,Gilead Sciences: Independent director; Moderna: Director,/gilead-sciences/people/sandra-horning
-sandra-pianalto,Sandra Pianalto,2,Eaton; Prudential Financial,ETN; PRU,Eaton: Director; Prudential Financial: Director,/eaton#sandra-pianalto
+sandra-pianalto,Sandra Pianalto,2,Eaton Corporation; Prudential Financial,ETN; PRU,Eaton Corporation: Independent director; Prudential Financial: Director,/eaton/people/sandra-pianalto
 sanjiv-lamba,Sanjiv Lamba,2,Linde plc; Amphenol,LIN; APH,"Linde plc: CEO, Executive chair; Amphenol: Independent director",/linde-plc/people/sanjiv-lamba
-sasan-k-goodarzi,Sasan K. Goodarzi,2,Intuit; Marvell Technology,INTU; MRVL,"Intuit: CEO, CEO & Director; Marvell Technology: Director",/intuit#sasan-k-goodarzi
+sasan-goodarzi,Sasan K. Goodarzi,2,Intuit; Marvell Technology,INTU; MRVL,"Intuit: CEO, CEO & Director; Marvell Technology: Director",/intuit#sasan-k-goodarzi
 satish-c-dhanasekaran,Satish C. Dhanasekaran,2,Keysight Technologies; Zebra Technologies,KEYS; ZBRA,"Keysight Technologies: CEO, CEO & Director; Zebra Technologies: Director",/keysight-technologies#satish-c-dhanasekaran
 scott-mcgregor,Scott A. McGregor,2,Applied Materials; Equifax,AMAT; EFX,Applied Materials: Independent director; Equifax: Director,/applied-materials/people/scott-mcgregor
 scott-donnelly,Scott C. Donnelly,2,Medtronic; Textron,MDT; TXT,Medtronic: Independent director; Textron: Director,/medtronic/people/scott-donnelly
 scott-f-powers,Scott F. Powers,2,Automatic Data Processing; PulteGroup,ADP; PHM,Automatic Data Processing: Director; PulteGroup: Director,/automatic-data-processing#scott-f-powers
+scott-reese,Scott Reese,2,Planet Labs; Keysight Technologies,PL; KEYS,Planet Labs: Independent director; Keysight Technologies: Director,/planet-labs/people/scott-reese
 shankh-mitra,Shankh Mitra,2,Welltower; Public Storage,WELL; PSA,"Welltower: CEO, Executive director; Public Storage: Independent chair",/welltower/people/shankh-mitra
 shantanu-narayen,Shantanu Narayen,2,Adobe; Pfizer,ADBE; PFE,Adobe: Executive Chair; Pfizer: Lead Independent Director,/adobe/people/shantanu-narayen
 shantella-e-cooper,Shantella E. Cooper,2,Intercontinental Exchange; Southern Company,ICE; SO,Intercontinental Exchange: Director; Southern Company: Director,/intercontinental-exchange#shantella-e-cooper
@@ -677,11 +707,13 @@ sheila-talton,Sheila G. Talton,2,Deere & Company; Sysco,DE; SYY,Deere & Company:
 sheila-k-mcgrath,Sheila K. McGrath,2,Alexandria Real Estate Equities; Mid-America Apartment Communities,ARE; MAA,Alexandria Real Estate Equities: Director; Mid-America Apartment Communities: Director,/alexandria-real-estate-equities#sheila-k-mcgrath
 shellye-archambeau,Shellye Archambeau,2,Verizon; Roper Technologies,VZ; ROP,Verizon: Independent director; Roper Technologies: Director,/verizon/people/shellye-archambeau
 sheri-edison,Sheri H. Edison,2,Union Pacific; Cardinal Health,UNP; CAH,Union Pacific: Independent director; Cardinal Health: Director,/union-pacific/people/sheri-edison
+sherry-buck,Sherry L. Buck,2,Ball; Lennox International,BALL; LII,Ball: Director; Lennox International: Director,/ball#sherry-buck
 shirley-a-edwards,Shirley A. Edwards,2,Baker Hughes; Solventum,BKR; SOLV,Baker Hughes: Director; Solventum: Director,/baker-hughes#shirley-a-edwards
 siddharth-n-mehta,Siddharth N. (Bobby) Mehta,2,Allstate; Northern Trust,ALL; NTRS,Allstate: Director; Northern Trust: Director,/allstate#siddharth-n-mehta
 sophie-v-vandebroek,Sophie V. Vandebroek,2,Idexx Laboratories; Revvity,IDXX; RVTY,Idexx Laboratories: Director; Revvity: Director,/idexx-laboratories#sophie-v-vandebroek
 sreelakshmi-kolli,Sreelakshmi Kolli,2,Intuitive Surgical; Zimmer Biomet,ISRG; ZBH,Intuitive Surgical: Independent director; Zimmer Biomet: Director,/intuitive-surgical/people/sreelakshmi-kolli
 stacy-smith,Stacy J. Smith,2,Intel; Autodesk,INTC; ADSK,Intel: Independent director; Autodesk: Director,/intel/people/stacy-smith
+stanley-fleishman,Stanley Fleishman,2,Ollie's Bargain Outlet; Sysco,OLLI; SYY,Ollie's Bargain Outlet: Independent director; Sysco: Director,/ollies-bargain-outlet/people/stanley-fleishman
 stephanie-a-burns,Stephanie A. Burns,2,Corning; HP,GLW; HPQ,Corning: Director; HP: Director,/corning#stephanie-a-burns
 stephanie-tilenius,Stephanie Tilenius,2,Seagate Technology; Zoetis,STX; ZTS,Seagate Technology: Director; Zoetis: Director,/seagate-technology#stephanie-tilenius
 stephen-b-bratspies,Stephen B. Bratspies,2,Clorox; Target,CLX; TGT,Clorox: Director; Target: Director,/clorox#stephen-b-bratspies
@@ -691,8 +723,8 @@ steve-angel,Steve Angel,2,CSX; GE Vernova,CSX; GEV,"CSX: CEO, CEO & Director; GE
 steve-sanghi,Steve Sanghi,2,Microchip Technology; Intel,MCHP; INTC,"Microchip Technology: CEO, CEO & Director; Intel: Independent director",/microchip-technology#steve-sanghi
 steven-a-white,Steven A. White,2,Hormel Foods; W. W. Grainger,HRL; GWW,Hormel Foods: Director; W. W. Grainger: Director,/hormel-foods#steven-a-white
 steven-h-collis,Steven H. Collis,2,Elevance Health; Solventum,ELV; SOLV,Elevance Health: Director; Solventum: Director,/elevance-health#steven-h-collis
-steven-mollenkopf,Steven M. Mollenkopf,2,Dell Technologies; Boeing,DELL; BA,Dell Technologies: Independent director; Boeing: Director,/dell-technologies/people/steven-mollenkopf
 steven-o-vondran,Steven O. Vondran,2,American Tower; Ameren,AMT; AEE,"American Tower: CEO, CEO & Director; Ameren: Director",/american-tower#steven-o-vondran
+sue-wagner,Sue Wagner,2,Apple; BlackRock,AAPL; BLK,Apple: Independent director; BlackRock: Independent director,/apple/people/sue-wagner
 sumit-roy,Sumit Roy,2,Realty Income; Ventas,O; VTR,"Realty Income: CEO, CEO & Director; Ventas: Director",/realty-income#sumit-roy
 sumit-singh,Sumit Singh,2,Chewy; Booking Holdings,CHWY; BKNG,"Chewy: CEO, Executive director; Booking Holdings: Director",/chewy/people/sumit-singh
 surendralal-karsanbhai,Surendralal L. Karsanbhai,2,Emerson Electric; Merck,EMR; MRK,"Emerson Electric: CEO, CEO & Director; Merck: Independent director",/emerson-electric#surendralal-lal-l-karsanbhai
@@ -703,12 +735,14 @@ susan-decker,Susan L. Decker,2,Berkshire Hathaway; Costco,BRK-B; COST,Berkshire 
 susan-l-main,Susan L. Main,2,Allegion; Fortive,ALLE; FTV,Allegion: Director; Fortive: Director,/allegion#susan-l-main
 susan-n-story,Susan N. Story,2,Carrier Global; Dominion Energy,CARR; D,Carrier Global: Director; Dominion Energy: Director,/carrier-global#susan-n-story
 susan-griffith,Susan Patricia Griffith,2,Progressive Corporation; FedEx,PGR; FDX,"Progressive Corporation: CEO, Executive director; FedEx: Director",/progressive/people/susan-griffith
+susan-swanezy,Susan Swanezy,2,Digital Realty; Vivmark Residential,DLR; VMRK,Digital Realty: Director; Vivmark Residential: Director,/digital-realty#susan-swanezy
 susan-taylor,Susan Taylor,2,KLA Corporation; Everpure,KLAC; P,KLA Corporation: Independent director; Everpure: Director,/kla-corporation/people/susan-taylor
 suzan-harrison,Suzan F. Harrison,2,Smurfit Westrock; Archer Daniels Midland,SW; ADM,Smurfit Westrock: Independent director; Archer Daniels Midland: Director,/smurfit-westrock/people/suzan-harrison
 suzanne-nora-johnson,Suzanne Nora Johnson,2,NVIDIA; Pfizer,NVDA; PFE,NVIDIA: Independent director; Pfizer: Independent director,/nvidia/people/suzanne-nora-johnson
 michael-nevens,T. Michael Nevens,2,Ciena; NetApp,CIEN; NTAP,Ciena: Independent director; NetApp: Director,/ciena/people/michael-nevens
 teresa-h-clarke,Teresa H. Clarke,2,American Tower; Arthur J. Gallagher & Co.,AMT; AJG,American Tower: Director; Arthur J. Gallagher & Co.: Director,/american-tower#teresa-h-clarke
 terrence-r-curtin,Terrence R. Curtin,2,TE Connectivity; Qnity Electronics,TEL; Q,"TE Connectivity: CEO, CEO & Director; Qnity Electronics: Director",/te-connectivity#terrence-r-curtin
+terri-kelly,Terri Kelly,2,ASML; United Rentals,ASML; URI,ASML: Vice Chair of the Supervisory Board · Independent; United Rentals: Director,/asml/people/terri-kelly
 theodore-craver,"Theodore F. Craver, Jr.",2,Wells Fargo; Duke Energy,WFC; DUK,Wells Fargo: Independent director; Duke Energy: Director,/wells-fargo/people/theodore-craver
 theresa-wagler,Theresa E. Wagler,2,CF Industries; Steel Dynamics,CF; STLD,CF Industries: Independent director; Steel Dynamics: Director,/cf-industries/people/theresa-wagler
 thomas-a-bartlett,Thomas A. Bartlett,2,Otis Worldwide; The Hartford,OTIS; HIG,Otis Worldwide: Director; The Hartford: Director,/otis-worldwide#thomas-a-bartlett

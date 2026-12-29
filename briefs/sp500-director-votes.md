@@ -1,10 +1,10 @@
 # S&P 500 Director Election Votes (2026)
 
-Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https://execscout.org/api/v1/sp500/director-votes.json) · [CSV](https://execscout.org/api/v1/sp500/director-votes.csv) · Checked 2026-12-22
+Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https://execscout.org/api/v1/sp500/director-votes.json) · [CSV](https://execscout.org/api/v1/sp500/director-votes.csv) · Checked 2026-12-29
 
-**3 failed (<50%)**, **24 under 70%**, **76 under 80%**, median support **98.1%** across 4,786 nominees at 491 companies.
+**3 failed (<50%)**, **24 under 70%**, **76 under 80%**, median support **98.1%** across 4,809 nominees at 493 companies.
 
-## Directors Below 85% Support (129 nominees; full 4,786-row dataset in JSON/CSV)
+## Directors Below 85% Support (129 nominees; full 4,809-row dataset in JSON/CSV)
 
 | Company | Director | Support | For | Against / Withheld | Meeting | Filing |
 | --- | --- | ---: | ---: | ---: | --- | --- |
@@ -100,7 +100,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Kimco Realty (KIM) | Mary Hogan Preusse | 81.7% | 485,872,806 | 108,838,371 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/879101/000114036126022535/ef20074193_8k.htm) |
 | News Corp (NWS) | José María Aznar | 81.8% | 118,304,666 | 26,402,736 | 2026-11-05 | [Filing](https://www.sec.gov/Archives/edgar/data/1564708/000156470826000254/nws-20261105.htm) |
 | Ford Motor Company (F) | William E. Kennard | 81.8% | 4,106,188,982 | 911,533,499 | 2026-05-14 | [Filing](https://www.sec.gov/Archives/edgar/data/37996/000003799626000090/f-20260514.htm) |
-| Stryker (SYK) | Emmanuel P. Maceda | 81.9% | 236,822,417 | 52,356,083 | 2026-05-06 | [Filing](https://www.sec.gov/Archives/edgar/data/310764/000031076426000029/syk-20260506.htm) |
+| Stryker Corporation (SYK) | Emmanuel P. Maceda | 81.9% | 236,822,417 | 52,356,083 | 2026-05-06 | [Filing](https://www.sec.gov/Archives/edgar/data/310764/000031076426000029/syk-20260506.htm) |
 | Hubbell Incorporated (HUBB) | Neal J. Keating | 82.0% | 36,653,808 | 8,043,281 | 2026-05-05 | [Filing](https://www.sec.gov/Archives/edgar/data/48898/000119312526209139/d147249d8k.htm) |
 | CME Group (CME) | Martin J. Gepsman | 82.3% | 242,151,525 | 52,090,523 | 2026-05-14 | [Filing](https://www.sec.gov/Archives/edgar/data/1156375/000115637526000028/cme-20260514.htm) |
 | Pfizer (PFE) | Joseph J. Echevarria | 82.7% | 2,929,511,380 | 612,413,502 | 2026-04-23 | [Filing](https://www.sec.gov/Archives/edgar/data/78003/000007800326000044/pfe-20260423.htm) |

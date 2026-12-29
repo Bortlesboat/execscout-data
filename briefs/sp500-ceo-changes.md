@@ -14,7 +14,7 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | General Dynamics (GD) | Danny Deep | Phebe N. Novakovic | inside | 2027-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm) |
 | General Mills (GIS) | Dana M. McNabb | Jeffrey L. Harmening | inside | 2027-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/40704/000162828026063892/gis-20260929.htm) |
 | Steel Dynamics (STLD) | Theresa E. Wagler | Mark D. Millett | inside | 2027-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1022671/000110465926090129/tm2622182d1_8k.htm) |
-| Stryker (SYK) | Spencer S. Stiles | Kevin A. Lobo | inside | 2027-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |
+| Stryker Corporation (SYK) | Spencer S. Stiles | Kevin A. Lobo | inside | 2027-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |
 | HP (HPQ) | Emma Walmsley | Bruce Broussard | outside | 2027-01-04 | — | [Filing](https://www.sec.gov/Archives/edgar/data/47217/000114036126041969/ef20084915_8k.htm) |
 | Waste Management (WM) | John J. Morris, Jr. | James C. Fish, Jr. | inside | 2027-01-04 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/823768/000110465926101077/tm2624023d1_8k.htm) |
 | Clorox (CLX) | Fabian Garcia | Linda Rendle | outside | 2027-01-05 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/21076/000120677426000586/clx4708451-8k.htm) |
@@ -84,8 +84,8 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | HP (HPQ) | Bruce Broussard | Enrique Lores | board | 2026-02-03 | CEO of PayPal | [Filing](https://www.sec.gov/Archives/edgar/data/47217/000114036126003514/ef20064653_8k.htm) |
 | PayPal (PYPL) | Jamie Miller | Alex Chriss | inside | 2026-02-02 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/1633917/000119312526035860/d68718d8k.htm) |
 | Target (TGT) | Michael J. Fiddelke | Brian C. Cornell | inside | 2026-02-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm) |
-| Walmart (WMT) | John R. Furner | C. Douglas McMillon | inside | 2026-02-01 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm) |
-| Lululemon (LULU) | Meghan Frank and André Maestrini | Calvin McDonald | inside | 2026-01-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251203.htm) |
+| Walmart (WMT) | John R. Furner | Doug McMillon | inside | 2026-02-01 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm) |
+| Lululemon (LULU) | Meghan Frank and André Maestrini | Calvin R. McDonald | inside | 2026-01-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251203.htm) |
 | CF Industries (CF) | Christopher D. Bohn | W. Anthony Will | inside | 2026-01-04 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465925088076/tm2525251d1_8k.htm) |
 | Textron (TXT) | Lisa M. Atherton | Scott C. Donnelly | inside | 2026-01-04 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm) |
 | Comcast (CMCSA) | Michael J. Cavanagh | — | inside | 2026-01-02 | — | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm) |
@@ -93,6 +93,6 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | Dexcom (DXCM) | Jacob S. Leach | Kevin R. Sayer | inside | 2026-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1093557/000109355725000241/dxcm-20250725.htm) |
 | Kraft Heinz (KHC) | Steve Cahillane | Carlos Abrams-Rivera | outside | 2026-01-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1637459/000119312525319938/d95367d8k.htm) |
 | Newmont (NEM) | Natascha Viljoen | Tom Palmer | inside | 2026-01-01 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1164727/000110465925094520/tm2527102d1_8k.htm) |
-| Procter & Gamble (PG) | Shailesh G. Jejurikar | Jon Moeller | inside | 2026-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/80424/000008042425000061/ceotransition.htm) |
+| Procter & Gamble (PG) | Shailesh G. Jejurikar | Jon R. Moeller | inside | 2026-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/80424/000008042425000061/ceotransition.htm) |
 | Prologis (PLD) | Daniel S. Letter | Hamid R. Moghadam | inside | 2026-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1045609/000119312525029178/d874222d8k.htm) |
 | Vulcan Materials Company (VMC) | Ronnie A. Pruitt | J. Thomas Hill | inside | 2026-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1396009/000114036125037980/ef20056957_8k.htm) |

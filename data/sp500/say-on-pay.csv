@@ -13,7 +13,7 @@ PLD,Prologis,prologis,Real Estate,2026-04-28,58.2807,91.1862,-32.9055,24999873,4
 CMCSA,Comcast,comcast,Communication Services,2026-06-10,58.4339,89.9089,-31.475,35148413,217159284,154472928,887255,https://www.sec.gov/Archives/edgar/data/1166691/000162828026042848/cmcsa-20260610.htm
 ANET,Arista Networks,arista-networks,Information Technology,2026-05-29,60.3738,62.1015,-1.7277,2872145,624907669,410157079,862319,https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm
 C,Citigroup,citigroup,Financials,2026-05-20,60.3946,91.3895,-30.9949,95757800,763510695,500692745,4275457,https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm
-LULU,Lululemon,lululemon,Consumer Discretionary,2026-06-24,63.2077,83.6313,-20.4236,24023294,46416593,27018492,151486,https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm
+LULU,Lululemon,lululemon,Consumer Discretionary,2026-06-25,63.2077,83.6313,-20.4236,24023294,46416593,27018492,151486,https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm
 ORCL,Oracle,oracle,Information Technology,2026-11-18,63.774,81.9418,-18.1678,627472419,1498894432,851426736,3446670,https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm
 GPN,Global Payments,global-payments,Financials,2026-04-30,64.7822,85.1268,-20.3446,20307392,146640626,79718672,459030,https://www.sec.gov/Archives/edgar/data/1123360/000110465926054479/tm2613397d1_8k.htm
 BLK,BlackRock,blackrock,Financials,2026-05-20,64.9953,67.6017,-2.6064,37749569,78657599,42362921,212514,https://www.sec.gov/Archives/edgar/data/2012383/000119312526237027/d30456d8k.htm
@@ -77,7 +77,7 @@ CDNS,Cadence Design Systems,cadence-design-systems,Information Technology,2026-0
 EME,Emcor,emcor,Industrials,2026-06-04,86.9445,90.579,-3.6345,14380630,32437835,4870814,52900,https://www.sec.gov/Archives/edgar/data/105634/000010563426000085/eme-20260604.htm
 FSLR,First Solar,first-solar,Information Technology,2026-05-13,86.988,87.6472,-0.6592,8138605,69193058,10350148,166777,https://www.sec.gov/Archives/edgar/data/1274494/000127449426000138/fslr-20260513.htm
 VZ,Verizon,verizon,Communication Services,2026-05-21,87.1101,90.1684,-3.0583,34311016,2403857612,355704067,19003263,https://www.sec.gov/Archives/edgar/data/732712/000119312526245230/d48210d8k.htm
-ROK,Rockwell Automation,rockwell-automation,Industrials,2026-02-10,87.1995,87.3477,-0.1482,15401707,73410035,10776225,468110,https://www.sec.gov/Archives/edgar/data/1024478/000102447826000007/rok-20260213.htm
+ROK,Rockwell Automation,rockwell-automation,Industrials,2026-02-10,87.1995,87.3477,-0.1482,,73410035,10776225,468110,https://www.sec.gov/Archives/edgar/data/1024478/000102447826000007/rok-20260213.htm
 IFF,International Flavors & Fragrances,international-flavors-fragrances,Materials,2026-04-29,87.2535,84.7969,2.4566,15002866,199852600,29195584,135226,https://www.sec.gov/Archives/edgar/data/51253/000114036126018910/ef20072401_8k.htm
 IT,Gartner,gartner,Information Technology,2026-05-28,87.3327,92.9313,-5.5986,19226580,52244896,7577911,117249,https://www.sec.gov/Archives/edgar/data/749251/000074925126000198/it-20260528.htm
 NRG,NRG Energy,nrg-energy,Utilities,2026-04-30,87.3927,96.2782,-8.8855,21788422,161705353,23327618,258839,https://www.sec.gov/Archives/edgar/data/1013871/000110465926053755/tm2612875d1_8k.htm
@@ -106,7 +106,7 @@ SBUX,Starbucks,starbucks,Consumer Discretionary,2026-03-25,88.6351,86.0687,2.566
 FTNT,Fortinet,fortinet,Information Technology,2026-06-12,88.7019,87.6192,1.0827,11458039,506869004,64560858,586246,https://www.sec.gov/Archives/edgar/data/1262039/000126203926000015/ftnt-20260612.htm
 BBY,Best Buy,best-buy,Consumer Discretionary,2026-06-12,88.855,91.7544,-2.8994,17346126,156029981,19570647,425797,https://www.sec.gov/Archives/edgar/data/764478/000076447826000024/bby-20260612.htm
 KR,Kroger,kroger,Consumer Staples,2026-06-25,88.9111,92.7052,-3.7941,14037608,438059369,54634483,1990113,https://www.sec.gov/Archives/edgar/data/56873/000110465926078272/tm2619103d1_8k.htm
-GL,Globe Life,globe-life,Financials,2026-05-04,88.9405,92.1893,-3.2488,9453935,55385745,6887045,128100,https://www.sec.gov/Archives/edgar/data/320335/000032033526000160/gl-20260504.htm
+GL,Globe Life,globe-life,Financials,2026-04-30,88.9405,92.1893,-3.2488,9453935,55385745,6887045,128100,https://www.sec.gov/Archives/edgar/data/320335/000032033526000160/gl-20260504.htm
 HUBB,Hubbell Incorporated,hubbell,Industrials,2026-05-05,88.9876,89.6929,-0.7053,10346752,40178603,4972204,128842,https://www.sec.gov/Archives/edgar/data/48898/000119312526209139/d147249d8k.htm
 TGT,Target,target,Consumer Staples,2026-06-10,89.0172,92.2073,-3.1901,21830088,298234525,36795522,1962129,https://www.sec.gov/Archives/edgar/data/27419/000002741926000026/tgt-20260610.htm
 PEP,PepsiCo,pepsico,Consumer Staples,2026-05-06,89.0247,86.8587,2.166,23903545,889386771,109646883,4419700,https://www.sec.gov/Archives/edgar/data/77476/000007747626000024/pep-20260506.htm
@@ -191,7 +191,7 @@ CBOE,Cboe Global Markets,cboe-global-markets,Financials,2026-05-14,92.3569,94.09
 GDDY,GoDaddy,godaddy,Information Technology,2026-06-03,92.3851,93.9248,-1.5397,23017010,101962417,8404346,264976,https://www.sec.gov/Archives/edgar/data/1609711/000160971126000058/gddy-20260603.htm
 DGX,Quest Diagnostics,quest-diagnostics,Health Care,2026-05-20,92.3928,90.9299,1.4629,15498479,86869738,7152448,177559,https://www.sec.gov/Archives/edgar/data/1022079/000102207926000052/dgx-20260520.htm
 FERG,Ferguson Enterprises,ferguson-enterprises,Industrials,2026-04-30,92.3933,91.6037,0.7896,14137493,150365306,12379489,550758,https://www.sec.gov/Archives/edgar/data/2011641/000201164126000026/ferg-20260430.htm
-KEY,KeyCorp,keycorp,Financials,2026-05-13,92.4094,63.1864,29.223,11522025,791394228,65005570,3911944,https://www.sec.gov/Archives/edgar/data/91576/000162828026035060/key-20260513.htm
+KEY,KeyCorp,keycorp,Financials,2026-05-14,92.4094,63.1864,29.223,11522025,791394228,65005570,3911944,https://www.sec.gov/Archives/edgar/data/91576/000162828026035060/key-20260513.htm
 ROL,Rollins,rollins,Industrials,2026-04-28,92.4215,,,8966870,406452521,33328787,212778,https://www.sec.gov/Archives/edgar/data/84839/000008483926000029/rol-20260428.htm
 GILD,Gilead Sciences,gilead-sciences,Health Care,2026-04-30,92.4887,91.2311,1.2576,28437198,954325805,77503947,3342325,https://www.sec.gov/Archives/edgar/data/882095/000088209526000008/gild-20260430.htm
 CLX,Clorox,clorox,Consumer Staples,2026-11-18,92.4935,91.3464,1.1471,14000460,72129289,5853814,452207,https://www.sec.gov/Archives/edgar/data/21076/000120677426000606/clx4717351-8k.htm
@@ -212,15 +212,15 @@ DHI,D. R. Horton,dr-horton,Consumer Discretionary,2026-01-15,92.7544,92.688,0.06
 KIM,Kimco Realty,kimco-realty,Real Estate,2026-05-21,92.7578,95.4576,-2.6998,11581750,550670580,42994162,1221951,https://www.sec.gov/Archives/edgar/data/879101/000114036126022535/ef20074193_8k.htm
 BKR,Baker Hughes,baker-hughes,Energy,2026-05-19,92.7778,92.9032,-0.1254,21363825,806679306,62794771,2804374,https://www.sec.gov/Archives/edgar/data/1701605/000119312526231070/d137440d8k.htm
 FFIV,F5,f5,Information Technology,2026-03-12,92.7814,90.8418,1.9396,23039819,44809245,3486265,254208,https://www.sec.gov/Archives/edgar/data/1048695/000104869526000036/ffiv-20260312.htm
-BEN,Franklin Resources,franklin-resources,Financials,2026-02-03,92.7847,,,16844816,393580868,30606567,318816,https://www.sec.gov/Archives/edgar/data/38777/000003877726000051/ben-20260203.htm
+BEN,Franklin Resources,franklin-resources,Financials,2026-02-03,92.7847,,,,393580868,30606567,318816,https://www.sec.gov/Archives/edgar/data/38777/000003877726000051/ben-20260203.htm
 TJX,TJX Companies,tjx,Consumer Discretionary,2026-06-09,92.8059,94.062,-1.2561,26603537,853523642,66163161,6070013,https://www.sec.gov/Archives/edgar/data/109198/000010919826000041/tjx-20260609.htm
 KLAC,KLA Corporation,kla-corporation,Information Technology,2026-11-04,92.8154,92.3898,0.4256,29954476,992432170,76821298,9038140,https://www.sec.gov/Archives/edgar/data/319201/000119312526451824/d76372d8k.htm
 SCHW,Charles Schwab,charles-schwab,Financials,2026-05-21,92.8356,85.5139,7.3217,18755222,1334329063,102974299,1474171,https://www.sec.gov/Archives/edgar/data/316709/000119312526237020/d143412d8k.htm
 NTAP,NetApp,netapp,Information Technology,2026-09-09,92.872,93.9077,-1.0357,22157635,148675123,11410995,1225887,https://www.sec.gov/Archives/edgar/data/1002047/000119312526389273/ntap-20260909.htm
 XOM,ExxonMobil,exxonmobil,Energy,2026-05-27,92.8761,92.0034,0.8727,32998628,2906869914,222967504,27391137,https://www.sec.gov/Archives/edgar/data/34088/000003408826000078/xom-20260527.htm
-SMCI,Supermicro,supermicro,Information Technology,2026-04-15,92.9264,94.7361,-1.8097,442,259720162,19769911,811482,https://www.sec.gov/Archives/edgar/data/1375365/000137536526000012/smci-20260415.htm
+SMCI,Supermicro,supermicro,Information Technology,2026-04-15,92.9264,94.7361,-1.8097,,259720162,19769911,811482,https://www.sec.gov/Archives/edgar/data/1375365/000137536526000012/smci-20260415.htm
 CSCO,Cisco,cisco,Information Technology,2026-12-15,92.9417,89.0178,3.9239,48527813,2700729724,205103096,12804184,https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm
-ETN,Eaton,eaton,Industrials,2026-04-22,92.9644,93.2272,-0.2628,13974141,283591183,21462305,855854,https://www.sec.gov/Archives/edgar/data/1551182/000114036126016399/ef20071273_8k.htm
+ETN,Eaton Corporation,eaton,Industrials,2026-04-22,92.9644,93.2272,-0.2628,13974141,283591183,21462305,855854,https://www.sec.gov/Archives/edgar/data/1551182/000114036126016399/ef20071273_8k.htm
 MAR,Marriott International,marriott-international,Consumer Discretionary,2026-05-08,92.9703,92.5154,0.4549,22970926,1895785665,143344423,6603212,https://www.sec.gov/Archives/edgar/data/1048286/000119312526220804/d152439d8k.htm
 MGM,MGM Resorts,mgm-resorts,Consumer Discretionary,2026-05-06,93.0127,96.9961,-3.9834,25329156,127327418,9565053,636348,https://www.sec.gov/Archives/edgar/data/789570/000078957026000037/mgm-20260506.htm
 DHR,Danaher Corporation,danaher,Health Care,2026-05-05,93.0195,94.8121,-1.7926,23795280,553754519,41555863,473274,https://www.sec.gov/Archives/edgar/data/313616/000031361626000127/dhr-20260505.htm
@@ -258,7 +258,7 @@ SYF,Synchrony Financial,synchrony-financial,Financials,2026-06-24,93.5267,90.626
 GM,General Motors,general-motors,Consumer Discretionary,2026-06-02,93.5294,91.0157,2.5137,29895868,642847031,44473958,1806504,https://www.sec.gov/Archives/edgar/data/1467858/000146785826000044/gm-20260602.htm
 BALL,Ball,ball,Materials,2026-04-29,93.5367,93.1682,0.3685,13486942,200367284,13845238,455800,https://www.sec.gov/Archives/edgar/data/9389/000000938926000075/ball-20260429x8k.htm
 PEG,Public Service Enterprise Group,public-service-enterprise-group,Utilities,2026-04-21,93.5409,93.8198,-0.2789,13866735,336301839,23221869,2024911,https://www.sec.gov/Archives/edgar/data/788784/000119312526173855/d125718d8k.htm
-SYK,Stryker,stryker,Health Care,2026-05-06,93.5417,92.215,1.3267,21401495,269367775,18597825,2237978,https://www.sec.gov/Archives/edgar/data/310764/000031076426000029/syk-20260506.htm
+SYK,Stryker Corporation,stryker,Health Care,2026-05-06,93.5417,92.215,1.3267,21401495,269367775,18597825,2237978,https://www.sec.gov/Archives/edgar/data/310764/000031076426000029/syk-20260506.htm
 V,Visa,visa,Financials,2026-01-27,93.5443,92.3481,1.1962,,1216862538,83979071,3604692,https://www.sec.gov/Archives/edgar/data/1403161/000140316126000029/v-20260127.htm
 PNC,PNC Financial Services,pnc-financial-services,Financials,2026-04-22,93.56,93.0527,0.5073,29503081,297376861,20469427,2659772,https://www.sec.gov/Archives/edgar/data/713676/000071367626000031/pnc-20260422.htm
 MSCI,MSCI,msci,Financials,2026-04-21,93.5671,93.9681,-0.401,33320590,59076413,4061619,106659,https://www.sec.gov/Archives/edgar/data/1408198/000140819826000038/msci-20260421.htm
@@ -279,7 +279,7 @@ RF,Regions Financial,regions-financial,Financials,2026-05-06,93.8546,94.8229,-0.
 JCI,Johnson Controls,johnson-controls,Industrials,2026-03-04,93.855,91.8004,2.0546,19963827,486785469,31871518,1295508,https://www.sec.gov/Archives/edgar/data/833444/000083344426000029/jci-20260304.htm
 BIIB,Biogen,biogen,Health Care,2026-06-09,93.8715,67.9075,25.964,23646004,114184816,7454737,267869,https://www.sec.gov/Archives/edgar/data/875045/000095015726000700/form8-k.htm
 KEYS,Keysight Technologies,keysight-technologies,Information Technology,2026-03-19,93.8767,90.3788,3.4979,18020109,132780142,8660901,298158,https://www.sec.gov/Archives/edgar/data/1601046/000160104626000015/keys-20260319.htm
-PPG,PPG Industries,ppg-industries,Materials,2026-04-15,93.9103,93.2525,0.6578,14885022,175224917,11362693,730580,https://www.sec.gov/Archives/edgar/data/79879/000007987926000149/ppg-20260415.htm
+PPG,PPG Industries,ppg-industries,Materials,2026-04-16,93.9103,93.2525,0.6578,14885022,175224917,11362693,730580,https://www.sec.gov/Archives/edgar/data/79879/000007987926000149/ppg-20260415.htm
 OTIS,Otis Worldwide,otis-worldwide,Industrials,2026-05-27,93.9419,39.3794,54.5625,16977877,300604166,19385429,1202740,https://www.sec.gov/Archives/edgar/data/1781335/000178133526000102/otis-20260527.htm
 ISRG,Intuitive Surgical,intuitive-surgical,Health Care,2026-04-30,93.9661,94.0646,-0.0985,20997480,265030878,17018702,1141766,https://www.sec.gov/Archives/edgar/data/1035267/000103526726000035/isrg-20260430.htm
 KMB,Kimberly-Clark,kimberly-clark,Consumer Staples,2026-05-14,93.9781,92.8615,1.1166,15320405,227376231,14569707,1288692,https://www.sec.gov/Archives/edgar/data/55785/000162828026035124/pre-20260514.htm
@@ -331,7 +331,7 @@ DVN,Devon Energy,devon-energy,Energy,2026-06-30,94.8928,64.7207,30.1721,12566384
 UNP,Union Pacific,union-pacific,Industrials,2026-05-14,94.8938,94.0003,0.8935,20296362,454118030,24436114,2241179,https://www.sec.gov/Archives/edgar/data/100885/000010088526000174/unp-20260514.htm
 VICI,Vici Properties,vici-properties,Real Estate,2026-04-28,94.9155,95.6908,-0.7753,14007585,867442313,46467590,2042250,https://www.sec.gov/Archives/edgar/data/1705696/000170569626000053/vici-20260428.htm
 LHX,L3Harris,l3harris,Industrials,2026-05-11,94.9163,74.1273,20.789,25617590,148177289,7936376,309716,https://www.sec.gov/Archives/edgar/data/202058/000020205826000037/hrs-20260511.htm
-ATO,Atmos Energy,atmos-energy,Utilities,2026-02-04,94.9296,93.0047,1.9249,9953274,133327617,7121268,926493,https://www.sec.gov/Archives/edgar/data/731802/000119312526044926/d97547d8k.htm
+ATO,Atmos Energy,atmos-energy,Utilities,2026-02-04,94.9296,93.0047,1.9249,,133327617,7121268,926493,https://www.sec.gov/Archives/edgar/data/731802/000119312526044926/d97547d8k.htm
 OKE,Oneok,oneok,Energy,2026-05-20,94.9474,93.9148,1.0326,12003335,428986336,22828183,3393885,https://www.sec.gov/Archives/edgar/data/1039684/000103968426000022/oke-20260520.htm
 ZBH,Zimmer Biomet,zimmer-biomet,Health Care,2026-05-22,95.0213,94.6604,0.3609,16106550,160066066,8386847,273703,https://www.sec.gov/Archives/edgar/data/1136869/000119312526242207/zbh-20260522.htm
 DUK,Duke Energy,duke-energy,Utilities,2026-05-07,95.022,93.0148,2.0072,13652630,496884668,26030663,4241996,https://www.sec.gov/Archives/edgar/data/1326160/000110465926060251/tm2614506d1_8k.htm
@@ -401,7 +401,7 @@ PGR,Progressive Corporation,progressive,Financials,2026-05-08,96.1107,94.0477,2.
 MKC,McCormick & Company,mccormick-company,Consumer Staples,2026-04-01,96.1159,97.9739,-1.858,10831581,6948728,280800,151428,https://www.sec.gov/Archives/edgar/data/63754/000006375426000196/mkc-20260401.htm
 KDP,Keurig Dr Pepper,keurig-dr-pepper,Consumer Staples,2026-06-16,96.1243,94.5031,1.6212,8217032,1248935833,50356862,667702,https://www.sec.gov/Archives/edgar/data/1418135/000141813526000041/kdp-20260616.htm
 RVTY,Revvity,revvity,Health Care,2026-04-28,96.1585,91.6621,4.4964,13809549,94377138,3770364,1454059,https://www.sec.gov/Archives/edgar/data/31791/000119312526201401/d146870d8k.htm
-MO,Altria,altria,Consumer Staples,2026-05-13,96.212,95.1116,1.1004,24561180,977966533,38503766,8808032,https://www.sec.gov/Archives/edgar/data/764180/000076418026000073/mo-20260513.htm
+MO,Altria,altria,Consumer Staples,2026-05-14,96.212,95.1116,1.1004,24561180,977966533,38503766,8808032,https://www.sec.gov/Archives/edgar/data/764180/000076418026000073/mo-20260513.htm
 APD,Air Products,air-products,Materials,2026-01-28,96.2577,93.7268,2.5309,,180121816,7002770,438188,https://www.sec.gov/Archives/edgar/data/2969/000119312526029381/d884680d8k.htm
 MOS,The Mosaic Company,mosaic,Materials,2026-05-29,96.3207,92.58,3.7407,10410935,230216606,8793975,468786,https://www.sec.gov/Archives/edgar/data/1285785/000128578526000069/mos-20260529.htm
 F,Ford Motor Company,ford,Consumer Discretionary,2026-05-14,96.3248,95.2851,1.0397,27519558,4826704694,184157955,29825943,https://www.sec.gov/Archives/edgar/data/37996/000003799626000090/f-20260514.htm
@@ -423,6 +423,7 @@ NVR,NVR,nvr,Consumer Discretionary,2026-05-07,96.5562,94.7579,1.7983,1748227,235
 J,Jacobs Solutions,jacobs-solutions,Industrials,2026-01-28,96.5662,97.1685,-0.6023,,88531750,3148090,892997,https://www.sec.gov/Archives/edgar/data/52988/000162828026004841/j-20260128.htm
 EOG,EOG Resources,eog-resources,Energy,2026-05-20,96.5896,96.6522,-0.0626,17576636,450409046,15902955,369515,https://www.sec.gov/Archives/edgar/data/821189/000082118926000107/eog-20260521.htm
 MCO,Moody's,moodys,Financials,2026-04-14,96.6009,87.3213,9.2796,18082565,144903362,5098773,653166,https://www.sec.gov/Archives/edgar/data/1059556/000105955626000031/mco-20260414.htm
+EVRG,Evergy,evergy,Utilities,2026-05-05,96.6184,93.8822,2.7362,9537018,180310780,6310855,867395,https://www.sec.gov/Archives/edgar/data/1711269/000171126926000057/evrg-20260331.htm
 RTX,RTX,rtx,Industrials,2026-04-30,96.63,96.2165,0.4135,24846826,1006669958,35108448,4157853,https://www.sec.gov/Archives/edgar/data/101829/000114036126018932/ef20072402_8k.htm
 HSY,The Hershey Company,hershey,Consumer Staples,2026-05-05,96.6346,95.527,1.1076,16806399,634080237,22082194,434508,https://www.sec.gov/Archives/edgar/data/47111/000162828026032947/hsy-20260505.htm
 IRM,Iron Mountain,iron-mountain,Real Estate,2026-05-07,96.6517,95.5039,1.1478,17047480,223486130,7742108,891652,https://www.sec.gov/Archives/edgar/data/1020569/000102056926000055/irm-20260507.htm
@@ -442,7 +443,7 @@ VST,Vistra,vistra,Utilities,2026-04-29,96.9148,97.2407,-0.3259,15989188,26102478
 VTRS,Viatris,viatris,Health Care,2026-05-15,96.9173,95.5629,1.3544,15273331,846370157,26920688,2266069,https://www.sec.gov/Archives/edgar/data/1792044/000114036126021672/ef20073751_8k.htm
 DELL,Dell Technologies,dell-technologies,Information Technology,2026-06-25,96.9248,99.5214,-2.5966,3382209,3359870372,106600872,521087,https://www.sec.gov/Archives/edgar/data/1571996/000157199626000036/dell-20260625.htm
 CVX,Chevron,chevron,Energy,2026-05-27,96.9638,94.0199,2.9439,26828240,1370288108,42907510,6463904,https://www.sec.gov/Archives/edgar/data/93410/000009341026000125/cvx-20260527.htm
-WMB,Williams Companies,williams-companies,Energy,2026-05-04,96.989,96.475,0.514,17919373,954373556,29628316,2838892,https://www.sec.gov/Archives/edgar/data/107263/000010726326000013/wmb-20260504.htm
+WMB,Williams Companies,williams-companies,Energy,2026-04-28,96.989,96.475,0.514,17919373,954373556,29628316,2838892,https://www.sec.gov/Archives/edgar/data/107263/000010726326000013/wmb-20260504.htm
 PAYX,Paychex,paychex,Industrials,2026-10-15,96.9897,96.4844,0.5053,10274543,281426667,8734702,714649,https://www.sec.gov/Archives/edgar/data/723531/000072353126000008/payx-20261015.htm
 PKG,Packaging Corporation of America,packaging-corporation-of-america,Materials,2026-05-12,97.0737,94.3267,2.747,16992255,76265206,2299022,1021675,https://www.sec.gov/Archives/edgar/data/75677/000119312526221672/d148522d8k.htm
 AMGN,Amgen,amgen,Health Care,2026-05-19,97.0854,94.6897,2.3957,24693120,399315381,11987682,1636404,https://www.sec.gov/Archives/edgar/data/318154/000119312526232786/amgn-20260519.htm
@@ -484,3 +485,4 @@ RL,Ralph Lauren,ralph-lauren,Consumer Discretionary,2026-07-30,99.2665,99.2201,0
 ABNB,Airbnb,airbnb,Consumer Discretionary,2026-06-05,99.3784,97.3029,2.0755,242122,3785488625,23678837,1145935,https://www.sec.gov/Archives/edgar/data/1559720/000155972026000018/abnb-20260605.htm
 ECHO,EchoStar,echostar,Communication Services,2026-10-30,99.6185,,,8567712,1409935949,5399181,2323398,https://www.sec.gov/Archives/edgar/data/1415404/000141540426000057/sats-20261030x8k.htm
 UHS,Universal Health Services,universal-health-services,Health Care,2026-05-20,99.6339,,,16148937,62219230,228600,1996,https://www.sec.gov/Archives/edgar/data/352915/000119312526235480/uhs-20260520.htm
+ERIE,Erie Indemnity,erie-indemnity,Financials,2026-04-21,100,,,5395618,2542,0,0,https://www.sec.gov/Archives/edgar/data/922621/000162828026026857/erie-20260421.htm

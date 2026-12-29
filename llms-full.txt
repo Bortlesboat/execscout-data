@@ -1,15 +1,15 @@
 # ExecScout — S&P 500 Leadership, Pay & Governance Brief
 
 Canonical site: https://execscout.org/ · MCP endpoint: https://execscout.org/mcp · Machine index: https://execscout.org/llms.txt · Data license: CC BY 4.0
-Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies total). Checked 2026-12-28.
+Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies total). Checked 2026-12-28.
 
 ## Headline Numbers
 
 - S&P 500 CEO changes (2026): **61** in effect across 57 companies; **22** announced still to come (https://execscout.org/sp500/ceo-changes).
-- S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 485 votes (https://execscout.org/sp500/say-on-pay).
-- S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,786 nominees (https://execscout.org/sp500/director-votes).
-- S&P 500 CEO pay: median **$18.3M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
-- Board interlocks: **771** directors on 2+ boards (**115** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
+- S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes (https://execscout.org/sp500/say-on-pay).
+- S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,809 nominees (https://execscout.org/sp500/director-votes).
+- S&P 500 CEO pay: median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
+- Board interlocks: **805** directors on 2+ boards (**118** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
 
 ## Upcoming S&P 500 CEO Handovers (22)
 
@@ -21,7 +21,7 @@ Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies tot
 | General Dynamics (GD) | Danny Deep | Phebe N. Novakovic | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm) |
 | General Mills (GIS) | Dana M. McNabb | Jeffrey L. Harmening | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/40704/000162828026063892/gis-20260929.htm) |
 | Steel Dynamics (STLD) | Theresa E. Wagler | Mark D. Millett | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/1022671/000110465926090129/tm2622182d1_8k.htm) |
-| Stryker (SYK) | Spencer S. Stiles | Kevin A. Lobo | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |
+| Stryker Corporation (SYK) | Spencer S. Stiles | Kevin A. Lobo | inside | 2027-01-01 | Executive Chair | [SEC](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |
 | HP (HPQ) | Emma Walmsley | Bruce Broussard | outside | 2027-01-04 | — | [SEC](https://www.sec.gov/Archives/edgar/data/47217/000114036126041969/ef20084915_8k.htm) |
 | Waste Management (WM) | John J. Morris, Jr. | James C. Fish, Jr. | inside | 2027-01-04 | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/823768/000110465926101077/tm2624023d1_8k.htm) |
 | Clorox (CLX) | Fabian Garcia | Linda Rendle | outside | 2027-01-05 | Adviser | [SEC](https://www.sec.gov/Archives/edgar/data/21076/000120677426000586/clx4708451-8k.htm) |
@@ -56,7 +56,7 @@ Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies tot
 | Comcast (CMCSA) | 58.4% | 89.9% | $35.1M | 2026-06-10 | [SEC](https://www.sec.gov/Archives/edgar/data/1166691/000162828026042848/cmcsa-20260610.htm) |
 | Arista Networks (ANET) | 60.4% | 62.1% | $2.9M | 2026-05-29 | [SEC](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
 | Citigroup (C) | 60.4% | 91.4% | $95.8M | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm) |
-| Lululemon (LULU) | 63.2% | 83.6% | $24.0M | 2026-06-24 | [SEC](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm) |
+| Lululemon (LULU) | 63.2% | 83.6% | $24.0M | 2026-06-25 | [SEC](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm) |
 | Oracle (ORCL) | 63.8% | 81.9% | $627.5M | 2026-11-18 | [SEC](https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm) |
 | Global Payments (GPN) | 64.8% | 85.1% | $20.3M | 2026-04-30 | [SEC](https://www.sec.gov/Archives/edgar/data/1123360/000110465926054479/tm2613397d1_8k.htm) |
 | BlackRock (BLK) | 65.0% | 67.6% | $37.7M | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/2012383/000119312526237027/d30456d8k.htm) |
@@ -134,10 +134,10 @@ Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies tot
 | --- | ---: | --- |
 | [Craig Arnold](https://execscout.org/medtronic/people/craig-arnold) | 4 | Medtronic (MDT); Procter & Gamble (PG); Honeywell Aerospace (HONA); KKR & Co. (KKR) |
 | [Frank A. D'Amelio](https://execscout.org/hewlett-packard-enterprise#frank-a-d-amelio) | 4 | Hewlett Packard Enterprise (HPE); Humana (HUM); Viatris (VTRS); Zoetis (ZTS) |
-| [Kelly J. Grier](https://execscout.org/att#kelly-j-grier) | 4 | AT&T (T); Booking Holdings (BKNG); CDW (CDW); Illinois Tool Works (ITW) |
-| [Lori J. Ryerkerk](https://execscout.org/norfolk-southern/people/lori-ryerkerk) | 4 | Norfolk Southern (NSC); Cencora (COR); Eaton (ETN); International Paper (IP) |
+| [Kelly J. Grier](https://execscout.org/att/people/kelly-grier) | 4 | AT&T (T); Booking Holdings (BKNG); CDW (CDW); Illinois Tool Works (ITW) |
+| [Lori J. Ryerkerk](https://execscout.org/eaton/people/lori-ryerkerk) | 4 | Eaton Corporation (ETN); Norfolk Southern (NSC); Cencora (COR); International Paper (IP) |
 | [Marianne C. Brown](https://execscout.org/charles-schwab/people/marianne-brown) | 4 | Charles Schwab (SCHW); IBM (IBM); Akamai Technologies (AKAM); Northrop Grumman (NOC) |
-| [Marissa A. Mayer](https://execscout.org/walmart/people/marissa-mayer) | 4 | Walmart (WMT); AT&T (T); Hilton Worldwide (HLT); Starbucks (SBUX) |
+| [Marissa A. Mayer](https://execscout.org/att/people/marissa-mayer-att) | 4 | AT&T (T); Walmart (WMT); Hilton Worldwide (HLT); Starbucks (SBUX) |
 | [Mark A. Weinberger](https://execscout.org/johnson-johnson/people/mark-weinberger) | 4 | Johnson & Johnson (JNJ); JPMorgan Chase (JPM); Saudi Aramco (2222); MetLife (MET) |
 | [Mark Blinn](https://execscout.org/texas-instruments/people/mark-blinn) | 4 | Texas Instruments (TXN); Emerson Electric (EMR); Globe Life (GL); Qnity Electronics (Q) |
 | [Mary Hogan Preusse](https://execscout.org/digital-realty#mary-hogan-preusse) | 4 | Digital Realty (DLR); Host Hotels & Resorts (HST); Kimco Realty (KIM); Realty Income (O) |
@@ -154,7 +154,7 @@ Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies tot
 | [Anne Gates](https://execscout.org/kroger#anne-gates) | 3 | Kroger (KR); Raymond James Financial (RJF); Tapestry (TPR) |
 | [Anthony R. Foxx](https://execscout.org/cdw#anthony-r-foxx) | 3 | CDW (CDW); Martin Marietta Materials (MLM); NXP Semiconductors (NXPI) |
 | [Arnold Donald](https://execscout.org/salesforce/people/arnold-donald) | 3 | Salesforce (CRM); Bank of America (BAC); GE Vernova (GEV) |
-| [Bertram L. Scott](https://execscout.org/becton-dickinson#bertram-l-scott) | 3 | Becton Dickinson (BDX); Dollar Tree (DLTR); Lowe's (LOW) |
+| [Bertram L. Scott](https://execscout.org/lowes/people/bertram-scott) | 3 | Lowe's (LOW); Becton Dickinson (BDX); Dollar Tree (DLTR) |
 | [Carla A. Harris](https://execscout.org/walmart/people/carla-harris) | 3 | Walmart (WMT); Cummins (CMI); MetLife (MET) |
 | [Carmine Di Sibio](https://execscout.org/microsoft/people/carmine-sibio) | 3 | Microsoft (MSFT); PayPal (PYPL); Prudential Financial (PRU) |
 | [Cesar Conde](https://execscout.org/pepsico/people/cesar-conde) | 3 | PepsiCo (PEP); Walmart (WMT); Ralph Lauren (RL) |
@@ -164,7 +164,7 @@ Coverage: 151 full company dossiers + 391 S&P 500 short pages (542 companies tot
 | [Cynthia J. Warner](https://execscout.org/chevron/people/cynthia-warner) | 3 | Chevron (CVX); Bloom Energy (BE); Sempra (SRE) |
 | [Cynthia Jamison](https://execscout.org/sunbelt-rentals/people/cynthia-jamison) | 3 | Sunbelt Rentals (SUNB); Darden Restaurants (DRI); International Flavors & Fragrances (IFF) |
 | [Daniel L. Comas](https://execscout.org/danaher/people/daniel-comas) | 3 | Danaher Corporation (DHR); Fortive (FTV); Veralto (VLTO) |
-| [Darryl L. Wilson](https://execscout.org/nextera-energy/people/darryl-wilson) | 3 | NextEra Energy (NEE); Eaton (ETN); Solventum (SOLV) |
+| [Darryl L. Wilson](https://execscout.org/eaton/people/darryl-wilson) | 3 | Eaton Corporation (ETN); NextEra Energy (NEE); Solventum (SOLV) |
 | [David P. Abney](https://execscout.org/freeport-mcmoran#david-p-abney) | 3 | Freeport-McMoRan (FCX); Northrop Grumman (NOC); Target (TGT) |
 | [David T. Seaton](https://execscout.org/conocophillips/people/david-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
 | [Dawn C. Willoughby](https://execscout.org/international-flavors-fragrances#dawn-c-willoughby) | 3 | International Flavors & Fragrances (IFF); TE Connectivity (TEL); The J.M. Smucker Company (SJM) |

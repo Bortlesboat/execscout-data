@@ -1,10 +1,10 @@
 # S&P 500 Say-on-Pay Votes (2026)
 
-Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://execscout.org/api/v1/sp500/say-on-pay.json) · [CSV](https://execscout.org/api/v1/sp500/say-on-pay.csv) · Checked 2026-12-22
+Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://execscout.org/api/v1/sp500/say-on-pay.json) · [CSV](https://execscout.org/api/v1/sp500/say-on-pay.csv) · Checked 2026-12-29
 
-**5 failed (<50%)**, **25 under 70%**, median support **93.3%** across 485 S&P 500 advisory votes.
+**5 failed (<50%)**, **25 under 70%**, median support **93.3%** across 487 S&P 500 advisory votes.
 
-## Votes Below 80% (41 companies; full 485-row table in JSON/CSV)
+## Votes Below 80% (41 companies; full 487-row table in JSON/CSV)
 
 | Company | Support | Prior Year | Change | CEO Pay | Meeting | Filing |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
@@ -22,7 +22,7 @@ Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://ex
 | Comcast (CMCSA) | 58.4% | 89.9% | -31.5 pts | $35.1M | 2026-06-10 | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000162828026042848/cmcsa-20260610.htm) |
 | Arista Networks (ANET) | 60.4% | 62.1% | -1.7 pts | $2.9M | 2026-05-29 | [Filing](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
 | Citigroup (C) | 60.4% | 91.4% | -31.0 pts | $95.8M | 2026-05-20 | [Filing](https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm) |
-| Lululemon (LULU) | 63.2% | 83.6% | -20.4 pts | $24.0M | 2026-06-24 | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm) |
+| Lululemon (LULU) | 63.2% | 83.6% | -20.4 pts | $24.0M | 2026-06-25 | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000088/lulu-20260624.htm) |
 | Oracle (ORCL) | 63.8% | 81.9% | -18.2 pts | $627.5M | 2026-11-18 | [Filing](https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm) |
 | Global Payments (GPN) | 64.8% | 85.1% | -20.3 pts | $20.3M | 2026-04-30 | [Filing](https://www.sec.gov/Archives/edgar/data/1123360/000110465926054479/tm2613397d1_8k.htm) |
 | BlackRock (BLK) | 65.0% | 67.6% | -2.6 pts | $37.7M | 2026-05-20 | [Filing](https://www.sec.gov/Archives/edgar/data/2012383/000119312526237027/d30456d8k.htm) |

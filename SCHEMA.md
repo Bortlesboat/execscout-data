@@ -53,11 +53,16 @@ All JSON files follow schema version `1` and expose a top-level `records` array 
 | `successor` | string \| null | Successor name if a permanent handover has taken effect since fiscal year end |
 | `fiscalYearEnd` | string | Fiscal year end date (`YYYY-MM-DD`) |
 | `total` | number | Total reported compensation in USD (Summary Compensation Table) |
+| `actuallyPaid` | number \| null | SEC compensation actually paid in USD. This measure adjusts for the value of equity and pensions and may be negative. |
+| `payNote` | string, optional | Context for the reported pay or returns |
+| `ratioFiling`, `performanceFiling` | string, optional | Supplemental filings where the pay ratio or performance measure has a different source |
 | `ratio` | number \| null | Disclosed CEO-to-median-employee pay ratio |
+| `ratioBasis`, `ratioPay` | string, number, optional | Who or what the company used for the ratio and the amount it disclosed in USD |
+| `ratioMismatch` | boolean, optional | The reported ratio differs from the two printed amounts by more than one ratio point |
 | `medianEmployee` | number \| null | Disclosed median employee annual pay (USD) |
 | `tsr` | number \| null | Value of $100 invested over the proxy's pay-vs-performance window (typically 5 years) |
 | `support` | number \| null | Matching say-on-pay support percentage for that fiscal year |
-| `filing` | string | Direct SEC DEF 14A proxy statement URL |
+| `filing` | string | Primary SEC filing for the reported total |
 
 ## Governance & Cross-Company Datasets (`data/`)
 
