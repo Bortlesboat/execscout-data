@@ -53,6 +53,8 @@ configs:
 [![MCP Server](https://img.shields.io/badge/MCP_Server-execscout.org%2Fmcp-2563eb)](https://execscout.org/data#mcp)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](LICENSE)
 [![Validate Data](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bortlesboat-execscout-data-29604703/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bortlesboat-execscout-data-29604703)
+
 
 **Primary-source-linked open datasets of public company executives, boards of directors, tenure, committee chairs, board interlocks, CEO compensation, say-on-pay votes, individual director elections, and CEO transitions.**
 
