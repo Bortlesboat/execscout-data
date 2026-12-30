@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "execscout"
+dynamic = ["version"]
+description = "Look up public company leadership, board connections and shareholder votes from ExecScout"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["sec", "corporate-governance", "board-of-directors", "mcp", "executive-compensation"]
+
+[project.urls]
+Homepage = "https://execscout.org"
+Repository = "https://github.com/Bortlesboat/execscout-data/tree/main/cli/python"
+Issues = "https://github.com/Bortlesboat/execscout-data/issues"
+
+[project.scripts]
+execscout = "execscout:main"
+
+[tool.hatch.version]
+path = "execscout.py"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["execscout.py"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["execscout.py", "test_execscout.py", "README.md", "pyproject.toml"]

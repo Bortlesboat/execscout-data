@@ -15,5 +15,12 @@ jobs:
           node-version: '22'
       - name: Validate JSON and CSV datasets
         run: node scripts/validate.mjs
+      - name: Check ledger, command line clients and alert delivery rules
+        run: |
+          node scripts/sync.mjs --files
+          node --test tests/*.test.mjs
+          node cli/execscout.mjs --help
+          python3 -m unittest discover -s cli/python -v
+          python3 alerts/test_watch.py -v
       - name: Run Python quickstart example
         run: python3 examples/python_quickstart.py
