@@ -60,6 +60,15 @@ configs:
 
 Search 542 public companies. Trace a connection between two boards, compare consecutive director elections, or check a leadership change against the original filing.
 
+Who connects Apple and Nike? Try it with [Python](https://pypi.org/project/execscout/).
+
+```sh
+python -m pip install execscout
+execscout path AAPL NKE
+```
+
+Or run the same lookup with Node 20 or newer.
+
 ```sh
 npx --yes github:Bortlesboat/execscout-data#cli-v0.1.0 path AAPL NKE
 ```
@@ -83,6 +92,8 @@ npx --yes github:Bortlesboat/execscout-data#cli-v0.1.0 path AAPL NKE
 - **Follow a company or person** · [Atom, Slack and webhook setup](https://github.com/Bortlesboat/execscout-data/tree/main/alerts) · [Sample person feed](https://execscout.org/feeds/people/tim-cook.atom)
 
 ## Snapshot (2026-12-28)
+
+For the latest counts, see the [dataset manifest](data/manifest.json) and the [dated change history](ledger/).
 
 | Benchmark | Headline Figure | Interactive Hub | Raw Files |
 | --- | --- | --- | --- |

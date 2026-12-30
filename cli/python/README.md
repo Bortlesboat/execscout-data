@@ -2,10 +2,10 @@
 
 Look up a public company's board, trace shared directors and check shareholder votes against the filings. Python 3.10+ with no runtime dependencies or API key.
 
-From the [open-data repository](https://github.com/Bortlesboat/execscout-data) root, install in your virtual environment.
+Install from [PyPI](https://pypi.org/project/execscout/) in your virtual environment.
 
 ```sh
-python -m pip install ./cli/python
+python -m pip install execscout
 execscout who NVDA
 execscout path AAPL NKE
 execscout search "Tim Cook"
@@ -43,4 +43,4 @@ Use the virtual environment's Python executable when your client has a different
 
 The [data](https://github.com/Bortlesboat/execscout-data/blob/main/LICENSE) are available under CC BY 4.0. Credit ExecScout and retain the underlying filing links when reusing records.
 
-Run `python -m unittest -v` from this directory for the offline tests.
+To work from source, run `python -m pip install ./cli/python` from the [repository](https://github.com/Bortlesboat/execscout-data) root. Run `python -m unittest -v` from this directory for the offline tests.
