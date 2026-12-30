@@ -42,9 +42,13 @@ the source record upstream and sync again. Editing an archived row breaks the di
 
 ## Hugging Face mirror
 
-The [dataset mirror](https://huggingface.co/datasets/bortles/execscout-sp500-leadership)
-uses a repository secret named `HF_TOKEN` with write access to that dataset. Without it,
-the GitHub sync still runs and reports the skipped mirror. The mirror checks the exact
+A separate weekday job copies the verified GitHub edition to the
+[Hugging Face dataset](https://huggingface.co/datasets/bortles/execscout-sp500-leadership).
+Compare `data/daily-edition.json` in both places to check their dates.
+
+The GitHub workflow also supports an optional upload using a repository secret named
+`HF_TOKEN` with write access to that dataset. With this option disabled the data sync
+still runs and reports that it skipped the upload. When enabled it checks the exact
 Git revision from the sync, even when that run had no new changes.
 
 `python3 scripts/sync-hf.py` previews differences using public file metadata. For a manual
