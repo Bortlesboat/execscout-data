@@ -1,0 +1,80 @@
+name: Sync daily edition
+
+on:
+  schedule:
+    - cron: '35 12 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Bortlesboat/execscout-data' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.publish.outputs.revision }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Check and collect the public edition
+        run: |
+          node --test tests/ledger.test.mjs
+          node scripts/sync.mjs --write --today
+          node scripts/validate.mjs
+          node scripts/sync.mjs --files
+      - name: Publish changed files
+        id: publish
+        run: |
+          git add -- data/ ledger/ briefs/ feeds/daily.atom assets/daily-brief.svg llms.txt llms-full.txt
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            day=$(node -p "require('./data/daily-brief.json').asOf")
+            git commit -m "Sync ExecScout data for $day"
+            git push origin HEAD:main
+          fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  mirror:
+    needs: sync
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.sync.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Check whether mirroring is enabled
+        id: config
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then
+            echo "::warning::Hugging Face skipped. Configure HF_TOKEN to enable the mirror."
+            echo "Hugging Face skipped. HF_TOKEN is missing." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "enabled=true" >> "$GITHUB_OUTPUT"
+      - name: Install the Hugging Face client
+        if: steps.config.outputs.enabled == 'true'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/hf"
+          "$RUNNER_TEMP/hf/bin/python" -m pip install 'huggingface_hub==2.8.0'
+      - name: Mirror validated data and documentation
+        if: steps.config.outputs.enabled == 'true'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: '"$RUNNER_TEMP/hf/bin/python" scripts/sync-hf.py --write'

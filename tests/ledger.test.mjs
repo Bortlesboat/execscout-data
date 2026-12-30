@@ -1,0 +1,76 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { entryName, nextEntry, snapshot, tracked, verifyEntry } from '../scripts/ledger.mjs';
+
+const day = '2026-12-29';
+const filing = 'https://example.org/filing';
+const move = { id: 'a:move', effective: null, sources: [{ url: filing }] };
+const vote = { companyId: 'a', meeting: day, director: 'Director A', support: 74, filing };
+const seats = [{ path: '/a/board#director' }, { path: '/b/board#director' }];
+const inputs = {
+  'role-stints': [{ id: 'a:role', checkedThrough: day, rawTitle: 'CFO' }],
+  'roster-events': [move],
+  interlocks: [{ id: 'director', seats }],
+  'committee-chairs': [{ companyId: 'b', roleKey: 'audit', personId: 'chair', tenureYears: 1 }],
+  'sp500/ceo-changes': [{ companyId: 'a', announced: day, oldCeo: null, newCeo: 'CEO A', filing }],
+  'sp500/ceo-pay': [{ companyId: 'a', fiscalYearEnd: '2025-12-31', ceo: 'CEO A', total: 100, filing }],
+  'sp500/say-on-pay': [{ companyId: 'a', meeting: day, support: 45, filing }],
+  'sp500/director-votes': [vote],
+  'governance-radar': [{ id: 'signal', sources: [{ url: filing }], headline: 'Support below 80%' }],
+};
+const first = snapshot(inputs);
+const baseline = nextEntry(day, first);
+
+test('the baseline records counts and the following day records zero changes when only metadata changes', () => {
+  assert.deepEqual(Object.keys(baseline.counts), tracked);
+  assert.equal(baseline.parent, null);
+  assert.deepEqual(baseline.changes, []);
+  const update = structuredClone(inputs);
+  update['role-stints'][0].checkedThrough = '2026-12-30';
+  update['committee-chairs'][0].tenureYears++;
+  update.interlocks[0].seats.reverse();
+  const next = snapshot(update);
+  assert.equal(nextEntry(day, next, baseline, first), null);
+  const tomorrow = nextEntry('2026-12-30', next, baseline, first);
+  assert.equal(entryName(tomorrow), 'ledger/2026-12-30.001.json');
+  assert.deepEqual(tomorrow.changes, []);
+  verifyEntry(tomorrow, baseline);
+});
+
+test('same-day corrections and reversals append dated before/after values with evidence', () => {
+  const changed = snapshot({ ...inputs, 'sp500/director-votes': [{ ...vote, support: 79 }] });
+  const correction = nextEntry(day, changed, baseline, first);
+  assert.equal(entryName(correction), 'ledger/2026-12-29.002.json');
+  assert.deepEqual(correction.changes, [{ dataset: 'sp500/director-votes',
+    key: ['a', day, 'Director A'], before: vote, after: { ...vote, support: 79 } }]);
+  const reversal = nextEntry(day, first, correction, changed);
+  assert.equal(reversal.revision, 3);
+  assert.equal(reversal.parent, correction.digest);
+  assert.equal(reversal.changes[0].before.support, 79);
+  assert.equal(nextEntry(day, first, reversal, first), null);
+  verifyEntry(reversal, correction);
+});
+
+test('archive includes seat paths, filing links and removals without inferring an exit', () => {
+  const updated = structuredClone(inputs);
+  updated.interlocks[0].seats.push({ path: '/c/board#director' });
+  updated['roster-events'][0].effective = '2027-01-01';
+  updated['sp500/ceo-pay'][0].total = 110;
+  updated['governance-radar'] = [];
+  const changes = nextEntry(day, snapshot(updated), baseline, first).changes;
+  assert.equal(changes.length, 4);
+  assert.equal(changes.find(c => c.dataset === 'interlocks').after.seats[2].path, 'https://execscout.org/c/board#director');
+  assert.equal(changes.find(c => c.dataset === 'roster-events').after.sources[0].url, filing);
+  assert.equal(changes.find(c => c.dataset === 'sp500/ceo-pay').before.total, 100);
+  assert.equal(changes.find(c => c.dataset === 'governance-radar').after, null);
+});
+
+test('fail closed on stale, incomplete, ambiguous or edited input', () => {
+  assert.throws(() => nextEntry('2026-12-28', first, baseline, first), /older edition/);
+  assert.throws(() => snapshot({ ...inputs, 'sp500/ceo-pay': undefined }), /Missing records/);
+  assert.throws(() => snapshot({ ...inputs, 'roster-events': [move, move] }), /Duplicate/);
+  const changed = snapshot({ ...inputs, 'roster-events': [] });
+  assert.throws(() => nextEntry(day, first, baseline, changed), /differs/);
+  assert.throws(() => verifyEntry({ ...baseline, changes: ['edited'] }, null), /modified/);
+  assert.throws(() => verifyEntry(nextEntry(day, changed, baseline, first), null), /Broken ledger/);
+});

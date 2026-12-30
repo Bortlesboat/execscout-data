@@ -19,12 +19,13 @@ Latest filing check: 2026-12-29. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [2026 S&P 500 Corporate Governance Almanac](https://execscout.org/reports/sp500-governance-2026): Annual benchmark index covering S&P 500 CEO pay, pay ratios, say-on-pay failures, contested director votes, CEO turnover, overboarding and org models.
 - [GICS sector benchmarks](https://execscout.org/sectors): Dedicated executive pay, board, say-on-pay and interlock hubs for all 11 GICS sectors.
 - [Executive & board screener](https://execscout.org/screener): Multi-filter screener across all 542 covered companies with CSV export.
-- [Org charts & structures](https://execscout.org/structures): Executive org charts, title tiers, functional vs. divisional models and build/sell/run team balance across 161 companies.
+- [Org charts & structures](https://execscout.org/structures): Executive org charts, observed title tiers, functional vs. divisional models and covered executive counts across 161 companies.
 - [CEOs](https://execscout.org/roles/ceo): Chief executive tenure, age and whether each company promoted or hired its CEO.
 - [CFOs](https://execscout.org/roles/cfo): Chief financial officer tenure, previous employers and appointments.
 - [Leadership wire](https://execscout.org/wire): Reviewed leadership moves, director election signals and Form 4 purchases.
 - [Governance watch](https://execscout.org/governance): Active and resolved board contests, proxy disclosures and filing events.
 - [Compare companies](https://execscout.org/compare): Compare executives in the same position, management and board membership.
+- [Governance radar](https://execscout.org/governance/radar) lists the disclosures behind each signal. Compare [connected boards](https://execscout.org/boards/interlocks?view=path) by shared directors.
 - [Data and feeds](https://execscout.org/data): Public JSON/CSV dataset index, MCP server and per-company Atom feeds.
 
 ## MCP Server (Model Context Protocol)
@@ -37,9 +38,11 @@ Latest filing check: 2026-12-29. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - `list_ceo_changes`: Query S&P 500 CEO handovers in effect or announced (2026–2027), including upcoming transitions, internal vs external hires, outgoing CEO board roles, and SEC Form 8-K links.
 - `rank_ceo_pay`: Rank S&P 500 CEOs by reported total compensation, pay ratio, shareholder return or say-on-pay support. The separate SEC compensation actually paid figure includes changes in award values.
 - `find_board_interlocks`: Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all 542 covered issuers.
+- `find_board_paths`: Find direct or two-hop shared-director paths between two companies in the current covered interlock graph. A path is not evidence of influence or communication.
 - `list_committee_chairs`: Query Audit Chairs, Compensation Chairs, Nominating & Governance Chairs, and Lead Independent Directors across covered boards with board tenure and shareholder vote support.
 - `get_leadership_wire`: Query reviewed leadership moves, director election dissent signals, and Form 4 open-market insider purchases with SEC filing links.
 - `get_sec_filings`: Search 28,000+ quoted SEC filing passages across 530 companies covering role changes, scheduled transitions, board service, leadership, and career history, each linked to the original EDGAR filing.
+- `get_governance_radar`: Find CEO pay committee links, succession disclosures, bylaw changes, repeated low director support and clustered insider purchases. These are research filters, not predictions.
 - `get_daily_brief`: Get the latest daily SEC filing wire (CEO transitions, executive moves, board appointments/exits, shareholder vote revolts, open-market Form 4 buys, governance watch events), imminent CEO handover countdowns, and lowest 2026 shareholder votes.
 
 ## Markdown Endpoints
@@ -49,7 +52,7 @@ Latest filing check: 2026-12-29. All `/api/v1/` JSON and CSV endpoints, the `/mc
 
 ## API Endpoints (/api/v1/)
 
-- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 19 datasets (161 full records).
+- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 21 datasets (161 full records).
 - [Companies and sources (JSON)](https://execscout.org/api/v1/companies.json): 161 records — Issuer IDs, listings, verification dates and the source register for each dossier.
 - [People (JSON)](https://execscout.org/api/v1/persons.json): 2,903 records — Person identities and the company rosters where they appear.
 - [Role stints (JSON)](https://execscout.org/api/v1/role-stints.json): 3,695 records — Disclosed titles, positions, entry paths and service dates.
@@ -74,6 +77,8 @@ Latest filing check: 2026-12-29. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [GICS sector governance benchmarks (JSON)](https://execscout.org/api/v1/sectors.json): 11 records — Executive pay, say-on-pay votes, director election dissent, CEO turnover and board interlocks grouped by GICS sector across all covered companies.
 - [2026 S&P 500 corporate governance almanac (JSON)](https://execscout.org/api/v1/sp500/governance-almanac.json): 11 records — Annual S&P 500 benchmarks for CEO pay, say-on-pay failures, contested director votes, CEO turnover, overboarding and org models.
 - [Global executive & board screener (JSON)](https://execscout.org/api/v1/screener.json): 542 records — Filterable table of all covered public companies with CEO pay, pay ratios, shareholder votes, board age, interlocks and org models.
+- [Governance radar (JSON)](https://execscout.org/api/v1/governance-radar.json): 144 records — Dated pay committee links, succession records, bylaw changes, repeat low votes and clusters of insider purchases, with their sources.
+- [Daily edition (JSON)](https://execscout.org/api/v1/daily-edition.json): 5 records — Shareable headline, caption, source links and graphic for the current publication date.
 - [Daily executive & board brief (JSON)](https://execscout.org/api/v1/daily-brief.json): 110 records — Chronological daily SEC filing wire of CEO handovers, board changes, contested shareholder votes, Form 4 insider buys, governance watch events and upcoming handover countdowns.
 - [Governance watch (JSON)](https://execscout.org/api/v1/governance-watch.json): Active and resolved governance matters and board contests.
 - [Daily Brief Atom feed (XML)](https://execscout.org/feeds/daily.atom): Site-wide Atom 1.0 feed of daily SEC filing moves, CEO handovers, board changes, contested votes and open-market Form 4 buys.

@@ -77,3 +77,9 @@ All JSON files follow schema version `1` and expose a top-level `records` array 
 - `people-index.json`: Index of all unified cross-company person ledgers at `https://execscout.org/people/{id}` and `https://execscout.org/api/v1/people/{id}.json`.
 - `companies.json`: Full-dossier issuer metadata, stock listings, verification dates, Atom feed URLs, and full `sources[]` registers.
 - `persons.json`, `role-stints.json`, `roster-events.json`: Normalized relational exports derived from the full company dossiers.
+
+### `governance-radar.json`
+Each record has a stable `id`, `companyId`, `ticker`, `kind`, `headline`, `date`, relative `path` and `sources` with document titles and URLs. The date identifies the event or latest supporting source check. Pay committee links and repeat votes include short boards. Succession, advance notice and insider clusters use the full dossiers. [Selection rules](https://execscout.org/governance/radar).
+
+### `daily-brief.json` and `daily-edition.json`
+The brief has an `asOf` date, `upcoming` handovers, vote `flashpoints` and a dated `records` list. The edition contains the suggested `caption`, `graphic`, destination `url` and up to five underlying rows with `sourceUrl`. Its `calendar` flag distinguishes scheduled effective dates from the recent filing list. [Change log format](docs/sync.md).

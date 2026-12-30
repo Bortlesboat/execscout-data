@@ -1,0 +1,138 @@
+// The file list is deliberately independent of the downloaded manifest.
+import assert from 'node:assert/strict';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { extname, resolve } from 'node:path';
+import { parseArgs } from 'node:util';
+import { entryName, nextEntry, snapshot, tracked, verifyEntry } from './ledger.mjs';
+
+const root = new URL('../', import.meta.url);
+const site = 'https://execscout.org';
+const { values: opts } = parseArgs({ options: {
+  write: { type: 'boolean' }, today: { type: 'boolean' },
+  dist: { type: 'string' }, files: { type: 'boolean' },
+} });
+assert.ok(!opts.write || (!opts.dist && !opts.files), 'Only a live sync can write');
+const lists = ['ceo-changes', 'ceo-pay', 'director-votes', 'say-on-pay'];
+const paths = {
+  'feeds/daily.atom': '/feeds/daily.atom',
+  'assets/daily-brief.svg': '/api/v1/daily-brief.svg',
+  'llms.txt': '/llms.txt',
+  'llms-full.txt': '/llms-full.txt',
+  'briefs/board-interlocks.md': '/boards/interlocks.md',
+  'briefs/committee-chairs.md': '/boards/chairs.md',
+  'briefs/january-2027-ceo-handovers.md': '/reports/january-2027-ceo-handovers.md',
+  'briefs/sp500-governance-2026.md': '/reports/sp500-governance-2026.md',
+};
+for (const id of lists) paths[`briefs/sp500-${id}.md`] = `/sp500/${id}.md`;
+for (const id of ['manifest', 'daily-brief', 'daily-edition', 'companies', 'persons', 'people-index',
+  'sectors', 'screener', 'sp500/governance-almanac', ...tracked]) {
+  paths[`data/${id}.json`] = `/api/v1/${id}.json`;
+}
+for (const id of ['interlocks', 'committee-chairs', ...lists.map(id => 'sp500/' + id)]) {
+  paths[`data/${id}.csv`] = `/api/v1/${id}.csv`;
+}
+
+const types = { '.json': 'application/json', '.csv': 'text/csv', '.svg': 'image/svg+xml',
+  '.md': 'text/markdown', '.txt': 'text/plain', '.atom': 'application/atom+xml' };
+async function download(path) {
+  if (opts.dist) return readFile(resolve(opts.dist, path.slice(1)), 'utf8');
+  const res = await fetch(site + path, { redirect: 'error', signal: AbortSignal.timeout(30000) });
+  assert.equal(res.status, 200, `${path}: HTTP ${res.status}`);
+  assert.equal(res.headers.get('content-type')?.split(';')[0], types[extname(path)], path);
+  // Response.text() strips the UTF-8 BOM that the CSV downloads carry.
+  return Buffer.from(await res.arrayBuffer()).toString('utf8');
+}
+
+function validate(files) {
+  const manifest = JSON.parse(files['data/manifest.json']);
+  assert.equal(manifest.schemaVersion, 1);
+  const tables = {};
+  const json = {};
+  for (const [name, path] of Object.entries(paths)) {
+    const text = files[name];
+    assert.ok(text?.trim() && !/^\s*(?:<!doctype html|<html)/i.test(text), name);
+    if (!name.endsWith('.json') || name === 'data/manifest.json') continue;
+    const meta = manifest.datasets.find(item => item.path === path);
+    assert.ok(meta, `Missing from manifest: ${name}`);
+    const data = JSON.parse(text);
+    assert.equal(data.schemaVersion, 1, name);
+    assert.equal(data.dataset, meta.id, name);
+    assert.ok(Array.isArray(data.records) && data.records.length === meta.count, name);
+    assert.ok(meta.count > 0 || ['governance-radar', 'daily-edition'].includes(meta.id), name);
+    const id = name.slice('data/'.length, -'.json'.length);
+    json[id] = data;
+    tables[id] = data.records;
+    const csv = files[`data/${id}.csv`];
+    if (csv !== undefined) {
+      assert.equal(meta.csv, paths[`data/${id}.csv`]);
+      assert.ok(csv.startsWith('\ufeff'), `Missing CSV BOM: ${id}`);
+      assert.equal(csv.trimEnd().split(/\r?\n/).length, meta.count + 1, `CSV row count: ${id}`);
+    }
+    for (const row of data.records) if (row.filing) assert.match(row.filing, /^https:\/\//, name);
+  }
+  const { asOf, items, records } = json['daily-brief'];
+  assert.equal(json['daily-edition'].asOf, asOf, 'Mixed edition dates');
+  assert.equal(json['governance-radar'].asOf, asOf, 'Mixed radar dates');
+  assert.deepEqual(items, records, 'Brief items differ from its public records');
+  for (const row of tables['governance-radar']) {
+    assert.ok(row.sources?.length, 'Radar row missing sources');
+    for (const source of row.sources) assert.match(source.url, /^https:\/\//);
+  }
+  const disclosures = new Set([...items, ...json['daily-brief'].upcoming].map(row => row.sourceUrl));
+  for (const row of tables['daily-edition']) {
+    assert.match(row.sourceUrl, /^https:\/\//);
+    assert.ok(disclosures.has(row.sourceUrl), 'Edition does not match brief');
+  }
+  assert.equal(manifest.issuerCount, tables.companies.length);
+  const feed = files['feeds/daily.atom'];
+  assert.ok(feed.includes('<entry>') && feed.trimEnd().endsWith('</feed>'), 'Incomplete Atom feed');
+  assert.equal(feed.match(/<updated>([^T]+)T/)?.[1], asOf, 'Mixed Atom dates');
+  const svg = files['assets/daily-brief.svg'];
+  assert.ok(svg.startsWith('<svg ') && svg.includes(asOf) && svg.trimEnd().endsWith('</svg>'), 'Mixed SVG dates');
+  assert.doesNotMatch(svg, /<script|<foreignObject|\son\w+\s*=|javascript:/i, 'Unexpected active SVG');
+  return { asOf, current: snapshot(tables) };
+}
+
+async function optionalRead(path, reader) {
+  try { return await reader(new URL(path, root), 'utf8'); }
+  catch (error) { if (error.code !== 'ENOENT') throw error; }
+}
+const ledger = (await optionalRead('ledger/', readdir) ?? [])
+  .filter(n => /^\d{4}-\d{2}-\d{2}\.\d{3,}\.json$/.test(n))
+  .sort((a, b) => a.localeCompare(b, 'en', { numeric: true })).map(n => 'ledger/' + n);
+let last = null;
+for (const name of ledger) {
+  const entry = JSON.parse(await readFile(new URL(name, root), 'utf8'));
+  verifyEntry(entry, last);
+  assert.equal(entryName(entry), name);
+  last = entry;
+}
+const existing = {};
+for (const name of Object.keys(paths)) existing[name] = await optionalRead(name, readFile);
+
+if (opts.files) {
+  const { asOf, current } = validate(existing);
+  assert.equal(last?.snapshot, current.digest, 'Unrecorded data changes');
+  assert.equal(last.asOf, asOf);
+  console.log(JSON.stringify([...Object.keys(paths), ...ledger]));
+} else {
+  const incoming = {};
+  for (const [name, path] of Object.entries(paths)) incoming[name] = (await download(path)).replaceAll('\r\n', '\n');
+  const { asOf, current } = validate(incoming);
+  if (opts.today) {
+    const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+    assert.equal(asOf, day, 'Today’s edition has not been deployed');
+  }
+  const previous = existing['data/daily-brief.json'];
+  if (previous) assert.ok(asOf >= JSON.parse(previous).asOf, 'Refusing an older edition');
+  const prior = last ? validate(existing).current : null;
+  const entry = nextEntry(asOf, current, last, prior);
+  const changed = Object.keys(paths).filter(name => existing[name]?.replaceAll('\r\n', '\n') !== incoming[name]);
+  console.log(JSON.stringify({ asOf, files: Object.keys(paths).length, changed,
+    ledger: entry && entryName(entry), disclosuresChanged: entry?.changes.length ?? 0, write: !!opts.write }));
+  if (opts.write) {
+    if (entry) await mkdir(new URL('ledger/', root), { recursive: true });
+    for (const name of changed) await writeFile(new URL(name, root), incoming[name]);
+    if (entry) await writeFile(new URL(entryName(entry), root), JSON.stringify(entry, null, 2) + '\n', { flag: 'wx' });
+  }
+}

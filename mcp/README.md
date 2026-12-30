@@ -34,7 +34,7 @@ curl -s -X POST https://execscout.org/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"find_board_interlocks","arguments":{"min_seats":4}}}'
 ```
 
-## Available Tools (11)
+## Available Tools (13)
 
 | Tool | Description |
 | --- | --- |
@@ -48,4 +48,6 @@ curl -s -X POST https://execscout.org/mcp \
 | `list_committee_chairs` | Query Audit Chairs, Compensation Chairs, Nominating & Governance Chairs, and Lead Independent Directors across covered boards with board tenure and shareholder vote support. |
 | `get_leadership_wire` | Query reviewed leadership moves, director election dissent signals, and Form 4 open-market insider purchases with SEC filing links. |
 | `get_sec_filings` | Search 28,000+ quoted SEC filing passages across 530 companies covering role changes, scheduled transitions, board service, leadership, and career history, each linked to the original EDGAR filing. |
+| `find_board_paths` | Find a shared director or trace two boards through one intermediary. |
+| `get_governance_radar` | Filter dated, sourced signals by company or by pay committees, succession, bylaws, votes or insider purchases. |
 | `get_daily_brief` | Get the latest daily SEC filing wire (CEO transitions, executive moves, board appointments/exits, shareholder vote revolts, open-market Form 4 buys, governance watch events), imminent CEO handover countdowns, and lowest 2026 shareholder votes. |
