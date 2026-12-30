@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-30",
+  "revision": 1,
+  "parent": "9b556c2569bef17d8452acc446b6e1fcc1409d5c6fcaae1c84106100b8a7e245",
+  "snapshot": "8e1d543c90853a4922ade68d6c9634b24e439eb506e854b1a2602454e13f260a",
+  "counts": {
+    "role-stints": 3695,
+    "roster-events": 799,
+    "interlocks": 805,
+    "committee-chairs": 1819,
+    "sp500/ceo-changes": 83,
+    "sp500/ceo-pay": 554,
+    "sp500/say-on-pay": 487,
+    "sp500/director-votes": 4809,
+    "governance-radar": 144
+  },
+  "changes": [],
+  "digest": "18f418f4363ebddd49dd4ee8e7f084ba9f2c38d40e66d4d4495bad88727c6f4b"
+}

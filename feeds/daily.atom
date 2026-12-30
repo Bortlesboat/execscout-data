@@ -2,19 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>https://execscout.org/feeds/daily.atom</id>
   <title>ExecScout · Daily executive &amp; board brief</title>
-  <subtitle>Daily SEC filing feed of CEO handovers, executive moves, board appointments and exits, contested shareholder votes, Form 4 insider buys and governance events across 542 public companies.</subtitle>
+  <subtitle>Daily public filing feed of CEO handovers, executive moves, board appointments and exits, contested shareholder votes, insider buys and governance events across 542 public companies.</subtitle>
   <author><name>ExecScout</name><uri>https://execscout.org/</uri></author>
-  <updated>2026-12-29T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://execscout.org/feeds/daily.atom"/>
   <link rel="alternate" type="text/html" href="https://execscout.org/"/>
   <entry>
-    <id>https://execscout.org/feeds/daily.atom#upcoming-2026-12-29</id>
+    <id>https://execscout.org/feeds/daily.atom#upcoming-2026-12-30</id>
     <title>Next 7 days: 10 S&amp;P 500 CEO handovers taking office</title>
-    <published>2026-12-29T00:00:00Z</published>
-    <updated>2026-12-29T00:00:00Z</updated>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
     <category term="ceo" label="Scheduled handovers"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/reports/january-2027-ceo-handovers"/>
-    <summary>Dec 31 (IN 2D) — Align Technology (ALGN): Jennifer L. Davis succeeds Joseph M. Hogan. Jan 1 (IN 3D) — Dollar General (DG): Jerry W. &quot;JJ&quot; Fleeman, Jr. succeeds Todd J. Vasos. Jan 1 (IN 3D) — Extra Space Storage (EXR): W. Noah Springer succeeds Joseph D. Margolis. Jan 1 (IN 3D) — General Dynamics (GD): Danny Deep succeeds Phebe N. Novakovic. Jan 1 (IN 3D) — General Mills (GIS): Dana M. McNabb succeeds Jeffrey L. Harmening. Jan 1 (IN 3D) — Steel Dynamics (STLD): Theresa E. Wagler succeeds Mark D. Millett. Jan 1 (IN 3D) — Stryker Corporation (SYK): Spencer S. Stiles succeeds Kevin A. Lobo. Jan 4 (IN 6D) — HP (HPQ): Emma Walmsley succeeds Bruce Broussard. Jan 4 (IN 6D) — Waste Management (WM): John J. Morris, Jr. succeeds James C. Fish, Jr.. Jan 5 (IN 7D) — Clorox (CLX): Fabian Garcia succeeds Linda Rendle.</summary>
+    <summary>Dec 31 (TOMORROW) — Align Technology (ALGN): Jennifer L. Davis succeeds Joseph M. Hogan. Jan 1 (IN 2D) — Dollar General (DG): Jerry W. &quot;JJ&quot; Fleeman, Jr. succeeds Todd J. Vasos. Jan 1 (IN 2D) — Extra Space Storage (EXR): W. Noah Springer succeeds Joseph D. Margolis. Jan 1 (IN 2D) — General Dynamics (GD): Danny Deep succeeds Phebe N. Novakovic. Jan 1 (IN 2D) — General Mills (GIS): Dana M. McNabb succeeds Jeffrey L. Harmening. Jan 1 (IN 2D) — Steel Dynamics (STLD): Theresa E. Wagler succeeds Mark D. Millett. Jan 1 (IN 2D) — Stryker Corporation (SYK): Spencer S. Stiles succeeds Kevin A. Lobo. Jan 4 (IN 5D) — HP (HPQ): Emma Walmsley succeeds Bruce Broussard. Jan 4 (IN 5D) — Waste Management (WM): John J. Morris, Jr. succeeds James C. Fish, Jr. Jan 5 (IN 6D) — Clorox (CLX): Fabian Garcia succeeds Linda Rendle.</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Atsmc%3Alipen-yuan%3A2026-12-28</id>
@@ -28,23 +28,23 @@
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Atsmc%3Ak-c-hsu%3A2026-12-23</id>
-    <title>[INSIDER BUY] TSM: K.C. Hsu (VP) bought 300 shares at $359</title>
+    <title>[INSIDER BUY] TSM: K.C. Hsu (VP) bought 300 shares at $359.00</title>
     <published>2026-12-23T00:00:00Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <category term="buy" label="Insider buys"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/tsmc/people/k-c-hsu"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml" title="TSMC · SEC Form 4"/>
-    <summary>TSM (TSMC): K.C. Hsu (VP) bought 300 shares at $359. $107.7K. Source: SEC Form 4 (2026-12-23).</summary>
+    <summary>TSM (TSMC): K.C. Hsu (VP) bought 300 shares at $359.00. $107.7K. Source: SEC Form 4 (2026-12-23).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Amccormick-company%3Amccormick-integration-wirth-2026</id>
-    <title>[EXEC] MKC: McCormick named Chris Wirth, its VP of corporate development and integration management office lead, to become chief integration…</title>
+    <title>[EXEC] MKC: McCormick named Chris Wirth, its VP of corporate development and integration management office lead, to become chief integration officer after the Unilever foods transaction closes.</title>
     <published>2026-12-22T00:00:00Z</published>
     <updated>2026-12-22T00:00:00Z</updated>
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/mccormick-company/people/chris-wirth"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/63754/000199937126028632/mkcv_8k-122226.htm" title="McCormick &amp; Company · SEC 8-K"/>
-    <summary>MKC (McCormick &amp; Company): McCormick named Chris Wirth, its VP of corporate development and integration management office lead, to become chief integration…. Appointed. Source: SEC 8-K (2026-12-22).</summary>
+    <summary>MKC (McCormick &amp; Company): McCormick named Chris Wirth, its VP of corporate development and integration management office lead, to become chief integration officer after the Unilever foods transaction closes. Appointed. Source: SEC 8-K (2026-12-22).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Ainternational-flavors-fragrances%3A2026-12-21%3Aicahn</id>
@@ -68,13 +68,13 @@
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Auranium-energy%3Aspencer-abraham%3A2026-12-21</id>
-    <title>[INSIDER BUY] UEC: Spencer Abraham (Chair) bought 19,000 shares at $5.27</title>
+    <title>[INSIDER BUY] UEC: Spencer Abraham (Chair) bought 19,000 shares at $5.2696</title>
     <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="buy" label="Insider buys"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/uranium-energy/people/spencer-abraham"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1334933/000143774926040376/xslF345X06/rdgdoc.xml" title="Uranium Energy · SEC Form 4"/>
-    <summary>UEC (Uranium Energy): Spencer Abraham (Chair) bought 19,000 shares at $5.27. $100.1K. Source: SEC Form 4 (2026-12-21).</summary>
+    <summary>UEC (Uranium Energy): Spencer Abraham (Chair) bought 19,000 shares at $5.2696. $100.1K. Source: SEC Form 4 (2026-12-21).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#vdir%3Avail-resorts%3A2026-12-18%3Ahudson</id>
@@ -94,7 +94,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/kla-corporation/people/kirsten-spears"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/319201/000119312526501779/d192295d8k.htm" title="KLA Corporation · SEC 8-K"/>
-    <summary>KLAC (KLA Corporation): Kirsten M. Spears, Broadcom’s chief financial officer until June 2026, was appointed a director and joined the Audit Committee.. Appointed. Source: SEC 8-K (2026-12-18).</summary>
+    <summary>KLAC (KLA Corporation): Kirsten M. Spears, Broadcom’s chief financial officer until June 2026, was appointed a director and joined the Audit Committee. Appointed. Source: SEC 8-K (2026-12-18).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Aokta%3A2026-12-18%3Asrinivasan</id>
@@ -108,23 +108,23 @@
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#bd%3Avail-resorts%3Afiling-28e19478c230084f64cf6f79</id>
-    <title>[BOARD] MTN: Shareholders elected Robert A. Chapek, a nominee of Oasis Management, over the company’s nominee Michele Romanow at the annual…</title>
+    <title>[BOARD] MTN: Shareholders elected Robert A. Chapek, a nominee of Oasis Management, over the company’s nominee Michele Romanow at the annual meeting.</title>
     <published>2026-12-18T00:00:00Z</published>
     <updated>2026-12-18T00:00:00Z</updated>
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/vail-resorts/people/robert-chapek"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/mtn-20261214.htm" title="Vail Resorts · SEC 8-K"/>
-    <summary>MTN (Vail Resorts): Shareholders elected Robert A. Chapek, a nominee of Oasis Management, over the company’s nominee Michele Romanow at the annual…. Appointed. Source: SEC 8-K (2026-12-18).</summary>
+    <summary>MTN (Vail Resorts): Shareholders elected Robert A. Chapek, a nominee of Oasis Management, over the company’s nominee Michele Romanow at the annual meeting. Appointed. Source: SEC 8-K (2026-12-18).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Adeere-company%3Afiling-ea2143cde46d8004178bf1ab</id>
-    <title>[EXEC] DE: Kellye L. Walker is no longer among the executive officers in the 2026 annual report, which lists a July 2026 separation agreement…</title>
+    <title>[EXEC] DE: Kellye L. Walker is no longer among the executive officers in the 2026 annual report, which lists a July 2026 separation agreement with her.</title>
     <published>2026-12-17T00:00:00Z</published>
     <updated>2026-12-17T00:00:00Z</updated>
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/deere-company/people/kellye-walker"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm" title="Deere &amp; Company · SEC 10-K"/>
-    <summary>DE (Deere &amp; Company): Kellye L. Walker is no longer among the executive officers in the 2026 annual report, which lists a July 2026 separation agreement…. Departed. Source: SEC 10-K (2026-12-17).</summary>
+    <summary>DE (Deere &amp; Company): Kellye L. Walker is no longer among the executive officers in the 2026 annual report, which lists a July 2026 separation agreement with her. Departed. Source: SEC 10-K (2026-12-17).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#bd%3Aaccenture%3Achg-uotani-term</id>
@@ -134,7 +134,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/accenture/people/masahiko-uotani"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1467373/000130817926000464/acn-20261215.htm" title="Accenture · SEC DEF 14A"/>
-    <summary>ACN (Accenture): Masahiko Uotani will step down at the end of the annual meeting.. Eff. Jan 28. Source: SEC DEF 14A (2026-12-17).</summary>
+    <summary>ACN (Accenture): Masahiko Uotani will step down at the end of the annual meeting. Eff. Jan 28. Source: SEC DEF 14A (2026-12-17).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ceo%3Aglobe-life%3A2026-12-16%3Adarden</id>
@@ -154,7 +154,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/public-storage/people/karl-sanft"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1393311/000119312526499346/d104916d8k.htm" title="Public Storage · SEC 8-K"/>
-    <summary>PSA (Public Storage): Karl Sanft, previously chief executive of 24 Hour Fitness, joins as Chief Operating Officer.. Eff. Jan 4. Source: SEC 8-K (2026-12-16).</summary>
+    <summary>PSA (Public Storage): Karl Sanft, previously chief executive of 24 Hour Fitness, joins as Chief Operating Officer. Eff. Jan 4. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Aexpand-energy%3A2026-12-16%3Alin</id>
@@ -228,13 +228,13 @@
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Age-vernova%3Asteve-angel%3A2026-12-15</id>
-    <title>[INSIDER BUY] GEV: Steve Angel (Chair) bought 1,500 shares at $695</title>
+    <title>[INSIDER BUY] GEV: Steve Angel (Chair) bought 1,500 shares at $695.3972 on average</title>
     <published>2026-12-15T00:00:00Z</published>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="buy" label="Insider buys"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/ge-vernova/people/steve-angel"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/xslF345X06/wk-form4_1797371438.xml" title="GE Vernova · SEC Form 4"/>
-    <summary>GEV (GE Vernova): Steve Angel (Chair) bought 1,500 shares at $695. $1M. Source: SEC Form 4 (2026-12-15).</summary>
+    <summary>GEV (GE Vernova): Steve Angel (Chair) bought 1,500 shares at $695.3972 on average. $1M. Source: SEC Form 4 (2026-12-15).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Ajohnson-johnson%3Afiling-9a35957890e7b797ffd582e5</id>
@@ -244,7 +244,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/johnson-johnson/people/tim-schmid"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm" title="Johnson &amp; Johnson · SEC 8-K"/>
-    <summary>JNJ (Johnson &amp; Johnson): Tim Schmid will retire as head of MedTech; from January 4 its business leaders report directly to CEO Joaquin Duato.. Eff. Jan 4. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>JNJ (Johnson &amp; Johnson): Tim Schmid will retire as head of MedTech; from January 4 its business leaders report directly to CEO Joaquin Duato. Eff. Jan 4. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ceo%3Amettler-toledo%3A2026-12-14%3Arott</id>
@@ -264,7 +264,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/synopsys/people/sudhindra-kankanwadi"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm" title="Synopsys · SEC 8-K"/>
-    <summary>SNPS (Synopsys): Sudhindra Kankanwadi will leave as Chief Accounting Officer and Deputy Chief Financial Officer.. Eff. Jan 4. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>SNPS (Synopsys): Sudhindra Kankanwadi will leave as Chief Accounting Officer and Deputy Chief Financial Officer. Eff. Jan 4. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#bd%3Aphilip-morris%3Afiling-125cc95118c85986df2153f9</id>
@@ -274,7 +274,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/philip-morris/people/kasper-rorsted"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm" title="Philip Morris International · SEC 8-K"/>
-    <summary>PM (Philip Morris International): Kasper Rorsted will join the board as an independent director, on the Audit and Risk and Science and Technology committees.. Eff. Jan 1. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>PM (Philip Morris International): Kasper Rorsted will join the board as an independent director, on the Audit and Risk and Science and Technology committees. Eff. Jan 1. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Asteel-dynamics%3A2026-12-14%3Aedgerley</id>
@@ -344,17 +344,17 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/sunbelt-rentals/people/cynthia-jamison"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/2083785/000119312526492526/d159028d8k.htm" title="Sunbelt Rentals · SEC 8-K"/>
-    <summary>SUNB (Sunbelt Rentals): Cynthia Jamison succeeds Angus Cockburn as chair of the Audit Committee and joins the Nominating and Corporate Governance Committee.. Eff. Mar 31. Source: SEC 8-K (2026-12-10).</summary>
+    <summary>SUNB (Sunbelt Rentals): Cynthia Jamison succeeds Angus Cockburn as chair of the Audit Committee and joins the Nominating and Corporate Governance Committee. Eff. Mar 31. Source: SEC 8-K (2026-12-10).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Aweyerhaeuser%3Asara-lewis%3A2026-12-10</id>
-    <title>[INSIDER BUY] WY: Sara Grootwassink Lewis (Director) bought 10,000 shares at $20.21</title>
+    <title>[INSIDER BUY] WY: Sara Grootwassink Lewis (Director) bought 10,000 shares at $20.2145 on average</title>
     <published>2026-12-10T00:00:00Z</published>
     <updated>2026-12-10T00:00:00Z</updated>
     <category term="buy" label="Insider buys"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/weyerhaeuser/people/sara-lewis"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/106535/000116597026000008/xslF345X06/ownership.xml" title="Weyerhaeuser · SEC Form 4"/>
-    <summary>WY (Weyerhaeuser): Sara Grootwassink Lewis (Director) bought 10,000 shares at $20.21. $202.1K. Source: SEC Form 4 (2026-12-10).</summary>
+    <summary>WY (Weyerhaeuser): Sara Grootwassink Lewis (Director) bought 10,000 shares at $20.2145 on average. $202.1K. Source: SEC Form 4 (2026-12-10).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Aamd%3Afiling-175aefaf7c1f77e31627be4c</id>
@@ -364,7 +364,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/amd/people/mark-papermaster"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm" title="AMD · SEC 8-K"/>
-    <summary>AMD (AMD): Mark Papermaster became President and stays on as Chief Technology Officer.. Role change. Source: SEC 8-K (2026-12-08).</summary>
+    <summary>AMD (AMD): Mark Papermaster became President and stays on as Chief Technology Officer. Role change. Source: SEC 8-K (2026-12-08).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Aaccenture%3Afiling-2d7b86a9481c253d33454ebc</id>
@@ -374,7 +374,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/accenture/people/john-walsh"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm" title="Accenture · SEC 8-K"/>
-    <summary>ACN (Accenture): Accenture terminated John Walsh from his role as Chief Executive Officer—Americas.. Departed. Source: SEC 8-K (2026-12-07).</summary>
+    <summary>ACN (Accenture): Accenture terminated John Walsh from his role as Chief Executive Officer—Americas. Departed. Source: SEC 8-K (2026-12-07).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Acf-industries%3Afiling-fb18aa43f8921168ffd5b0d8</id>
@@ -384,7 +384,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/cf-industries/people/neil-fairfield"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1324404/000110465926135206/tm2631375d1_8k.htm" title="CF Industries · SEC 8-K"/>
-    <summary>CF (CF Industries): Neil Fairfield joined from CDK Global as corporate controller and chief accounting officer-designate.. Appointed. Source: SEC 8-K (2026-12-07).</summary>
+    <summary>CF (CF Industries): Neil Fairfield joined from CDK Global as corporate controller and chief accounting officer-designate. Appointed. Source: SEC 8-K (2026-12-07).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Acigna%3Afiling-3b7dac0e9db9476c9bc98219</id>
@@ -394,7 +394,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/cigna/people/everett-neville"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm" title="Cigna · SEC 8-K"/>
-    <summary>CI (Cigna): Everett Neville will retire and stay on as a consultant through 2027.. Eff. Dec 31. Source: SEC 8-K (2026-12-07).</summary>
+    <summary>CI (Cigna): Everett Neville will retire and stay on as a consultant through 2027. Eff. Dec 31. Source: SEC 8-K (2026-12-07).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#vdir%3Atesla%3A2026-12-04%3Adenholm</id>
@@ -408,12 +408,12 @@
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Ahenry-schein%3Awilliam-daniel%3A2026-12-04</id>
-    <title>[INSIDER BUY] HSIC: William K. “Dan” Daniel (Chair) bought 10,000 shares at $83.31</title>
+    <title>[INSIDER BUY] HSIC: William K. “Dan” Daniel (Chair) bought 10,000 shares at $83.313 on average</title>
     <published>2026-12-04T00:00:00Z</published>
     <updated>2026-12-04T00:00:00Z</updated>
     <category term="buy" label="Insider buys"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/henry-schein/people/william-daniel"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1000228/000119312526488362/xslF345X06/ownership.xml" title="Henry Schein · SEC Form 4"/>
-    <summary>HSIC (Henry Schein): William K. “Dan” Daniel (Chair) bought 10,000 shares at $83.31. $833.1K. Source: SEC Form 4 (2026-12-04).</summary>
+    <summary>HSIC (Henry Schein): William K. “Dan” Daniel (Chair) bought 10,000 shares at $83.313 on average. $833.1K. Source: SEC Form 4 (2026-12-04).</summary>
   </entry>
 </feed>
