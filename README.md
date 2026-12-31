@@ -57,6 +57,8 @@ configs:
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-f59e0b?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/bortles/execscout-sp500-leadership)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](LICENSE)
 [![Validate Data](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bortlesboat-execscout-data-29604703/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bortlesboat-execscout-data-29604703)
+
 
 Search 542 public companies. Trace a connection between two boards, compare consecutive director elections, or check a leadership change against the original filing.
 
