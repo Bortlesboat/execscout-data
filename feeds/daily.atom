@@ -4,17 +4,17 @@
   <title>ExecScout · Daily executive &amp; board brief</title>
   <subtitle>Daily public filing feed of CEO handovers, executive moves, board appointments and exits, contested shareholder votes, insider buys and governance events across 542 public companies.</subtitle>
   <author><name>ExecScout</name><uri>https://execscout.org/</uri></author>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2026-12-31T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://execscout.org/feeds/daily.atom"/>
   <link rel="alternate" type="text/html" href="https://execscout.org/"/>
   <entry>
-    <id>https://execscout.org/feeds/daily.atom#upcoming-2026-12-30</id>
+    <id>https://execscout.org/feeds/daily.atom#upcoming-2026-12-31</id>
     <title>Next 7 days: 10 S&amp;P 500 CEO handovers taking office</title>
-    <published>2026-12-30T00:00:00Z</published>
-    <updated>2026-12-30T00:00:00Z</updated>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
     <category term="ceo" label="Scheduled handovers"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/reports/january-2027-ceo-handovers"/>
-    <summary>Dec 31 (TOMORROW) — Align Technology (ALGN): Jennifer L. Davis succeeds Joseph M. Hogan. Jan 1 (IN 2D) — Dollar General (DG): Jerry W. &quot;JJ&quot; Fleeman, Jr. succeeds Todd J. Vasos. Jan 1 (IN 2D) — Extra Space Storage (EXR): W. Noah Springer succeeds Joseph D. Margolis. Jan 1 (IN 2D) — General Dynamics (GD): Danny Deep succeeds Phebe N. Novakovic. Jan 1 (IN 2D) — General Mills (GIS): Dana M. McNabb succeeds Jeffrey L. Harmening. Jan 1 (IN 2D) — Steel Dynamics (STLD): Theresa E. Wagler succeeds Mark D. Millett. Jan 1 (IN 2D) — Stryker Corporation (SYK): Spencer S. Stiles succeeds Kevin A. Lobo. Jan 4 (IN 5D) — HP (HPQ): Emma Walmsley succeeds Bruce Broussard. Jan 4 (IN 5D) — Waste Management (WM): John J. Morris, Jr. succeeds James C. Fish, Jr. Jan 5 (IN 6D) — Clorox (CLX): Fabian Garcia succeeds Linda Rendle.</summary>
+    <summary>Dec 31 (TODAY) — Align Technology (ALGN): Jennifer L. Davis succeeds Joseph M. Hogan. Jan 1 (TOMORROW) — Dollar General (DG): Jerry W. &quot;JJ&quot; Fleeman, Jr. succeeds Todd J. Vasos. Jan 1 (TOMORROW) — Extra Space Storage (EXR): W. Noah Springer succeeds Joseph D. Margolis. Jan 1 (TOMORROW) — General Dynamics (GD): Danny Deep succeeds Phebe N. Novakovic. Jan 1 (TOMORROW) — General Mills (GIS): Dana M. McNabb succeeds Jeffrey L. Harmening. Jan 1 (TOMORROW) — Steel Dynamics (STLD): Theresa E. Wagler succeeds Mark D. Millett. Jan 1 (TOMORROW) — Stryker Corporation (SYK): Spencer S. Stiles succeeds Kevin A. Lobo. Jan 4 (IN 4D) — HP (HPQ): Emma Walmsley succeeds Bruce Broussard. Jan 4 (IN 4D) — Waste Management (WM): John J. Morris, Jr. succeeds James C. Fish, Jr. Jan 5 (IN 5D) — Clorox (CLX): Fabian Garcia succeeds Linda Rendle.</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Atsmc%3Alipen-yuan%3A2026-12-28</id>
@@ -64,7 +64,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/united-airlines-holdings/board"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/tm2632237d1_8k.htm" title="United Airlines Holdings · SEC 8-K"/>
-    <summary>UAL (United Airlines Holdings): Richard Johnsen left the board (effective Dec 31). Eff. Dec 31. Source: SEC 8-K (2026-12-21).</summary>
+    <summary>UAL (United Airlines Holdings): Richard Johnsen left the board (effective Dec 31). Effective Dec 31. Source: SEC 8-K (2026-12-21).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Auranium-energy%3Aspencer-abraham%3A2026-12-21</id>
@@ -134,7 +134,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/accenture/people/masahiko-uotani"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1467373/000130817926000464/acn-20261215.htm" title="Accenture · SEC DEF 14A"/>
-    <summary>ACN (Accenture): Masahiko Uotani will step down at the end of the annual meeting. Eff. Jan 28. Source: SEC DEF 14A (2026-12-17).</summary>
+    <summary>ACN (Accenture): Masahiko Uotani will step down at the end of the annual meeting. Effective Jan 28. Source: SEC DEF 14A (2026-12-17).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ceo%3Aglobe-life%3A2026-12-16%3Adarden</id>
@@ -144,7 +144,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/globe-life"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/gl-20261216.htm" title="Globe Life · SEC 8-K"/>
-    <summary>GL (Globe Life): J. Matthew Darden named CEO, succeeding Frank M. Svoboda. Eff. Apr 29. Source: SEC 8-K (2026-12-16).</summary>
+    <summary>GL (Globe Life): J. Matthew Darden named CEO, succeeding Frank M. Svoboda. Effective Apr 29. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Apublic-storage%3Afiling-9cdcb54fae96a9961e801d81</id>
@@ -154,7 +154,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/public-storage/people/karl-sanft"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1393311/000119312526499346/d104916d8k.htm" title="Public Storage · SEC 8-K"/>
-    <summary>PSA (Public Storage): Karl Sanft, previously chief executive of 24 Hour Fitness, joins as Chief Operating Officer. Eff. Jan 4. Source: SEC 8-K (2026-12-16).</summary>
+    <summary>PSA (Public Storage): Karl Sanft, previously chief executive of 24 Hour Fitness, joins as Chief Operating Officer. Effective Jan 4. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Aexpand-energy%3A2026-12-16%3Alin</id>
@@ -164,7 +164,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/expand-energy/board"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/tm2632051d1_8k.htm" title="Expand Energy · SEC 8-K"/>
-    <summary>EXE (Expand Energy): William Lin joined the board (effective Jan 4). Eff. Jan 4. Source: SEC 8-K (2026-12-16).</summary>
+    <summary>EXE (Expand Energy): William Lin joined the board (effective Jan 4). Effective Jan 4. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Aglobe-life%3A2026-12-16%3Asvoboda</id>
@@ -174,7 +174,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/globe-life/board"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/gl-20261216.htm" title="Globe Life · SEC 8-K"/>
-    <summary>GL (Globe Life): Frank M. Svoboda left the board (effective Apr 29). Eff. Apr 29. Source: SEC 8-K (2026-12-16).</summary>
+    <summary>GL (Globe Life): Frank M. Svoboda left the board (effective Apr 29). Effective Apr 29. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Asysco%3A2026-12-16%3Afried</id>
@@ -194,7 +194,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/trane-technologies/board"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/tt-20261212.htm" title="Trane Technologies · SEC 8-K"/>
-    <summary>TT (Trane Technologies): Kenneth Bowles joined the board (effective Jan 1). Eff. Jan 1. Source: SEC 8-K (2026-12-16).</summary>
+    <summary>TT (Trane Technologies): Kenneth Bowles joined the board (effective Jan 1). Effective Jan 1. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Atruist-financial%3A2026-12-16%3Alarossa</id>
@@ -214,7 +214,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/nucor"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm" title="Nucor · SEC 8-K"/>
-    <summary>NUE (Nucor): Stephen D. Laxton named CEO, succeeding Leon J. Topalian. Eff. May 1. Source: SEC 8-K (2026-12-15).</summary>
+    <summary>NUE (Nucor): Stephen D. Laxton named CEO, succeeding Leon J. Topalian. Effective May 1. Source: SEC 8-K (2026-12-15).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Anucor%3A2026-12-15%3Alaxton</id>
@@ -224,7 +224,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/nucor/board"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm" title="Nucor · SEC 8-K"/>
-    <summary>NUE (Nucor): Stephen D. Laxton joined the board (effective Jan 1). Eff. Jan 1. Source: SEC 8-K (2026-12-15).</summary>
+    <summary>NUE (Nucor): Stephen D. Laxton joined the board (effective Jan 1). Effective Jan 1. Source: SEC 8-K (2026-12-15).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Age-vernova%3Asteve-angel%3A2026-12-15</id>
@@ -244,7 +244,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/johnson-johnson/people/tim-schmid"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm" title="Johnson &amp; Johnson · SEC 8-K"/>
-    <summary>JNJ (Johnson &amp; Johnson): Tim Schmid will retire as head of MedTech; from January 4 its business leaders report directly to CEO Joaquin Duato. Eff. Jan 4. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>JNJ (Johnson &amp; Johnson): Tim Schmid will retire as head of MedTech; from January 4 its business leaders report directly to CEO Joaquin Duato. Effective Jan 4. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ceo%3Amettler-toledo%3A2026-12-14%3Arott</id>
@@ -254,7 +254,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/mettler-toledo"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/mtd-20261211.htm" title="Mettler Toledo · SEC 8-K"/>
-    <summary>MTD (Mettler Toledo): Roland Rott named CEO, succeeding Patrick Kaltenbach. Eff. Apr 1. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>MTD (Mettler Toledo): Roland Rott named CEO, succeeding Patrick Kaltenbach. Effective Apr 1. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Asynopsys%3Afiling-782c83d8bd06d6093d5551f5</id>
@@ -264,7 +264,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/synopsys/people/sudhindra-kankanwadi"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm" title="Synopsys · SEC 8-K"/>
-    <summary>SNPS (Synopsys): Sudhindra Kankanwadi will leave as Chief Accounting Officer and Deputy Chief Financial Officer. Eff. Jan 4. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>SNPS (Synopsys): Sudhindra Kankanwadi will leave as Chief Accounting Officer and Deputy Chief Financial Officer. Effective Jan 4. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#bd%3Aphilip-morris%3Afiling-125cc95118c85986df2153f9</id>
@@ -274,7 +274,7 @@
     <category term="board" label="Boards"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/philip-morris/people/kasper-rorsted"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm" title="Philip Morris International · SEC 8-K"/>
-    <summary>PM (Philip Morris International): Kasper Rorsted will join the board as an independent director, on the Audit and Risk and Science and Technology committees. Eff. Jan 1. Source: SEC 8-K (2026-12-14).</summary>
+    <summary>PM (Philip Morris International): Kasper Rorsted will join the board as an independent director, on the Audit and Risk and Science and Technology committees. Effective Jan 1. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ibc%3Asteel-dynamics%3A2026-12-14%3Aedgerley</id>
@@ -324,7 +324,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/edison-international"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/827052/000082705226000079/eix-20261204x8k.htm" title="Edison International · SEC 8-K"/>
-    <summary>EIX (Edison International): Steven D. Powell named CEO, succeeding Pedro J. Pizarro. Eff. Feb 12. Source: SEC 8-K (2026-12-10).</summary>
+    <summary>EIX (Edison International): Steven D. Powell named CEO, succeeding Pedro J. Pizarro. Effective Feb 12. Source: SEC 8-K (2026-12-10).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ceo%3Apaccar%3A2026-12-10%3Abaney</id>
@@ -334,7 +334,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/paccar"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/pcar-20261208.htm" title="Paccar · SEC 8-K"/>
-    <summary>PCAR (Paccar): Kevin D. Baney named CEO, succeeding Preston Feight. Eff. Mar 1. Source: SEC 8-K (2026-12-10).</summary>
+    <summary>PCAR (Paccar): Kevin D. Baney named CEO, succeeding Preston Feight. Effective Mar 1. Source: SEC 8-K (2026-12-10).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#ex%3Asunbelt-rentals%3Afiling-ccf990cef3133145ac8b3bc7</id>
@@ -344,7 +344,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/sunbelt-rentals/people/cynthia-jamison"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/2083785/000119312526492526/d159028d8k.htm" title="Sunbelt Rentals · SEC 8-K"/>
-    <summary>SUNB (Sunbelt Rentals): Cynthia Jamison succeeds Angus Cockburn as chair of the Audit Committee and joins the Nominating and Corporate Governance Committee. Eff. Mar 31. Source: SEC 8-K (2026-12-10).</summary>
+    <summary>SUNB (Sunbelt Rentals): Cynthia Jamison succeeds Angus Cockburn as chair of the Audit Committee and joins the Nominating and Corporate Governance Committee. Effective Mar 31. Source: SEC 8-K (2026-12-10).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#buy%3Aweyerhaeuser%3Asara-lewis%3A2026-12-10</id>
@@ -394,7 +394,7 @@
     <category term="ceo" label="Execs"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/cigna/people/everett-neville"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm" title="Cigna · SEC 8-K"/>
-    <summary>CI (Cigna): Everett Neville will retire and stay on as a consultant through 2027. Eff. Dec 31. Source: SEC 8-K (2026-12-07).</summary>
+    <summary>CI (Cigna): Everett Neville will retire and stay on as a consultant through 2027. Effective Dec 31. Source: SEC 8-K (2026-12-07).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#vdir%3Atesla%3A2026-12-04%3Adenholm</id>

@@ -11,7 +11,7 @@
 - **Director elections (2026):** 3 under 50%, 24 under 70%, 76 under 80%, median 98.1% across 4809 nominees
 - **CEO transitions (2026–2027):** 61 in effect, 22 announced (9 in January 2027), 16 outside hires
 - **Board structure & interlocks:** Median board size 11, median director age 64, 805 multi-board directors (118 on 3+, 14 on 4+), 1054 shared boardroom pairs
-- **Executive org structures (160 full dossiers):** 45 functional, 85 divisional, 30 hybrid · 44 with a named COO, 116 without
+- **Executive org structures (160 full dossiers):** 46 functional, 85 divisional, 29 hybrid · 44 with a named COO, 116 without
 
 ## Failed 2026 Say-on-Pay Votes (<50%)
 
