@@ -118,10 +118,11 @@ See [SCHEMA.md](SCHEMA.md) for the complete field-by-field data dictionary and [
 ```python
 import pandas as pd
 
-# Read straight from the live public API (or replace with local data/sp500/*.csv)
-pay = pd.read_csv("https://execscout.org/api/v1/sp500/ceo-pay.csv")
-votes = pd.read_csv("https://execscout.org/api/v1/sp500/director-votes.csv")
-interlocks = pd.read_csv("https://execscout.org/api/v1/interlocks.csv")
+# Read straight from the live public API (or replace with local data/sp500/*.csv). Python's default user agent gets a 403, so send one of your own.
+api, agent = "https://execscout.org/api/v1", {"User-Agent": "my-research"}
+pay = pd.read_csv(f"{api}/sp500/ceo-pay.csv", storage_options=agent)
+votes = pd.read_csv(f"{api}/sp500/director-votes.csv", storage_options=agent)
+interlocks = pd.read_csv(f"{api}/interlocks.csv", storage_options=agent)
 
 print("Failed director votes (<50%):")
 print(votes[votes["support"] < 50][["company", "ticker", "director", "support", "filing"]])
