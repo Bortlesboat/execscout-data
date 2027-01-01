@@ -28,6 +28,14 @@
       "title": "S&P 500 CEO Changes (2026–2027)"
     },
     {
+      "name": "sp500-ceo-tenure",
+      "path": "data/sp500/ceo-tenure.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 CEO Tenure"
+    },
+    {
       "name": "sp500-say-on-pay",
       "path": "data/sp500/say-on-pay.csv",
       "format": "csv",

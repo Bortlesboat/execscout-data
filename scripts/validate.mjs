@@ -11,6 +11,7 @@ assert.ok(manifest.datasets.length >= 10, 'expected at least 10 datasets');
 
 const checks = [
   ['data/sp500/ceo-changes.json', 'data/sp500/ceo-changes.csv', 50],
+  ['data/sp500/ceo-tenure.json', 'data/sp500/ceo-tenure.csv', 480],
   ['data/sp500/say-on-pay.json', 'data/sp500/say-on-pay.csv', 400],
   ['data/sp500/director-votes.json', 'data/sp500/director-votes.csv', 4000],
   ['data/sp500/ceo-pay.json', 'data/sp500/ceo-pay.csv', 400],

@@ -22,6 +22,19 @@ All JSON files follow schema version `1` and expose a top-level `records` array 
 | `effective` | string \| null | Effective handover date (`YYYY-MM-DD` or `YYYY-MM`) |
 | `filing` | string | Direct SEC Form 8-K / disclosure URL |
 
+### `ceo-tenure.csv` / `ceo-tenure.json`
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `ticker`, `company`, `companyId`, `sector` | string | Issuer identifiers |
+| `rank` | number | Place by time in office, longest first. CEOs who began on the same date share it. |
+| `ceo`, `ceoId` | string | Chief executive in office on `asOf` |
+| `role` | string | `CEO`, `co-CEO`, `interim CEO` or the office the company gives its principal executive officer |
+| `since` | string | Start of the current term in that office, as precise as the filing (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`) |
+| `years` | number | Years in office, in full tenths. A year or a month alone counts from its middle. |
+| `chair` | boolean | Whether the CEO also chairs the board |
+| `note`, `noteFiling` | string \| null | Interim, co-CEO, predecessor-company or earlier terms, which `years` leaves out, and a filing for them where it is not `filing` |
+| `filing` | string | SEC filing that gives the start date |
+
 ### `say-on-pay.csv` / `say-on-pay.json`
 | Column | Type | Meaning |
 | --- | --- | --- |

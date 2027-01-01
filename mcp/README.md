@@ -34,7 +34,7 @@ curl -s -X POST https://execscout.org/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"find_board_interlocks","arguments":{"min_seats":4}}}'
 ```
 
-## Available Tools (13)
+## Available Tools (14)
 
 | Tool | Description |
 | --- | --- |
@@ -43,6 +43,7 @@ curl -s -X POST https://execscout.org/mcp \
 | `get_person` | Look up an executive or board director across all covered companies, unifying multi-company roles, board seats, committees, career history, education, compensation, shareholder votes, and SEC filing URLs. |
 | `get_board_votes` | Query 2026 S&P 500 director election tallies (4,809 nominees) and say-on-pay votes (487 companies), plus multi-year director election history for full-dossier companies. Every result links to its SEC filing. |
 | `list_ceo_changes` | Query S&P 500 CEO handovers in effect or announced (2026–2027), including upcoming transitions, internal vs external hires, outgoing CEO board roles, and SEC Form 8-K links. |
+| `rank_ceo_tenure` | Every S&P 500 chief executive in office today, longest-serving or newest first: start date, years in office, rank, whether they also chair the board, and the filing that gives the date. Includes the median and average CEO tenure. |
 | `rank_ceo_pay` | Rank S&P 500 CEOs by reported total compensation, pay ratio, shareholder return or say-on-pay support. The separate SEC compensation actually paid figure includes changes in award values. |
 | `find_board_interlocks` | Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all 542 covered issuers. |
 | `list_committee_chairs` | Query Audit Chairs, Compensation Chairs, Nominating & Governance Chairs, and Lead Independent Directors across covered boards with board tenure and shareholder vote support. |

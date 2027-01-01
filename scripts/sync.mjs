@@ -12,7 +12,7 @@ const { values: opts } = parseArgs({ options: {
   dist: { type: 'string' }, files: { type: 'boolean' },
 } });
 assert.ok(!opts.write || (!opts.dist && !opts.files), 'Only a live sync can write');
-const lists = ['ceo-changes', 'ceo-pay', 'director-votes', 'say-on-pay'];
+const lists = ['ceo-changes', 'ceo-pay', 'ceo-tenure', 'director-votes', 'say-on-pay'];
 const paths = {
   'feeds/daily.atom': '/feeds/daily.atom',
   'assets/daily-brief.svg': '/api/v1/daily-brief.svg',
@@ -25,7 +25,7 @@ const paths = {
 };
 for (const id of lists) paths[`briefs/sp500-${id}.md`] = `/sp500/${id}.md`;
 for (const id of ['manifest', 'daily-brief', 'daily-edition', 'companies', 'persons', 'people-index',
-  'sectors', 'screener', 'sp500/governance-almanac', ...tracked]) {
+  'sectors', 'screener', 'sp500/governance-almanac', 'sp500/ceo-tenure', ...tracked]) {
   paths[`data/${id}.json`] = `/api/v1/${id}.json`;
 }
 for (const id of ['interlocks', 'committee-chairs', ...lists.map(id => 'sp500/' + id)]) {
