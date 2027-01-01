@@ -6,6 +6,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 ## Headline Numbers
 
 - S&P 500 CEO changes (2026): **61** in effect across 57 companies; **22** announced still to come (https://execscout.org/sp500/ceo-changes).
+- S&P 500 CEO tenure: median **5.0 years**, average **7.2**; **112** of 504 CEOs have served 10 years or more, **57** are in their first year (https://execscout.org/sp500/ceo-tenure).
 - S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes (https://execscout.org/sp500/say-on-pay).
 - S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees (https://execscout.org/sp500/director-votes).
 - S&P 500 CEO pay: median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
@@ -37,6 +38,36 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | Brown-Forman (BF-B) | None named | Lawson Whiting | — | No date | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/14693/000001469326000033/bfb-20260713.htm) |
 | Genuine Parts Company (GPC) | Court Carruthers | Will Stengel | board | No date | — | [SEC](https://www.sec.gov/Archives/edgar/data/40987/000119312526385959/d136093d8k.htm) |
 | Otis Worldwide (OTIS) | None named | Judith F. Marks | — | No date | Retiring | [SEC](https://www.sec.gov/Archives/edgar/data/1781335/000114036126036566/ef20081992_8k.htm) |
+
+## 25 Longest-Serving S&P 500 CEOs
+
+| Rank | Company | CEO | CEO Since | Years | Chairs Board | Note | Filing |
+| ---: | --- | --- | --- | ---: | --- | --- | --- |
+| 1 | Blackstone (BX) | Stephen A. Schwarzman | 1985 | ~41.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1286848/000095013604001911/file001.htm) |
+| 2 | BlackRock (BLK) | Larry Fink | 1988 | ~38.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm) |
+| 2 | Regeneron Pharmaceuticals (REGN) | Leonard S. Schleifer | 1988 | ~38.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/872589/000130817926000340/regn-20260424.htm) |
+| 4 | Aflac (AFL) | Daniel P. Amos | 1990-08 | 36.3 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/4977/000162828026019621/afl-20260319.htm) |
+| 5 | NVIDIA (NVDA) | Jensen Huang | 1993-04 | 33.7 | No | Resigned November 11, 2026 and reinstated November 22, 2026 | [Filing](https://www.sec.gov/Archives/edgar/data/1045810/000104746905016088/a2158949zdef14a.htm) |
+| 6 | Axon Enterprise (AXON) | Patrick Smith | 1993 | ~33.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1069183/000162828026025521/axon-20260416.htm) |
+| 7 | Supermicro (SMCI) | Charles Liang | 1993-09 | 33.2 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000008/smci-20260303.htm) |
+| 8 | Capital One (COF) | Richard D. Fairbank | 1994-07-26 | 32.4 | Yes | The 2026 proxy statement counts from the initial public offering in November 1994 | [Filing](https://www.sec.gov/Archives/edgar/data/927628/000119312505055610/ddef14a.htm) |
+| 9 | Arthur J. Gallagher & Co. (AJG) | Pat Gallagher | 1995 | ~31.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/354190/000162828026008662/ajg-20251231.htm) |
+| 9 | CoStar Group (CSGP) | Andrew C. Florance | 1995 | ~31.5 | No | Co-founder, and president from 1987. The 2026 proxy statement dates the CEO role to 1987; the proxy statements of 2001 to 2007 say 1995. | [Filing](https://www.sec.gov/Archives/edgar/data/1057352/000095013307001961/w33439def14a.htm) |
+| 11 | Omnicom Group (OMC) | John D. Wren | 1997-01 | 29.9 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/29989/000089109214003028/e58378def14a.htm) |
+| 12 | Monolithic Power Systems (MPWR) | Michael Hsing | 1997-08 | 29.3 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1280452/000143774926014084/mpwr20260403_def14a.htm) |
+| 13 | MSCI (MSCI) | Henry A. Fernandez | 1998 | ~28.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1408198/000140819826000011/msci-20251231.htm) |
+| 14 | Ventas (VTR) | Debra A. Cafaro | 1999-03 | 27.7 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/740260/000104746906004530/a2168813zdef14a.htm) |
+| 15 | Intercontinental Exchange (ICE) | Jeffrey C. Sprecher | 2000 | ~26.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1571949/000157194926000004/ice-20251231.htm) |
+| 16 | Corpay (CPAY) | Ronald F. Clarke | 2000-08 | 26.3 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000018/flt-20251231.htm) |
+| 17 | Fortinet (FTNT) | Ken Xie | 2000-10 | 26.2 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1262039/000207709626000106/ea0287420-01.htm) |
+| 18 | UDR (UDR) | Thomas W. Toomey | 2001-02 | 25.8 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/74208/000095012311031051/d80831ddef14a.htm) |
+| 19 | Ciena (CIEN) | Gary B. Smith | 2001-05 | 25.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/936395/000162828025056698/cien-20251101.htm) |
+| 20 | Salesforce (CRM) | Marc Benioff | 2001-11 | 25.1 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1108524/000119312510113037/ddef14a.htm) |
+| 21 | Bloom Energy (BE) | KR Sridhar | 2002 | ~24.5 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1664703/000162828026024237/be-20260408.htm) |
+| 22 | Comcast (CMCSA) | Brian L. Roberts (co-CEO) | 2002-11 | 24.1 | Yes | Shares the office with Michael J. Cavanagh since January 2, 2026 | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000089322005000786/w07019def14a.htm) |
+| 23 | Federal Realty Investment Trust (FRT) | Donald C. Wood | 2003-01 | 23.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/34903/000119312505060475/ddef14a.htm) |
+| 24 | Chubb Limited (CB) | Evan G. Greenberg | 2004-05 | 22.6 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm) |
+| 25 | Meta (META) | Mark Zuckerberg | 2004-07 | 22.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1326801/000132680116000063/a1231201510-ka.htm) |
 
 ## Failed & Contested S&P 500 Say-on-Pay Votes (<70%, 25 companies)
 

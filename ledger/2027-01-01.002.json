@@ -1,0 +1,3191 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-01-01",
+  "revision": 2,
+  "parent": "7662207e8f6df404b73b8ba4b370827b2b9619d7ed38aab27be83b04432c775b",
+  "snapshot": "1661bc62e8786ca520e28b7d7a0aef7bd123b5805c48f321f189e04e422485ec",
+  "counts": {
+    "role-stints": 3739,
+    "roster-events": 810,
+    "interlocks": 828,
+    "committee-chairs": 1824,
+    "sp500/ceo-changes": 83,
+    "sp500/ceo-pay": 554,
+    "sp500/say-on-pay": 487,
+    "sp500/director-votes": 4813,
+    "governance-radar": 90
+  },
+  "changes": [
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:airbnb:brian-chesky"
+      ],
+      "before": {
+        "company": "Airbnb",
+        "companyId": "airbnb",
+        "date": "2026-12-29",
+        "headline": "Brian Chesky, CEO since 2008-08. No successor on record",
+        "id": "succession:airbnb:brian-chesky",
+        "kind": "succession",
+        "path": "/airbnb/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+          }
+        ],
+        "ticker": "ABNB"
+      },
+      "after": {
+        "company": "Airbnb",
+        "companyId": "airbnb",
+        "date": "2026-12-29",
+        "headline": "Brian Chesky, CEO since 2008. No successor on record",
+        "id": "succession:airbnb:brian-chesky",
+        "kind": "succession",
+        "path": "/airbnb/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+          }
+        ],
+        "ticker": "ABNB"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:amd:lisa-su"
+      ],
+      "before": {
+        "company": "AMD",
+        "companyId": "amd",
+        "date": "2026-12-08",
+        "headline": "Lisa T. Su, CEO since 2014. No successor on record",
+        "id": "succession:amd:lisa-su",
+        "kind": "succession",
+        "path": "/amd/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+          }
+        ],
+        "ticker": "AMD"
+      },
+      "after": {
+        "company": "AMD",
+        "companyId": "amd",
+        "date": "2026-12-08",
+        "headline": "Lisa T. Su, CEO since 2014-10-08. No successor on record",
+        "id": "succession:amd:lisa-su",
+        "kind": "succession",
+        "path": "/amd/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+          }
+        ],
+        "ticker": "AMD"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:amgen:robert-bradway"
+      ],
+      "before": {
+        "company": "Amgen",
+        "companyId": "amgen",
+        "date": "2026-02-13",
+        "headline": "Robert A. Bradway, CEO since 2012. No successor on record",
+        "id": "succession:amgen:robert-bradway",
+        "kind": "succession",
+        "path": "/amgen/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+          }
+        ],
+        "ticker": "AMGN"
+      },
+      "after": {
+        "company": "Amgen",
+        "companyId": "amgen",
+        "date": "2026-02-13",
+        "headline": "Robert A. Bradway, CEO since 2012-05-23. No successor on record",
+        "id": "succession:amgen:robert-bradway",
+        "kind": "succession",
+        "path": "/amgen/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+          }
+        ],
+        "ticker": "AMGN"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:amphenol:adam-norwitt"
+      ],
+      "before": {
+        "company": "Amphenol",
+        "companyId": "amphenol",
+        "date": "2026-04-08",
+        "headline": "R. Adam Norwitt, CEO since 2009. No successor on record",
+        "id": "succession:amphenol:adam-norwitt",
+        "kind": "succession",
+        "path": "/amphenol/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm"
+          }
+        ],
+        "ticker": "APH"
+      },
+      "after": {
+        "company": "Amphenol",
+        "companyId": "amphenol",
+        "date": "2026-04-08",
+        "headline": "R. Adam Norwitt, CEO since 2009-01. No successor on record",
+        "id": "succession:amphenol:adam-norwitt",
+        "kind": "succession",
+        "path": "/amphenol/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm"
+          }
+        ],
+        "ticker": "APH"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:datadog:olivier-pomel"
+      ],
+      "before": {
+        "company": "Datadog",
+        "companyId": "datadog",
+        "date": "2026-02-18",
+        "headline": "Olivier Pomel, CEO since 2010-06. No successor on record",
+        "id": "succession:datadog:olivier-pomel",
+        "kind": "succession",
+        "path": "/datadog/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+          }
+        ],
+        "ticker": "DDOG"
+      },
+      "after": {
+        "company": "Datadog",
+        "companyId": "datadog",
+        "date": "2026-04-29",
+        "headline": "Olivier Pomel, CEO since 2010-06. No successor on record",
+        "id": "succession:datadog:olivier-pomel",
+        "kind": "succession",
+        "path": "/datadog/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/ddog-20260429.htm"
+          }
+        ],
+        "ticker": "DDOG"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:meta:mark-zuckerberg"
+      ],
+      "before": {
+        "company": "Meta",
+        "companyId": "meta",
+        "date": "2026-11-28",
+        "headline": "Mark Zuckerberg, CEO since 2004. No successor on record",
+        "id": "succession:meta:mark-zuckerberg",
+        "kind": "succession",
+        "path": "/meta/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://investor.atmeta.com/leadership-and-governance/default.aspx?section=management"
+          }
+        ],
+        "ticker": "META"
+      },
+      "after": {
+        "company": "Meta",
+        "companyId": "meta",
+        "date": "2026-11-28",
+        "headline": "Mark Zuckerberg, CEO since 2004-07. No successor on record",
+        "id": "succession:meta:mark-zuckerberg",
+        "kind": "succession",
+        "path": "/meta/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://investor.atmeta.com/leadership-and-governance/default.aspx?section=management"
+          }
+        ],
+        "ticker": "META"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:palantir:alexander-karp"
+      ],
+      "before": {
+        "company": "Palantir",
+        "companyId": "palantir",
+        "date": "2026-02-17",
+        "headline": "Alex Karp, CEO since 2005. No successor on record",
+        "id": "succession:palantir:alexander-karp",
+        "kind": "succession",
+        "path": "/palantir/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+          }
+        ],
+        "ticker": "PLTR"
+      },
+      "after": {
+        "company": "Palantir",
+        "companyId": "palantir",
+        "date": "2026-04-24",
+        "headline": "Alex Karp, CEO since 2005. No successor on record",
+        "id": "succession:palantir:alexander-karp",
+        "kind": "succession",
+        "path": "/palantir/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+          }
+        ],
+        "ticker": "PLTR"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:salesforce:marc-benioff"
+      ],
+      "before": {
+        "company": "Salesforce",
+        "companyId": "salesforce",
+        "date": "2026-04-16",
+        "headline": "Marc Benioff, CEO since 2001. No successor on record",
+        "id": "succession:salesforce:marc-benioff",
+        "kind": "succession",
+        "path": "/salesforce/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm"
+          }
+        ],
+        "ticker": "CRM"
+      },
+      "after": {
+        "company": "Salesforce",
+        "companyId": "salesforce",
+        "date": "2026-04-16",
+        "headline": "Marc Benioff, CEO since 2001-11. No successor on record",
+        "id": "succession:salesforce:marc-benioff",
+        "kind": "succession",
+        "path": "/salesforce/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm"
+          }
+        ],
+        "ticker": "CRM"
+      }
+    },
+    {
+      "dataset": "governance-radar",
+      "key": [
+        "succession:thermo-fisher-scientific:marc-casper"
+      ],
+      "before": {
+        "company": "Thermo Fisher Scientific",
+        "companyId": "thermo-fisher-scientific",
+        "date": "2026-03-31",
+        "headline": "Marc N. Casper, CEO since 2009. Stephen Williamson left",
+        "id": "succession:thermo-fisher-scientific:marc-casper",
+        "kind": "succession",
+        "path": "/thermo-fisher-scientific/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm"
+          },
+          {
+            "title": "Executive departure",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm"
+          }
+        ],
+        "ticker": "TMO"
+      },
+      "after": {
+        "company": "Thermo Fisher Scientific",
+        "companyId": "thermo-fisher-scientific",
+        "date": "2026-03-31",
+        "headline": "Marc N. Casper, CEO since 2009-10-15. Stephen Williamson left",
+        "id": "succession:thermo-fisher-scientific:marc-casper",
+        "kind": "succession",
+        "path": "/thermo-fisher-scientific/management",
+        "sources": [
+          {
+            "title": "CEO role",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm"
+          },
+          {
+            "title": "Executive departure",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm"
+          }
+        ],
+        "ticker": "TMO"
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "airbnb:brian-chesky:executive:2008"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "airbnb",
+        "end": null,
+        "entryType": "founder",
+        "id": "airbnb:brian-chesky:executive:2008",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "brian-chesky",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "airbnb",
+            "id": "s-0001193125-26-175062",
+            "published": "2026-04-24",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-0001559720-26-000004",
+            "published": "2026-02-12",
+            "title": "Annual report on Form 10-K (filed 2026-02-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-bio-brian-chesky",
+            "published": null,
+            "title": "Brian Chesky | Airbnb",
+            "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-chesky-leadership-record",
+            "published": null,
+            "title": "Airbnb · Executive team and service dates",
+            "url": "https://www.startupranking.com/startup/airbnb/people"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-chesky-role-2008",
+            "published": null,
+            "title": "Brian Chesky · CEO tenure",
+            "url": "https://www.unifygtm.com/insights/executives/airbnb-ceo"
+          }
+        ],
+        "start": "2008",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "airbnb:brian-chesky:executive:2008-08"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "airbnb",
+        "end": null,
+        "entryType": "founder",
+        "id": "airbnb:brian-chesky:executive:2008-08",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "brian-chesky",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "airbnb",
+            "id": "s-0001559720-26-000004",
+            "published": "2026-02-12",
+            "title": "Annual report on Form 10-K (filed 2026-02-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-bio-brian-chesky",
+            "published": null,
+            "title": "Brian Chesky | Airbnb",
+            "url": "https://news.airbnb.com/about-us/leadership/brian-chesky"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-chesky-leadership-record",
+            "published": null,
+            "title": "Airbnb · Executive team and service dates",
+            "url": "https://www.startupranking.com/startup/airbnb/people"
+          },
+          {
+            "companyId": "airbnb",
+            "id": "s-chesky-role-2008",
+            "published": null,
+            "title": "Brian Chesky · CEO tenure",
+            "url": "https://www.unifygtm.com/insights/executives/airbnb-ceo"
+          }
+        ],
+        "start": "2008-08",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "amd:lisa-su:executive:2014"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "amd",
+        "end": null,
+        "entryType": "internal",
+        "id": "amd:lisa-su:executive:2014",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "lisa-su",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "amd",
+            "id": "s-0000002488-26-000223",
+            "published": "2026-12-08",
+            "title": "Form 8-K, Item 5.02 (filed 2026-12-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+          },
+          {
+            "companyId": "amd",
+            "id": "s-0001193125-26-129057",
+            "published": "2026-03-27",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm"
+          }
+        ],
+        "start": "2014",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "amd:lisa-su:executive:2014-10-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "amd",
+        "end": null,
+        "entryType": "internal",
+        "id": "amd:lisa-su:executive:2014-10-08",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "lisa-su",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "amd",
+            "id": "s-0000002488-26-000223",
+            "published": "2026-12-08",
+            "title": "Form 8-K, Item 5.02 (filed 2026-12-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm"
+          },
+          {
+            "companyId": "amd",
+            "id": "s-0001193125-14-366751",
+            "published": "2014-10-08",
+            "title": "Form 8-K, Item 5.02 (filed 2014-10-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514366751/d802345d8k.htm"
+          },
+          {
+            "companyId": "amd",
+            "id": "s-0001193125-26-129057",
+            "published": "2026-03-27",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm"
+          }
+        ],
+        "start": "2014-10-08",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "amgen:robert-bradway:executive:2012"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "amgen",
+        "end": null,
+        "entryType": "internal",
+        "id": "amgen:robert-bradway:executive:2012",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "robert-bradway",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "amgen",
+            "id": "s-0000318154-26-000010",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+          }
+        ],
+        "start": "2012",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "amgen:robert-bradway:executive:2012-05-23"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "amgen",
+        "end": null,
+        "entryType": "internal",
+        "id": "amgen:robert-bradway:executive:2012-05-23",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "robert-bradway",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "amgen",
+            "id": "s-0000318154-26-000010",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm"
+          },
+          {
+            "companyId": "amgen",
+            "id": "s-0001193125-12-245437",
+            "published": "2012-05-24",
+            "title": "Form 8-K, Item 5.02 (filed 2012-05-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312512245437/d354917d8k.htm"
+          }
+        ],
+        "start": "2012-05-23",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "amphenol:adam-norwitt:executive:2009"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "amphenol",
+        "end": null,
+        "entryType": null,
+        "id": "amphenol:adam-norwitt:executive:2009",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "adam-norwitt",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "amphenol",
+            "id": "s-0001104659-26-040688",
+            "published": "2026-04-08",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm"
+          }
+        ],
+        "start": "2009",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "amphenol:adam-norwitt:executive:2009-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "amphenol",
+        "end": null,
+        "entryType": null,
+        "id": "amphenol:adam-norwitt:executive:2009-01",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "adam-norwitt",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "amphenol",
+            "id": "s-0001047469-10-004151",
+            "published": "2010-04-26",
+            "title": "DEF 14A proxy statement (filed 2010-04-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/820313/000104746910004151/a2198178zdef14a.htm"
+          },
+          {
+            "companyId": "amphenol",
+            "id": "s-0001104659-26-040688",
+            "published": "2026-04-08",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/820313/000110465926040688/tm261344-1_def14a.htm"
+          }
+        ],
+        "start": "2009-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "bank-of-america:brian-moynihan:executive:2010-01-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "bank-of-america",
+        "end": null,
+        "entryType": "internal",
+        "id": "bank-of-america:brian-moynihan:executive:2010-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "brian-moynihan",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "bank-of-america",
+            "id": "s-0000070858-26-000157",
+            "published": "2026-02-25",
+            "title": "Annual report on Form 10-K (filed 2026-02-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-bac-financemoyn",
+            "published": "2008-12-11",
+            "title": "Brian Moynihan’s appointment as general counsel",
+            "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0001193125-08-252108/dex992.htm"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-bio-brian-moynihan",
+            "published": null,
+            "title": "Brian T. Moynihan | Bank of America",
+            "url": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios/brian-moynihan"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-brian-moynihan-appointment",
+            "published": "2009-12-16",
+            "title": "CEO appointment announcement",
+            "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950123-09-071521/g21601exv99w1.htm"
+          }
+        ],
+        "start": "2010-01-01",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "bank-of-america",
+        "end": null,
+        "entryType": "internal",
+        "id": "bank-of-america:brian-moynihan:executive:2010-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "brian-moynihan",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "bank-of-america",
+            "id": "s-0000070858-26-000157",
+            "published": "2026-02-25",
+            "title": "Annual report on Form 10-K (filed 2026-02-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000157/bac-20251231.htm"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-0000950123-09-071521",
+            "published": "2009-12-17",
+            "title": "Form 8-K, Item 5.02 (filed 2009-12-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/70858/000095012309071521/g21601e8vk.htm"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-bac-financemoyn",
+            "published": "2008-12-11",
+            "title": "Brian Moynihan’s appointment as general counsel",
+            "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0001193125-08-252108/dex992.htm"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-bio-brian-moynihan",
+            "published": null,
+            "title": "Brian T. Moynihan | Bank of America",
+            "url": "https://newsroom.bankofamerica.com/content/newsroom/executive-bios/brian-moynihan"
+          },
+          {
+            "companyId": "bank-of-america",
+            "id": "s-brian-moynihan-appointment",
+            "published": "2009-12-16",
+            "title": "CEO appointment announcement",
+            "url": "https://investor.bankofamerica.com/regulatory-and-other-filings/select-sec-filings/content/0000950123-09-071521/g21601exv99w1.htm"
+          }
+        ],
+        "start": "2010-01-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "caseys:darren-rebelez:executive:2019"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "caseys",
+        "end": null,
+        "entryType": null,
+        "id": "caseys:darren-rebelez:executive:2019",
+        "observedOn": "2026-12-06",
+        "originalTitle": null,
+        "personId": "darren-rebelez",
+        "rawTitle": "President and CEO",
+        "sources": [
+          {
+            "companyId": "caseys",
+            "id": "s-0001140361-26-029280",
+            "published": "2026-07-22",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/726958/000114036126029280/ny20072699x1_def14a.htm"
+          }
+        ],
+        "start": "2019",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "caseys:darren-rebelez:executive:2019-06-24"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "caseys",
+        "end": null,
+        "entryType": null,
+        "id": "caseys:darren-rebelez:executive:2019-06-24",
+        "observedOn": "2026-12-06",
+        "originalTitle": null,
+        "personId": "darren-rebelez",
+        "rawTitle": "President and CEO",
+        "sources": [
+          {
+            "companyId": "caseys",
+            "id": "s-0000950157-19-000700",
+            "published": "2019-06-06",
+            "title": "Form 8-K, Item 5.02 (filed 2019-06-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/726958/000095015719000700/form8k.htm"
+          },
+          {
+            "companyId": "caseys",
+            "id": "s-0001140361-26-029280",
+            "published": "2026-07-22",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/726958/000114036126029280/ny20072699x1_def14a.htm"
+          }
+        ],
+        "start": "2019-06-24",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "caterpillar:joseph-creed:executive:2025"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "caterpillar",
+        "end": null,
+        "entryType": "internal",
+        "id": "caterpillar:joseph-creed:executive:2025",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "joseph-creed",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "caterpillar",
+            "id": "s-0000018230-26-000008",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
+          },
+          {
+            "companyId": "caterpillar",
+            "id": "s-0001104659-25-034874",
+            "published": "2025-04-15",
+            "title": "Form 8-K, Item 5.02 (filed 2025-04-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925034874/tm2511879d2_8k.htm"
+          }
+        ],
+        "start": "2025",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "caterpillar:joseph-creed:executive:2025-05-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "caterpillar",
+        "end": null,
+        "entryType": "internal",
+        "id": "caterpillar:joseph-creed:executive:2025-05-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "joseph-creed",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "caterpillar",
+            "id": "s-0000018230-26-000008",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm"
+          },
+          {
+            "companyId": "caterpillar",
+            "id": "s-0001104659-25-034874",
+            "published": "2025-04-15",
+            "title": "Form 8-K, Item 5.02 (filed 2025-04-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/18230/000110465925034874/tm2511879d2_8k.htm"
+          }
+        ],
+        "start": "2025-05-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "cms-energy:garrick-rochow:executive:2020"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "cms-energy",
+        "end": null,
+        "entryType": null,
+        "id": "cms-energy:garrick-rochow:executive:2020",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "garrick-rochow",
+        "rawTitle": "President and CEO",
+        "sources": [
+          {
+            "companyId": "cms-energy",
+            "id": "s-0000811156-26-000004",
+            "published": "2026-02-10",
+            "title": "Annual report on Form 10-K (filed 2026-02-10)",
+            "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000004/cms-20251231.htm"
+          }
+        ],
+        "start": "2020",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "cms-energy:garrick-rochow:executive:2020-12-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "cms-energy",
+        "end": null,
+        "entryType": null,
+        "id": "cms-energy:garrick-rochow:executive:2020-12-01",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "garrick-rochow",
+        "rawTitle": "President and CEO",
+        "sources": [
+          {
+            "companyId": "cms-energy",
+            "id": "s-0000811156-26-000004",
+            "published": "2026-02-10",
+            "title": "Annual report on Form 10-K (filed 2026-02-10)",
+            "url": "https://www.sec.gov/Archives/edgar/data/811156/000081115626000004/cms-20251231.htm"
+          },
+          {
+            "companyId": "cms-energy",
+            "id": "s-0001104659-20-126575",
+            "published": "2020-11-18",
+            "title": "Form 8-K, Item 5.02 (filed 2020-11-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/811156/000110465920126575/tm2036306d1_8k.htm"
+          }
+        ],
+        "start": "2020-12-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "costco:ron-vachris:executive:2024-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "costco",
+        "end": null,
+        "entryType": null,
+        "id": "costco:ron-vachris:executive:2024-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "ron-vachris",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "costco",
+            "id": "s-0000909832-26-000093",
+            "published": "2026-10-07",
+            "title": "Annual report on Form 10-K (filed 2026-10-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+          }
+        ],
+        "start": "2024-01",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "costco:ron-vachris:executive:2024-01-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "costco",
+        "end": null,
+        "entryType": null,
+        "id": "costco:ron-vachris:executive:2024-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "ron-vachris",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "costco",
+            "id": "s-0000909832-23-000047",
+            "published": "2023-10-20",
+            "title": "Form 8-K, Item 5.02 (filed 2023-10-20)",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000047/cost-20231018.htm"
+          },
+          {
+            "companyId": "costco",
+            "id": "s-0000909832-26-000093",
+            "published": "2026-10-07",
+            "title": "Annual report on Form 10-K (filed 2026-10-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+          }
+        ],
+        "start": "2024-01-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "datadog:olivier-pomel:executive:2010-06"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "datadog",
+        "end": null,
+        "entryType": null,
+        "id": "datadog:olivier-pomel:executive:2010-06",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "olivier-pomel",
+        "rawTitle": "Chief Executive Officer, Co-Founder and Director",
+        "sources": [
+          {
+            "companyId": "datadog",
+            "id": "s-0001628280-26-008819",
+            "published": "2026-02-18",
+            "title": "Annual report on Form 10-K (filed 2026-02-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+          }
+        ],
+        "start": "2010-06",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "datadog",
+        "end": null,
+        "entryType": null,
+        "id": "datadog:olivier-pomel:executive:2010-06",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "olivier-pomel",
+        "rawTitle": "Chief Executive Officer, Co-Founder and Director",
+        "sources": [
+          {
+            "companyId": "datadog",
+            "id": "s-0001628280-26-008819",
+            "published": "2026-02-18",
+            "title": "Annual report on Form 10-K (filed 2026-02-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+          },
+          {
+            "companyId": "datadog",
+            "id": "s-0001628280-26-028118",
+            "published": "2026-04-29",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/ddog-20260429.htm"
+          }
+        ],
+        "start": "2010-06",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "dell-technologies:michael-dell:executive:2013-10"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "dell-technologies",
+        "end": null,
+        "entryType": "founder",
+        "id": "dell-technologies:michael-dell:executive:2013-10",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "michael-dell",
+        "rawTitle": "Chief Executive Officer and Chairman",
+        "sources": [
+          {
+            "companyId": "dell-technologies",
+            "id": "s-0001571996-26-000008",
+            "published": "2026-03-16",
+            "title": "Annual report on Form 10-K (filed 2026-03-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+          },
+          {
+            "companyId": "dell-technologies",
+            "id": "s-bio-michael-dell",
+            "published": null,
+            "title": "Michael S. Dell | Dell Technologies",
+            "url": "https://www.dell.com/en-us/lp/dt/michael-dell"
+          },
+          {
+            "companyId": "dell-technologies",
+            "id": "s-dell-technologies-ceo-2013",
+            "published": null,
+            "title": "Michael Dell · Dell Technologies chair and CEO tenure",
+            "url": "https://www.sec.gov/Archives/edgar/data/1574135/000091205718000034/filename1.htm"
+          }
+        ],
+        "start": "2013-10",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "dell-technologies",
+        "end": null,
+        "entryType": "founder",
+        "id": "dell-technologies:michael-dell:executive:2013-10",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "michael-dell",
+        "rawTitle": "Chief Executive Officer and Chairman",
+        "sources": [
+          {
+            "companyId": "dell-technologies",
+            "id": "s-0001193125-18-293366",
+            "published": "2018-10-04",
+            "title": "Form S-4/A (filed 2018-10-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312518293366/d681091ds4a.htm"
+          },
+          {
+            "companyId": "dell-technologies",
+            "id": "s-0001571996-26-000008",
+            "published": "2026-03-16",
+            "title": "Annual report on Form 10-K (filed 2026-03-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
+          },
+          {
+            "companyId": "dell-technologies",
+            "id": "s-bio-michael-dell",
+            "published": null,
+            "title": "Michael S. Dell | Dell Technologies",
+            "url": "https://www.dell.com/en-us/lp/dt/michael-dell"
+          },
+          {
+            "companyId": "dell-technologies",
+            "id": "s-dell-technologies-ceo-2013",
+            "published": null,
+            "title": "Michael Dell · Dell Technologies chair and CEO tenure",
+            "url": "https://www.sec.gov/Archives/edgar/data/1574135/000091205718000034/filename1.htm"
+          }
+        ],
+        "start": "2013-10",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "eli-lilly:david-ricks:executive:2017-01-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "eli-lilly",
+        "end": null,
+        "entryType": "internal",
+        "id": "eli-lilly:david-ricks:executive:2017-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "david-ricks",
+        "rawTitle": "Chair, President, and Chief Executive Officer (CEO)",
+        "sources": [
+          {
+            "companyId": "eli-lilly",
+            "id": "s-0000059478-26-000013",
+            "published": "2026-02-12",
+            "title": "Annual report on Form 10-K (filed 2026-02-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+          },
+          {
+            "companyId": "eli-lilly",
+            "id": "s-bio-david-ricks",
+            "published": null,
+            "title": "David Ricks | Eli Lilly",
+            "url": "https://www.lilly.com/about/leadership/david-ricks"
+          },
+          {
+            "companyId": "eli-lilly",
+            "id": "s-david-ricks-appointment",
+            "published": "2016-07-27",
+            "title": "CEO appointment announcement",
+            "url": "https://investor.lilly.com/static-files/ec508383-1ba7-4ff6-adde-5f3287b4eb4e"
+          }
+        ],
+        "start": "2017-01-01",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "eli-lilly",
+        "end": null,
+        "entryType": "internal",
+        "id": "eli-lilly:david-ricks:executive:2017-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "david-ricks",
+        "rawTitle": "Chair, President, and Chief Executive Officer (CEO)",
+        "sources": [
+          {
+            "companyId": "eli-lilly",
+            "id": "s-0000059478-16-000395",
+            "published": "2016-07-27",
+            "title": "Form 8-K, Item 5.02 (filed 2016-07-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947816000395/a8-kceoannouncement2016.htm"
+          },
+          {
+            "companyId": "eli-lilly",
+            "id": "s-0000059478-26-000013",
+            "published": "2026-02-12",
+            "title": "Annual report on Form 10-K (filed 2026-02-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/lly-20251231.htm"
+          },
+          {
+            "companyId": "eli-lilly",
+            "id": "s-bio-david-ricks",
+            "published": null,
+            "title": "David Ricks | Eli Lilly",
+            "url": "https://www.lilly.com/about/leadership/david-ricks"
+          },
+          {
+            "companyId": "eli-lilly",
+            "id": "s-david-ricks-appointment",
+            "published": "2016-07-27",
+            "title": "CEO appointment announcement",
+            "url": "https://investor.lilly.com/static-files/ec508383-1ba7-4ff6-adde-5f3287b4eb4e"
+          }
+        ],
+        "start": "2017-01-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "gilead-sciences:daniel-o-day:executive:2019-03"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "gilead-sciences",
+        "end": null,
+        "entryType": "external",
+        "id": "gilead-sciences:daniel-o-day:executive:2019-03",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "daniel-o-day",
+        "rawTitle": "Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-0000882095-26-000006",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+          },
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-0001308179-26-000106",
+            "published": "2026-03-20",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm"
+          },
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-bio-daniel-o-day",
+            "published": null,
+            "title": "Daniel P. O’Day | Gilead Sciences",
+            "url": "https://www.gilead.com/company/leadership/daniel-oday"
+          }
+        ],
+        "start": "2019-03",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "gilead-sciences:daniel-o-day:executive:2019-03-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "gilead-sciences",
+        "end": null,
+        "entryType": "external",
+        "id": "gilead-sciences:daniel-o-day:executive:2019-03-01",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "daniel-o-day",
+        "rawTitle": "Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-0000882095-26-000006",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000006/gild-20251231.htm"
+          },
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-0001104659-19-011828",
+            "published": "2019-03-01",
+            "title": "Form 8-K, Item 5.02 (filed 2019-03-01)",
+            "url": "https://www.sec.gov/Archives/edgar/data/882095/000110465919011828/a19-5578_18k.htm"
+          },
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-0001308179-26-000106",
+            "published": "2026-03-20",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm"
+          },
+          {
+            "companyId": "gilead-sciences",
+            "id": "s-bio-daniel-o-day",
+            "published": null,
+            "title": "Daniel P. O’Day | Gilead Sciences",
+            "url": "https://www.gilead.com/company/leadership/daniel-oday"
+          }
+        ],
+        "start": "2019-03-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "johnson-johnson:joaquin-duato:executive:2022"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "johnson-johnson",
+        "end": null,
+        "entryType": "internal",
+        "id": "johnson-johnson:joaquin-duato:executive:2022",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "joaquin-duato",
+        "rawTitle": "Chairman of the Board; Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0000200406-26-000016",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-bio-joaquin-duato",
+            "published": null,
+            "title": "Joaquin Duato | Johnson & Johnson",
+            "url": "https://www.jnj.com/joaquin-duato"
+          }
+        ],
+        "start": "2022",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "johnson-johnson:joaquin-duato:executive:2022-01-03"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "johnson-johnson",
+        "end": null,
+        "entryType": "internal",
+        "id": "johnson-johnson:joaquin-duato:executive:2022-01-03",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "joaquin-duato",
+        "rawTitle": "Chairman of the Board; Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0000200406-22-000004",
+            "published": "2022-01-06",
+            "title": "Form 8-K, Item 5.02 (filed 2022-01-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040622000004/jnj-20220106.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0000200406-26-000016",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-bio-joaquin-duato",
+            "published": null,
+            "title": "Joaquin Duato | Johnson & Johnson",
+            "url": "https://www.jnj.com/joaquin-duato"
+          }
+        ],
+        "start": "2022-01-03",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "m-t-bank:rene-jones:executive:2017-12"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "m-t-bank",
+        "end": null,
+        "entryType": "internal",
+        "id": "m-t-bank:rene-jones:executive:2017-12",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "rene-jones",
+        "rawTitle": "Chief Executive Officer, Chairman of the Board of M&T and M&T Bank",
+        "sources": [
+          {
+            "companyId": "m-t-bank",
+            "id": "s-0000036270-26-000010",
+            "published": "2026-02-18",
+            "title": "Annual report on Form 10-K (filed 2026-02-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm"
+          }
+        ],
+        "start": "2017-12",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "m-t-bank:rene-jones:executive:2017-12-20"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "m-t-bank",
+        "end": null,
+        "entryType": "internal",
+        "id": "m-t-bank:rene-jones:executive:2017-12-20",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "rene-jones",
+        "rawTitle": "Chief Executive Officer, Chairman of the Board of M&T and M&T Bank",
+        "sources": [
+          {
+            "companyId": "m-t-bank",
+            "id": "s-0000036270-26-000010",
+            "published": "2026-02-18",
+            "title": "Annual report on Form 10-K (filed 2026-02-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/36270/000003627026000010/mtb-20251231.htm"
+          },
+          {
+            "companyId": "m-t-bank",
+            "id": "s-0001193125-17-377577",
+            "published": "2017-12-22",
+            "title": "Form 8-K, Item 5.02 (filed 2017-12-22)",
+            "url": "https://www.sec.gov/Archives/edgar/data/36270/000119312517377577/d430433d8k.htm"
+          }
+        ],
+        "start": "2017-12-20",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "mccormick-company:brendan-foley:board:2023-06-27"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "director"
+        ],
+        "category": "board",
+        "companyId": "mccormick-company",
+        "end": null,
+        "entryType": null,
+        "id": "mccormick-company:brendan-foley:board:2023-06-27",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "brendan-foley",
+        "rawTitle": "Director",
+        "sources": [
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-23-000027",
+            "published": null,
+            "title": "Form 8-K · Brendan Foley’s appointment",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375423000027/mkc-20230627.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-26-000140",
+            "published": "2026-02-18",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000140/mkc-20260217.htm"
+          }
+        ],
+        "start": "2023-06-27",
+        "tier": null
+      },
+      "after": {
+        "canonicalRoles": [
+          "director"
+        ],
+        "category": "board",
+        "companyId": "mccormick-company",
+        "end": null,
+        "entryType": null,
+        "id": "mccormick-company:brendan-foley:board:2023-06-27",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "brendan-foley",
+        "rawTitle": "Director",
+        "sources": [
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-23-000027",
+            "published": "2023-06-28",
+            "title": "Form 8-K · Brendan Foley’s appointment",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375423000027/mkc-20230627.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-26-000140",
+            "published": "2026-02-18",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000140/mkc-20260217.htm"
+          }
+        ],
+        "start": "2023-06-27",
+        "tier": null
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "mccormick-company:brendan-foley:chair:undated"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "chair"
+        ],
+        "category": "board",
+        "companyId": "mccormick-company",
+        "end": null,
+        "entryType": null,
+        "id": "mccormick-company:brendan-foley:chair:undated",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "brendan-foley",
+        "rawTitle": "Chair",
+        "sources": [
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-23-000027",
+            "published": null,
+            "title": "Form 8-K · Brendan Foley’s appointment",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375423000027/mkc-20230627.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-26-000140",
+            "published": "2026-02-18",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000140/mkc-20260217.htm"
+          }
+        ],
+        "start": null,
+        "tier": null
+      },
+      "after": {
+        "canonicalRoles": [
+          "chair"
+        ],
+        "category": "board",
+        "companyId": "mccormick-company",
+        "end": null,
+        "entryType": null,
+        "id": "mccormick-company:brendan-foley:chair:undated",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "brendan-foley",
+        "rawTitle": "Chair",
+        "sources": [
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-23-000027",
+            "published": "2023-06-28",
+            "title": "Form 8-K · Brendan Foley’s appointment",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375423000027/mkc-20230627.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-26-000140",
+            "published": "2026-02-18",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000140/mkc-20260217.htm"
+          }
+        ],
+        "start": null,
+        "tier": null
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "mccormick-company:brendan-foley:executive:2023-09-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "mccormick-company",
+        "end": null,
+        "entryType": "internal",
+        "id": "mccormick-company:brendan-foley:executive:2023-09-01",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "brendan-foley",
+        "rawTitle": "Chairman, President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-23-000027",
+            "published": null,
+            "title": "Form 8-K · Brendan Foley’s appointment",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375423000027/mkc-20230627.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-26-000140",
+            "published": "2026-02-18",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000140/mkc-20260217.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-mkc-leadership",
+            "published": null,
+            "title": "Executive leadership",
+            "url": "https://www.mccormickcorporation.com/company/leadership"
+          }
+        ],
+        "start": "2023-09-01",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "mccormick-company",
+        "end": null,
+        "entryType": "internal",
+        "id": "mccormick-company:brendan-foley:executive:2023-09-01",
+        "observedOn": "2026-11-29",
+        "originalTitle": null,
+        "personId": "brendan-foley",
+        "rawTitle": "Chairman, President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-23-000027",
+            "published": "2023-06-28",
+            "title": "Form 8-K · Brendan Foley’s appointment",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375423000027/mkc-20230627.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-0000063754-26-000140",
+            "published": "2026-02-18",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000140/mkc-20260217.htm"
+          },
+          {
+            "companyId": "mccormick-company",
+            "id": "s-mkc-leadership",
+            "published": null,
+            "title": "Executive leadership",
+            "url": "https://www.mccormickcorporation.com/company/leadership"
+          }
+        ],
+        "start": "2023-09-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "merck:robert-davis:executive:2021-07-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "merck",
+        "end": null,
+        "entryType": "internal",
+        "id": "merck:robert-davis:executive:2021-07-01",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "robert-davis",
+        "rawTitle": "Chairman, Chief Executive Officer and President",
+        "sources": [
+          {
+            "companyId": "merck",
+            "id": "s-0000310158-26-000063",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-bio-robert-davis",
+            "published": null,
+            "title": "Robert M. Davis | Merck",
+            "url": "https://www.merck.com/leadership/robert-m-davis/"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-start-robert-davis",
+            "published": "2014-03-27",
+            "title": "Merck appoints Robert M. Davis as chief financial officer",
+            "url": "https://www.merck.com/news/merck-announces-appointment-of-robert-m-davis-as-chief-financial-officer-succeeds-peter-n-kellogg-who-has-served-in-the-role-since-2007/"
+          }
+        ],
+        "start": "2021-07-01",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "merck",
+        "end": null,
+        "entryType": "internal",
+        "id": "merck:robert-davis:executive:2021-07-01",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "robert-davis",
+        "rawTitle": "Chairman, Chief Executive Officer and President",
+        "sources": [
+          {
+            "companyId": "merck",
+            "id": "s-0000310158-26-000063",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-0001140361-21-003357",
+            "published": "2021-02-04",
+            "title": "Form 8-K, Item 5.02 (filed 2021-02-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310158/000114036121003357/brhc10019731_8k.htm"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-bio-robert-davis",
+            "published": null,
+            "title": "Robert M. Davis | Merck",
+            "url": "https://www.merck.com/leadership/robert-m-davis/"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-start-robert-davis",
+            "published": "2014-03-27",
+            "title": "Merck appoints Robert M. Davis as chief financial officer",
+            "url": "https://www.merck.com/news/merck-announces-appointment-of-robert-m-davis-as-chief-financial-officer-succeeds-peter-n-kellogg-who-has-served-in-the-role-since-2007/"
+          }
+        ],
+        "start": "2021-07-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "meta:mark-zuckerberg:executive:2004"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "meta",
+        "end": null,
+        "entryType": "founder",
+        "id": "meta:mark-zuckerberg:executive:2004",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "mark-zuckerberg",
+        "rawTitle": "Founder, Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "meta",
+            "id": "s-bio-zuckerberg",
+            "published": null,
+            "title": "Mark Zuckerberg bio",
+            "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+          },
+          {
+            "companyId": "meta",
+            "id": "s-ir-leadership",
+            "published": null,
+            "title": "Leadership and Governance",
+            "url": "https://investor.atmeta.com/leadership-and-governance/default.aspx?section=management"
+          },
+          {
+            "companyId": "meta",
+            "id": "s-proxy-2026",
+            "published": "2026-04-16",
+            "title": "2026 Proxy Statement (DEF 14A)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+          }
+        ],
+        "start": "2004",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "meta:mark-zuckerberg:executive:2004-07"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "meta",
+        "end": null,
+        "entryType": "founder",
+        "id": "meta:mark-zuckerberg:executive:2004-07",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "mark-zuckerberg",
+        "rawTitle": "Founder, Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "meta",
+            "id": "s-0001326801-16-000063",
+            "published": "2016-04-27",
+            "title": "Annual report on Form 10-K/A (filed 2016-04-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000063/a1231201510-ka.htm"
+          },
+          {
+            "companyId": "meta",
+            "id": "s-bio-zuckerberg",
+            "published": null,
+            "title": "Mark Zuckerberg bio",
+            "url": "https://www.meta.com/about/leadership/mark-zuckerberg/"
+          },
+          {
+            "companyId": "meta",
+            "id": "s-ir-leadership",
+            "published": null,
+            "title": "Leadership and Governance",
+            "url": "https://investor.atmeta.com/leadership-and-governance/default.aspx?section=management"
+          },
+          {
+            "companyId": "meta",
+            "id": "s-proxy-2026",
+            "published": "2026-04-16",
+            "title": "2026 Proxy Statement (DEF 14A)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+          }
+        ],
+        "start": "2004-07",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "micron:sanjay-mehrotra:executive:2017-05-08"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "micron",
+        "end": null,
+        "entryType": "external",
+        "id": "micron:sanjay-mehrotra:executive:2017-05-08",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "sanjay-mehrotra",
+        "rawTitle": "Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "micron",
+            "id": "s-0000723125-26-000023",
+            "published": "2026-10-09",
+            "title": "Annual report on Form 10-K (filed 2026-10-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+          },
+          {
+            "companyId": "micron",
+            "id": "s-bio-sanjay-mehrotra",
+            "published": null,
+            "title": "Sanjay Mehrotra | Micron",
+            "url": "https://sg.micron.com/about/company/leadership/sanjay-mehrotra"
+          },
+          {
+            "companyId": "micron",
+            "id": "s-micron-ceo-2017",
+            "published": "2017-04-27",
+            "title": "Micron appoints Sanjay Mehrotra as president and chief executive officer",
+            "url": "https://investors.micron.com/news/press-release/2017/Micron-Appoints-Sanjay-Mehrotra-as-President-and-Chief-Executive-Officer-04-27-2017/default.aspx"
+          }
+        ],
+        "start": "2017-05-08",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "micron",
+        "end": null,
+        "entryType": "external",
+        "id": "micron:sanjay-mehrotra:executive:2017-05-08",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "sanjay-mehrotra",
+        "rawTitle": "Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "micron",
+            "id": "s-0000723125-17-000053",
+            "published": "2017-04-28",
+            "title": "Form 8-K, Item 5.02 (filed 2017-04-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312517000053/a20178-kmehrotraceo.htm"
+          },
+          {
+            "companyId": "micron",
+            "id": "s-0000723125-26-000023",
+            "published": "2026-10-09",
+            "title": "Annual report on Form 10-K (filed 2026-10-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+          },
+          {
+            "companyId": "micron",
+            "id": "s-bio-sanjay-mehrotra",
+            "published": null,
+            "title": "Sanjay Mehrotra | Micron",
+            "url": "https://sg.micron.com/about/company/leadership/sanjay-mehrotra"
+          },
+          {
+            "companyId": "micron",
+            "id": "s-micron-ceo-2017",
+            "published": "2017-04-27",
+            "title": "Micron appoints Sanjay Mehrotra as president and chief executive officer",
+            "url": "https://investors.micron.com/news/press-release/2017/Micron-Appoints-Sanjay-Mehrotra-as-President-and-Chief-Executive-Officer-04-27-2017/default.aspx"
+          }
+        ],
+        "start": "2017-05-08",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "morgan-stanley:edward-pick:executive:2024-01-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "morgan-stanley",
+        "end": null,
+        "entryType": "internal",
+        "id": "morgan-stanley:edward-pick:executive:2024-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "edward-pick",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "morgan-stanley",
+            "id": "s-0000895421-26-000086",
+            "published": "2026-02-19",
+            "title": "Annual report on Form 10-K (filed 2026-02-19)",
+            "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm"
+          },
+          {
+            "companyId": "morgan-stanley",
+            "id": "s-edward-pick-appointment",
+            "published": "2023-10-25",
+            "title": "CEO appointment announcement",
+            "url": "https://www.morganstanley.com/press-releases/morgan-stanley-announces-ted-pick-to-become-ceo-on-january-1-202"
+          }
+        ],
+        "start": "2024-01-01",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "morgan-stanley",
+        "end": null,
+        "entryType": "internal",
+        "id": "morgan-stanley:edward-pick:executive:2024-01-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "edward-pick",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "morgan-stanley",
+            "id": "s-0000895421-26-000086",
+            "published": "2026-02-19",
+            "title": "Annual report on Form 10-K (filed 2026-02-19)",
+            "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000086/ms-20251231.htm"
+          },
+          {
+            "companyId": "morgan-stanley",
+            "id": "s-0000950103-23-015457",
+            "published": "2023-10-27",
+            "title": "Form 8-K, Item 5.02 (filed 2023-10-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/895421/000095010323015457/dp201919_8k.htm"
+          },
+          {
+            "companyId": "morgan-stanley",
+            "id": "s-edward-pick-appointment",
+            "published": "2023-10-25",
+            "title": "CEO appointment announcement",
+            "url": "https://www.morganstanley.com/press-releases/morgan-stanley-announces-ted-pick-to-become-ceo-on-january-1-202"
+          }
+        ],
+        "start": "2024-01-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "netflix:ted-sarandos:executive:2020"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "netflix",
+        "end": null,
+        "entryType": null,
+        "id": "netflix:ted-sarandos:executive:2020",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "ted-sarandos",
+        "rawTitle": "co-Chief Executive Officer and President",
+        "sources": [
+          {
+            "companyId": "netflix",
+            "id": "s-0001193125-26-159286",
+            "published": "2026-04-16",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+          }
+        ],
+        "start": "2020",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "netflix:ted-sarandos:executive:2020-07-13"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "netflix",
+        "end": null,
+        "entryType": null,
+        "id": "netflix:ted-sarandos:executive:2020-07-13",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "ted-sarandos",
+        "rawTitle": "co-Chief Executive Officer and President",
+        "sources": [
+          {
+            "companyId": "netflix",
+            "id": "s-0001065280-20-000306",
+            "published": "2020-07-16",
+            "title": "Form 8-K, Item 5.02 (filed 2020-07-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528020000306/nflx-20200716.htm"
+          },
+          {
+            "companyId": "netflix",
+            "id": "s-0001193125-26-159286",
+            "published": "2026-04-16",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+          }
+        ],
+        "start": "2020-07-13",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "nvidia:jensen-huang:executive:1993"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "nvidia",
+        "end": "2026-11-11",
+        "entryType": "founder",
+        "id": "nvidia:jensen-huang:executive:1993",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jensen-huang",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "nvidia",
+            "id": "s-10k-2026",
+            "published": "2026-02-25",
+            "title": "Form 10-K for fiscal year ended January 25, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-8k-2026-11-22",
+            "published": "2026-11-23",
+            "title": "Form 8-K: Jen-Hsun Huang reinstated",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-bio-huang",
+            "published": null,
+            "title": "Jensen Huang",
+            "url": "https://nvidianews.nvidia.com/bios/jensen-huang"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-ir-mgmt",
+            "published": null,
+            "title": "Management Team",
+            "url": "https://investor.nvidia.com/governance/management-team/default.aspx"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-newsroom-bios",
+            "published": null,
+            "title": "Executive Bios",
+            "url": "https://nvidianews.nvidia.com/bios"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-pr-2026-11-23",
+            "published": "2026-11-23",
+            "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-proxy-2026",
+            "published": "2026-05-12",
+            "title": "Definitive Proxy Statement (DEF 14A), 2026 Annual Meeting",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+          }
+        ],
+        "start": "1993",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "nvidia:jensen-huang:executive:1993-04"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "nvidia",
+        "end": "2026-11-11",
+        "entryType": "founder",
+        "id": "nvidia:jensen-huang:executive:1993-04",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jensen-huang",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "nvidia",
+            "id": "s-0001047469-05-016088",
+            "published": "2005-05-31",
+            "title": "DEF 14A proxy statement (filed 2005-05-31)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104746905016088/a2158949zdef14a.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-10k-2026",
+            "published": "2026-02-25",
+            "title": "Form 10-K for fiscal year ended January 25, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-8k-2026-11-22",
+            "published": "2026-11-23",
+            "title": "Form 8-K: Jen-Hsun Huang reinstated",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-bio-huang",
+            "published": null,
+            "title": "Jensen Huang",
+            "url": "https://nvidianews.nvidia.com/bios/jensen-huang"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-ir-mgmt",
+            "published": null,
+            "title": "Management Team",
+            "url": "https://investor.nvidia.com/governance/management-team/default.aspx"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-newsroom-bios",
+            "published": null,
+            "title": "Executive Bios",
+            "url": "https://nvidianews.nvidia.com/bios"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-pr-2026-11-23",
+            "published": "2026-11-23",
+            "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-proxy-2026",
+            "published": "2026-05-12",
+            "title": "Definitive Proxy Statement (DEF 14A), 2026 Annual Meeting",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+          }
+        ],
+        "start": "1993-04",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "nvidia:jensen-huang:executive:2026-11-22"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "nvidia",
+        "end": null,
+        "entryType": "founder",
+        "id": "nvidia:jensen-huang:executive:2026-11-22",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "jensen-huang",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "nvidia",
+            "id": "s-10k-2026",
+            "published": "2026-02-25",
+            "title": "Form 10-K for fiscal year ended January 25, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-8k-2026-11-22",
+            "published": "2026-11-23",
+            "title": "Form 8-K: Jen-Hsun Huang reinstated",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-bio-huang",
+            "published": null,
+            "title": "Jensen Huang",
+            "url": "https://nvidianews.nvidia.com/bios/jensen-huang"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-ir-mgmt",
+            "published": null,
+            "title": "Management Team",
+            "url": "https://investor.nvidia.com/governance/management-team/default.aspx"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-newsroom-bios",
+            "published": null,
+            "title": "Executive Bios",
+            "url": "https://nvidianews.nvidia.com/bios"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-pr-2026-11-23",
+            "published": "2026-11-23",
+            "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-proxy-2026",
+            "published": "2026-05-12",
+            "title": "Definitive Proxy Statement (DEF 14A), 2026 Annual Meeting",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+          }
+        ],
+        "start": "2026-11-22",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "nvidia",
+        "end": null,
+        "entryType": "founder",
+        "id": "nvidia:jensen-huang:executive:2026-11-22",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "jensen-huang",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "nvidia",
+            "id": "s-0001047469-05-016088",
+            "published": "2005-05-31",
+            "title": "DEF 14A proxy statement (filed 2005-05-31)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104746905016088/a2158949zdef14a.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-10k-2026",
+            "published": "2026-02-25",
+            "title": "Form 10-K for fiscal year ended January 25, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-8k-2026-11-22",
+            "published": "2026-11-23",
+            "title": "Form 8-K: Jen-Hsun Huang reinstated",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-bio-huang",
+            "published": null,
+            "title": "Jensen Huang",
+            "url": "https://nvidianews.nvidia.com/bios/jensen-huang"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-ir-mgmt",
+            "published": null,
+            "title": "Management Team",
+            "url": "https://investor.nvidia.com/governance/management-team/default.aspx"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-newsroom-bios",
+            "published": null,
+            "title": "Executive Bios",
+            "url": "https://nvidianews.nvidia.com/bios"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-pr-2026-11-23",
+            "published": "2026-11-23",
+            "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-proxy-2026",
+            "published": "2026-05-12",
+            "title": "Definitive Proxy Statement (DEF 14A), 2026 Annual Meeting",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+          }
+        ],
+        "start": "2026-11-22",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "palantir:alexander-karp:executive:2005"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "palantir",
+        "end": null,
+        "entryType": "founder",
+        "id": "palantir:alexander-karp:executive:2005",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "alexander-karp",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "palantir",
+            "id": "s-0001321655-26-000011",
+            "published": "2026-02-17",
+            "title": "Annual report on Form 10-K (filed 2026-02-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+          }
+        ],
+        "start": "2005",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "palantir",
+        "end": null,
+        "entryType": "founder",
+        "id": "palantir:alexander-karp:executive:2005",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "alexander-karp",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "palantir",
+            "id": "s-0001321655-26-000011",
+            "published": "2026-02-17",
+            "title": "Annual report on Form 10-K (filed 2026-02-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+          },
+          {
+            "companyId": "palantir",
+            "id": "s-0001321655-26-000019",
+            "published": "2026-04-24",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+          }
+        ],
+        "start": "2005",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "pepsico:ramon-laguarta:executive:2018"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "pepsico",
+        "end": null,
+        "entryType": "internal",
+        "id": "pepsico:ramon-laguarta:executive:2018",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "ramon-laguarta",
+        "rawTitle": "Chairman of the Board of Directors and Chief Executive Officer, PepsiCo",
+        "sources": [
+          {
+            "companyId": "pepsico",
+            "id": "s-0000077476-26-000007",
+            "published": "2026-02-03",
+            "title": "Annual report on Form 10-K (filed 2026-02-03)",
+            "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm"
+          }
+        ],
+        "start": "2018",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "pepsico:ramon-laguarta:executive:2018-10-03"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "pepsico",
+        "end": null,
+        "entryType": "internal",
+        "id": "pepsico:ramon-laguarta:executive:2018-10-03",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "ramon-laguarta",
+        "rawTitle": "Chairman of the Board of Directors and Chief Executive Officer, PepsiCo",
+        "sources": [
+          {
+            "companyId": "pepsico",
+            "id": "s-0000077476-18-000057",
+            "published": "2018-08-06",
+            "title": "Form 8-K, Item 5.02 (filed 2018-08-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747618000057/form8-kaugust2018.htm"
+          },
+          {
+            "companyId": "pepsico",
+            "id": "s-0000077476-26-000007",
+            "published": "2026-02-03",
+            "title": "Annual report on Form 10-K (filed 2026-02-03)",
+            "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm"
+          }
+        ],
+        "start": "2018-10-03",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "philip-morris:jacek-olczak:executive:2021-05-05"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "philip-morris",
+        "end": null,
+        "entryType": "internal",
+        "id": "philip-morris:jacek-olczak:executive:2021-05-05",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "jacek-olczak",
+        "rawTitle": "Director and Group CEO",
+        "sources": [
+          {
+            "companyId": "philip-morris",
+            "id": "s-0001628280-26-005939",
+            "published": "2026-02-06",
+            "title": "Annual report on Form 10-K (filed 2026-02-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005939/pm-20251231.htm"
+          },
+          {
+            "companyId": "philip-morris",
+            "id": "s-0001628280-26-021169",
+            "published": "2026-03-26",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026021169/pmi-20260325.htm"
+          },
+          {
+            "companyId": "philip-morris",
+            "id": "s-pmi-ceo-2021",
+            "published": "2021-05-05",
+            "title": "Philip Morris International appoints Jacek Olczak CEO",
+            "url": "https://www.pmi.com/content/dam/pmicom/markets/czech-republic/docs/news-en/05-05-2021-tz---philip-morris-international-appoints-jacek-olczak-chief-executive-officer.pdf#page=1"
+          }
+        ],
+        "start": "2021-05-05",
+        "tier": 0
+      },
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "philip-morris",
+        "end": null,
+        "entryType": "internal",
+        "id": "philip-morris:jacek-olczak:executive:2021-05-05",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "jacek-olczak",
+        "rawTitle": "Director and Group CEO",
+        "sources": [
+          {
+            "companyId": "philip-morris",
+            "id": "s-0001413329-21-000010",
+            "published": "2021-02-09",
+            "title": "Form 8-K, Item 5.02 (filed 2021-02-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332921000010/pm-20210203.htm"
+          },
+          {
+            "companyId": "philip-morris",
+            "id": "s-0001628280-26-005939",
+            "published": "2026-02-06",
+            "title": "Annual report on Form 10-K (filed 2026-02-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026005939/pm-20251231.htm"
+          },
+          {
+            "companyId": "philip-morris",
+            "id": "s-0001628280-26-021169",
+            "published": "2026-03-26",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1413329/000162828026021169/pmi-20260325.htm"
+          },
+          {
+            "companyId": "philip-morris",
+            "id": "s-pmi-ceo-2021",
+            "published": "2021-05-05",
+            "title": "Philip Morris International appoints Jacek Olczak CEO",
+            "url": "https://www.pmi.com/content/dam/pmicom/markets/czech-republic/docs/news-en/05-05-2021-tz---philip-morris-international-appoints-jacek-olczak-chief-executive-officer.pdf#page=1"
+          }
+        ],
+        "start": "2021-05-05",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "procter-gamble:shailesh-jejurikar:executive:2026-01"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "procter-gamble",
+        "end": null,
+        "entryType": "internal",
+        "id": "procter-gamble:shailesh-jejurikar:executive:2026-01",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "shailesh-jejurikar",
+        "rawTitle": "Chairman of the Board, President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-25-000061",
+            "published": "2025-07-28",
+            "title": "Form 8-K, Item 5.02 (filed 2025-07-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000061/ceotransition.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-26-000103",
+            "published": "2026-08-04",
+            "title": "Annual report on Form 10-K (filed 2026-08-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-bio-shailesh-jejurikar",
+            "published": null,
+            "title": "Shailesh G. Jejurikar | Procter & Gamble",
+            "url": "https://us.pg.com/leadership-team/shailesh-jejurikar/"
+          }
+        ],
+        "start": "2026-01",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "procter-gamble:shailesh-jejurikar:executive:2026-01-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "procter-gamble",
+        "end": null,
+        "entryType": "internal",
+        "id": "procter-gamble:shailesh-jejurikar:executive:2026-01-01",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "shailesh-jejurikar",
+        "rawTitle": "Chairman of the Board, President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-25-000061",
+            "published": "2025-07-28",
+            "title": "Form 8-K, Item 5.02 (filed 2025-07-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000061/ceotransition.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-26-000103",
+            "published": "2026-08-04",
+            "title": "Annual report on Form 10-K (filed 2026-08-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/pg-20260630.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-bio-shailesh-jejurikar",
+            "published": null,
+            "title": "Shailesh G. Jejurikar | Procter & Gamble",
+            "url": "https://us.pg.com/leadership-team/shailesh-jejurikar/"
+          }
+        ],
+        "start": "2026-01-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "salesforce:marc-benioff:executive:2001"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "salesforce",
+        "end": null,
+        "entryType": "founder",
+        "id": "salesforce:marc-benioff:executive:2001",
+        "observedOn": "2026-12-22",
+        "originalTitle": null,
+        "personId": "marc-benioff",
+        "rawTitle": "Chair of the Board, CEO and co-Founder",
+        "sources": [
+          {
+            "companyId": "salesforce",
+            "id": "s-0001108524-26-000060",
+            "published": "2026-03-02",
+            "title": "Annual report on Form 10-K (filed 2026-03-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm"
+          },
+          {
+            "companyId": "salesforce",
+            "id": "s-0001108524-26-000085",
+            "published": "2026-04-16",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm"
+          }
+        ],
+        "start": "2001",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "salesforce:marc-benioff:executive:2001-11"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "salesforce",
+        "end": null,
+        "entryType": "founder",
+        "id": "salesforce:marc-benioff:executive:2001-11",
+        "observedOn": "2026-12-22",
+        "originalTitle": null,
+        "personId": "marc-benioff",
+        "rawTitle": "Chair of the Board, CEO and co-Founder",
+        "sources": [
+          {
+            "companyId": "salesforce",
+            "id": "s-0001108524-26-000060",
+            "published": "2026-03-02",
+            "title": "Annual report on Form 10-K (filed 2026-03-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm"
+          },
+          {
+            "companyId": "salesforce",
+            "id": "s-0001108524-26-000085",
+            "published": "2026-04-16",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm"
+          },
+          {
+            "companyId": "salesforce",
+            "id": "s-0001193125-10-113037",
+            "published": "2010-05-07",
+            "title": "DEF 14A proxy statement (filed 2010-05-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1108524/000119312510113037/ddef14a.htm"
+          }
+        ],
+        "start": "2001-11",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "smurfit-westrock:anthony-smurfit:executive:2024"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "smurfit-westrock",
+        "end": null,
+        "entryType": null,
+        "id": "smurfit-westrock:anthony-smurfit:executive:2024",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "anthony-smurfit",
+        "rawTitle": "President & Group Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "smurfit-westrock",
+            "id": "s-0001628280-26-012555",
+            "published": "2026-02-27",
+            "title": "Annual report on Form 10-K (filed 2026-02-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/2005951/000162828026012555/smur-20251231.htm"
+          }
+        ],
+        "start": "2024",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "smurfit-westrock:anthony-smurfit:executive:2024-07-05"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "smurfit-westrock",
+        "end": null,
+        "entryType": null,
+        "id": "smurfit-westrock:anthony-smurfit:executive:2024-07-05",
+        "observedOn": "2026-12-01",
+        "originalTitle": null,
+        "personId": "anthony-smurfit",
+        "rawTitle": "President & Group Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "smurfit-westrock",
+            "id": "s-0001104659-24-078355",
+            "published": "2024-07-08",
+            "title": "Form 8-K, Item 5.02 (filed 2024-07-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/2005951/000110465924078355/tm2418700d1_8k.htm"
+          },
+          {
+            "companyId": "smurfit-westrock",
+            "id": "s-0001628280-26-012555",
+            "published": "2026-02-27",
+            "title": "Annual report on Form 10-K (filed 2026-02-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/2005951/000162828026012555/smur-20251231.htm"
+          }
+        ],
+        "start": "2024-07-05",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "texas-instruments:haviv-ilan:executive:2023"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "texas-instruments",
+        "end": null,
+        "entryType": null,
+        "id": "texas-instruments:haviv-ilan:executive:2023",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "haviv-ilan",
+        "rawTitle": "Director, Chairman of the Board, President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "texas-instruments",
+            "id": "s-0000097476-26-000059",
+            "published": "2026-02-06",
+            "title": "Annual report on Form 10-K (filed 2026-02-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm"
+          }
+        ],
+        "start": "2023",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "texas-instruments:haviv-ilan:executive:2023-04-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "texas-instruments",
+        "end": null,
+        "entryType": null,
+        "id": "texas-instruments:haviv-ilan:executive:2023-04-01",
+        "observedOn": "2026-11-28",
+        "originalTitle": null,
+        "personId": "haviv-ilan",
+        "rawTitle": "Director, Chairman of the Board, President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "texas-instruments",
+            "id": "s-0000097476-26-000059",
+            "published": "2026-02-06",
+            "title": "Annual report on Form 10-K (filed 2026-02-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000059/txn-20251231.htm"
+          },
+          {
+            "companyId": "texas-instruments",
+            "id": "s-0001193125-23-011991",
+            "published": "2023-01-20",
+            "title": "Form 8-K, Item 5.02 (filed 2023-01-20)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97476/000119312523011991/d398525d8k.htm"
+          }
+        ],
+        "start": "2023-04-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "thermo-fisher-scientific:marc-casper:executive:2009"
+      ],
+      "before": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "thermo-fisher-scientific",
+        "end": null,
+        "entryType": null,
+        "id": "thermo-fisher-scientific:marc-casper:executive:2009",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "marc-casper",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0000097745-26-000018",
+            "published": "2026-02-26",
+            "title": "Annual report on Form 10-K (filed 2026-02-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm"
+          },
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0001140361-26-000871",
+            "published": "2026-01-12",
+            "title": "Form 8-K, Item 5.02 (filed 2026-01-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000114036126000871/ef20062683_8k.htm"
+          }
+        ],
+        "start": "2009",
+        "tier": 0
+      },
+      "after": null
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "thermo-fisher-scientific:marc-casper:executive:2009-10-15"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "thermo-fisher-scientific",
+        "end": null,
+        "entryType": null,
+        "id": "thermo-fisher-scientific:marc-casper:executive:2009-10-15",
+        "observedOn": "2026-12-21",
+        "originalTitle": null,
+        "personId": "marc-casper",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0000097745-26-000018",
+            "published": "2026-02-26",
+            "title": "Annual report on Form 10-K (filed 2026-02-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/tmo-20251231.htm"
+          },
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0000950123-09-043313",
+            "published": "2009-09-15",
+            "title": "Form 8-K, Item 5.02 (filed 2009-09-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000095012309043313/b77241e8vk.htm"
+          },
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0001140361-26-000871",
+            "published": "2026-01-12",
+            "title": "Form 8-K, Item 5.02 (filed 2026-01-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000114036126000871/ef20062683_8k.htm"
+          }
+        ],
+        "start": "2009-10-15",
+        "tier": 0
+      }
+    }
+  ],
+  "digest": "8fa1c431093e6879d04ac43642386b13c2c76164d912e741def9579a34efcf83"
+}
