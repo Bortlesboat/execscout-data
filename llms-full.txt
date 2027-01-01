@@ -7,9 +7,9 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 
 - S&P 500 CEO changes (2026): **61** in effect across 57 companies; **22** announced still to come (https://execscout.org/sp500/ceo-changes).
 - S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes (https://execscout.org/sp500/say-on-pay).
-- S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,809 nominees (https://execscout.org/sp500/director-votes).
+- S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees (https://execscout.org/sp500/director-votes).
 - S&P 500 CEO pay: median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
-- Board interlocks: **805** directors on 2+ boards (**118** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
+- Board interlocks: **828** directors on 2+ boards (**122** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
 
 ## Upcoming S&P 500 CEO Handovers (22)
 
@@ -110,7 +110,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | Blackstone (BX) | Stephen A. Schwarzman | $125.6M | 457:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm) |
 | Goldman Sachs (GS) | David Solomon | $118.9M | 740:1 | 70.6% | [SEC](https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm) |
 | Citigroup (C) | Jane Fraser | $95.8M | 1309:1 | 60.4% | [SEC](https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm) |
-| Wells Fargo (WFC) | Charles W. Scharf | $94.5M | 1152:1 | 65.9% | [SEC](https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm) |
+| Wells Fargo (WFC) | Charlie Scharf | $94.5M | 1152:1 | 65.9% | [SEC](https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm) |
 | Intel (INTC) | Lip-Bu Tan | $93.0M | 812:1 | 86.9% | [SEC](https://www.sec.gov/Archives/edgar/data/50863/000005086326000066/intc-20260323.htm) |
 | Microsoft (MSFT) | Satya Nadella | $90.6M | 421:1 | 88.5% | [SEC](https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm) |
 | KKR & Co. (KKR) | Joseph Y. Bae | $84.3M | 392:1 | — | [SEC](https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm) |
@@ -137,7 +137,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | [Kelly J. Grier](https://execscout.org/att/people/kelly-grier) | 4 | AT&T (T); Booking Holdings (BKNG); CDW (CDW); Illinois Tool Works (ITW) |
 | [Lori J. Ryerkerk](https://execscout.org/eaton/people/lori-ryerkerk) | 4 | Eaton Corporation (ETN); Norfolk Southern (NSC); Cencora (COR); International Paper (IP) |
 | [Marianne C. Brown](https://execscout.org/charles-schwab/people/marianne-brown) | 4 | Charles Schwab (SCHW); IBM (IBM); Akamai Technologies (AKAM); Northrop Grumman (NOC) |
-| [Marissa A. Mayer](https://execscout.org/att/people/marissa-mayer-att) | 4 | AT&T (T); Walmart (WMT); Hilton Worldwide (HLT); Starbucks (SBUX) |
+| [Marissa A. Mayer](https://execscout.org/att/people/marissa-mayer) | 4 | AT&T (T); Walmart (WMT); Hilton Worldwide (HLT); Starbucks (SBUX) |
 | [Mark A. Weinberger](https://execscout.org/johnson-johnson/people/mark-weinberger) | 4 | Johnson & Johnson (JNJ); JPMorgan Chase (JPM); Saudi Aramco (2222); MetLife (MET) |
 | [Mark Blinn](https://execscout.org/texas-instruments/people/mark-blinn) | 4 | Texas Instruments (TXN); Emerson Electric (EMR); Globe Life (GL); Qnity Electronics (Q) |
 | [Mary Hogan Preusse](https://execscout.org/digital-realty#mary-hogan-preusse) | 4 | Digital Realty (DLR); Host Hotels & Resorts (HST); Kimco Realty (KIM); Realty Income (O) |
@@ -146,15 +146,18 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | [Nelda J. Connors](https://execscout.org/conocophillips/people/nelda-connors) | 4 | ConocoPhillips (COP); Carnival (CCL); Otis Worldwide (OTIS); Zebra Technologies (ZBRA) |
 | [Patricia F. Russo](https://execscout.org/merck/people/patricia-russo) | 4 | Merck (MRK); General Motors (GM); Hewlett Packard Enterprise (HPE); KKR & Co. (KKR) |
 | [Teri L. List](https://execscout.org/danaher/people/teri-list) | 4 | Danaher Corporation (DHR); Lululemon (LULU); Microsoft (MSFT); Visa (V) |
-| [Abhijit Y. Talwalkar](https://execscout.org/lam-research/people/abhijit-talwalkar) | 3 | Lam Research (LRCX); AMD (AMD); TE Connectivity (TEL) |
+| [Abhi Talwalkar](https://execscout.org/lam-research/people/abhi-talwalkar) | 3 | Lam Research (LRCX); AMD (AMD); TE Connectivity (TEL) |
 | [Alex Gorsky](https://execscout.org/ibm/people/alex-gorsky) | 3 | IBM (IBM); Apple (AAPL); JPMorgan Chase (JPM) |
 | [Alfred W. Zollar](https://execscout.org/ibm/people/alfred-zollar) | 3 | IBM (IBM); BNY Mellon (BNY); Nasdaq (NDAQ) |
 | [Amy L. Chang](https://execscout.org/procter-gamble/people/amy-chang) | 3 | Procter & Gamble (PG); Salesforce (CRM); Walt Disney (DIS) |
 | [Anders Gustafsson](https://execscout.org/international-paper#anders-gustafsson) | 3 | International Paper (IP); NetApp (NTAP); Zebra Technologies (ZBRA) |
+| [Andrew Campion](https://execscout.org/skydance#andrew-campion) | 3 | Skydance (SKYD); Starbucks (SBUX); Williams-Sonoma (WSM) |
 | [Anne Gates](https://execscout.org/kroger#anne-gates) | 3 | Kroger (KR); Raymond James Financial (RJF); Tapestry (TPR) |
 | [Anthony R. Foxx](https://execscout.org/cdw#anthony-r-foxx) | 3 | CDW (CDW); Martin Marietta Materials (MLM); NXP Semiconductors (NXPI) |
 | [Arnold Donald](https://execscout.org/salesforce/people/arnold-donald) | 3 | Salesforce (CRM); Bank of America (BAC); GE Vernova (GEV) |
 | [Bertram L. Scott](https://execscout.org/lowes/people/bertram-scott) | 3 | Lowe's (LOW); Becton Dickinson (BDX); Dollar Tree (DLTR) |
+| [Bob Moritz](https://execscout.org/sp-global/people/robert-moritz) | 3 | S&P Global (SPGI); Walmart (WMT); Northern Trust (NTRS) |
+| [Bob Swan](https://execscout.org/micron/people/robert-swan) | 3 | Micron (MU); Automatic Data Processing (ADP); Nike (NKE) |
 | [Carla A. Harris](https://execscout.org/walmart/people/carla-harris) | 3 | Walmart (WMT); Cummins (CMI); MetLife (MET) |
 | [Carmine Di Sibio](https://execscout.org/microsoft/people/carmine-sibio) | 3 | Microsoft (MSFT); PayPal (PYPL); Prudential Financial (PRU) |
 | [Cesar Conde](https://execscout.org/pepsico/people/cesar-conde) | 3 | PepsiCo (PEP); Walmart (WMT); Ralph Lauren (RL) |
@@ -169,6 +172,3 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | [David T. Seaton](https://execscout.org/conocophillips/people/david-seaton) | 3 | ConocoPhillips (COP); Newmont (NEM); The Mosaic Company (MOS) |
 | [Dawn C. Willoughby](https://execscout.org/international-flavors-fragrances#dawn-c-willoughby) | 3 | International Flavors & Fragrances (IFF); TE Connectivity (TEL); The J.M. Smucker Company (SJM) |
 | [Debra A. Sandler](https://execscout.org/archer-daniels-midland#debra-a-sandler) | 3 | Archer Daniels Midland (ADM); Dollar General (DG); Keurig Dr Pepper (KDP) |
-| [Debra L. Reed-Klages](https://execscout.org/caterpillar/people/debra-reed-klages) | 3 | Caterpillar (CAT); Chevron (CVX); Lockheed Martin (LMT) |
-| [Derek T. Kan](https://execscout.org/toll-brothers/people/derek-kan) | 3 | Toll Brothers (TOL); Fortinet (FTNT); Globe Life (GL) |
-| [Derica W. Rice](https://execscout.org/walt-disney/people/derica-rice) | 3 | Walt Disney (DIS); Bristol Myers Squibb (BMY); Target (TGT) |

@@ -16,7 +16,7 @@ Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median p
 | Blackstone (BX) | Stephen A. Schwarzman | $125.6M | 457:1 | $275,000 | — | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm) |
 | Goldman Sachs (GS) | David Solomon | $118.9M | 740:1 | $160,667 | 70.6% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/886982/000119312526117433/gs-20260319.htm) |
 | Citigroup (C) | Jane Fraser | $95.8M | 1309:1 | $73,145 | 60.4% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm) |
-| Wells Fargo (WFC) | Charles W. Scharf | $94.5M | 1152:1 | $82,044 | 65.9% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm) |
+| Wells Fargo (WFC) | Charlie Scharf | $94.5M | 1152:1 | $82,044 | 65.9% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/72971/000007297126000200/wfc-20260318.htm) |
 | Intel (INTC) | Lip-Bu Tan | $93.0M | 812:1 | $114,900 | 86.9% | 2025-12-27 | [Filing](https://www.sec.gov/Archives/edgar/data/50863/000005086326000066/intc-20260323.htm) |
 | Microsoft (MSFT) | Satya Nadella | $90.6M | 421:1 | $215,057 | 88.5% | 2026-06-30 | [Filing](https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm) |
 | KKR & Co. (KKR) | Joseph Y. Bae | $84.3M | 392:1 | $210,000 | — | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/kkr-20251231.htm) |
@@ -40,20 +40,20 @@ Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median p
 | Netflix (NFLX) | Ted Sarandos | $53.9M | 255:1 | $211,201 | 83.7% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm) |
 | ServiceNow (NOW) | William R. McDermott | $51.6M | 251:1 | $205,259 | 85.5% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm) |
 | Adobe (ADBE) | Shantanu Narayen | $51.2M | 217:1 | $235,989 | 50.7% | 2025-11-28 | [Filing](https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm) |
-| T-Mobile US (TMUS) | G. Michael Sievert | $50.4M | 499:1 | $76,141 | 73.3% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm) |
+| T-Mobile US (TMUS) | Mike Sievert | $50.4M | 499:1 | $76,141 | 73.3% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm) |
 | Salesforce (CRM) | Marc Benioff | $49.4M | 296:1 | $166,753 | 80.8% | 2026-01-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm) |
-| Cisco (CSCO) | Charles H. Robbins | $48.5M | 217:1 | $223,675 | 92.9% | 2026-07-25 | [Filing](https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm) |
+| Cisco (CSCO) | Chuck Robbins | $48.5M | 217:1 | $223,675 | 92.9% | 2026-07-25 | [Filing](https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/csco-20261029.htm) |
 | American Express (AXP) | Stephen J. Squeri | $46.2M | 814:1 | $56,827 | 93.3% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/4962/000110465926034163/tm2519434-8_def14a.htm) |
 | Walt Disney (DIS) | Robert A. Iger | $45.8M | 805:1 | $56,932 | 85.7% | 2025-09-27 | [Filing](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000013/dis-20260122.htm) |
-| GE Aerospace (GE) | H. Lawrence Culp, Jr. | $45.6M | 486:1 | $93,873 | 96.5% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm) |
+| GE Aerospace (GE) | Larry Culp | $45.6M | 486:1 | $93,873 | 96.5% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm) |
 | Flex (FLEX) | Revathi Advaithi | $44.4M | 3431:1 | $12,939 | 74.1% | 2026-03-31 | [Filing](https://www.sec.gov/Archives/edgar/data/866374/000130817926000365/flex015484-def14a.htm) |
-| JPMorgan Chase (JPM) | James Dimon | $40.6M | 363:1 | $111,905 | 92.7% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm) |
+| JPMorgan Chase (JPM) | Jamie Dimon | $40.6M | 363:1 | $111,905 | 92.7% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm) |
 | Microchip Technology (MCHP) | Steve Sanghi | $40.5M | 698:1 | $58,020 | 82.6% | 2026-03-31 | [Filing](https://www.sec.gov/Archives/edgar/data/827054/000082705426000026/mchp-20260701.htm) |
 | Lam Research (LRCX) | Timothy M. Archer | $40.4M | 500:1 | $80,764 | 93.4% | 2026-06-28 | [Filing](https://www.sec.gov/Archives/edgar/data/707549/000070754926000047/lrcx-20260924.htm) |
 | Micron (MU) | Sanjay Mehrotra | $39.7M | 377:1 | $105,482 | — | 2026-09-03 | [Filing](https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm) |
 | IBM (IBM) | Arvind Krishna | $38.0M | 765:1 | $49,630 | 94.2% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm) |
-| BlackRock (BLK) | Laurence D. Fink | $37.7M | 245:1 | $153,770 | 65.0% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm) |
-| Morgan Stanley (MS) | Edward Pick | $37.2M | 273:1 | $136,396 | 95.8% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm) |
+| BlackRock (BLK) | Larry Fink | $37.7M | 245:1 | $153,770 | 65.0% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/2012383/000130817926000262/ny-20260410.htm) |
+| Morgan Stanley (MS) | Ted Pick | $37.2M | 273:1 | $136,396 | 95.8% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/895421/000114036126012975/ny20058185x1_def14a.htm) |
 | Okta (OKTA) | Todd McKinnon | $36.8M | 179:1 | $205,371 | 75.9% | 2026-01-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000036/okta-20260507.htm) |
 | Intuit (INTU) | Sasan K. Goodarzi | $36.8M | 158:1 | $232,335 | — | 2026-07-31 | [Filing](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm) |
 | Visa (V) | Ryan McInerney | $36.7M | 245:1 | $150,075 | — | 2026-09-30 | [Filing](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) |
@@ -70,7 +70,7 @@ Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median p
 | Comcast (CMCSA) | Brian L. Roberts | $35.1M | 381:1 | $92,390 | 58.4% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000119312526177138/cmcsa-20260424.htm) |
 | Darden Restaurants (DRI) | Ricardo Cardenas | $34.8M | 1468:1 | $23,712 | 90.9% | 2026-05-31 | [Filing](https://www.sec.gov/Archives/edgar/data/940944/000119312526342023/dri-20260804.htm) |
 | Motorola Solutions (MSI) | Gregory Q. Brown | $34.5M | 322:1 | $106,940 | 91.5% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/68505/000119312526139004/d50373ddef14a.htm) |
-| Verizon (VZ) | Daniel Schulman | $34.3M | 248:1 | $154,605 | 87.1% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm) |
+| Verizon (VZ) | Dan Schulman | $34.3M | 248:1 | $154,605 | 87.1% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/732712/000130817926000210/vz014688_def14a.htm) |
 | Valero Energy (VLO) | R. Lane Riggs | $34.2M | 162:1 | $211,035 | 92.6% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1035002/000162828026019806/vlo-20260318.htm) |
 | Emerson Electric (EMR) | Surendralal L. Karsanbhai | $34.0M | 616:1 | $55,252 | — | 2026-09-30 | [Filing](https://www.sec.gov/Archives/edgar/data/32604/000003260426000059/emr-20261211.htm) |
 | Tapestry (TPR) | Joanne Crevoiserat | $34.0M | 1076:1 | $31,573 | 83.4% | 2026-06-27 | [Filing](https://www.sec.gov/Archives/edgar/data/1116132/000111613226000024/tpr-20260924.htm) |

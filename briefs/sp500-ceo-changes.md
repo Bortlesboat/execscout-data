@@ -69,7 +69,7 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | Charles River Laboratories (CRL) | Birgit Girshick | James C. Foster | inside | 2026-05-05 | Director | [Filing](https://www.sec.gov/Archives/edgar/data/1100682/000162828026001603/crl-20260108.htm) |
 | NRG Energy (NRG) | Robert J. Gaudette | Lawrence S. Coben | inside | 2026-04-30 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1013871/000110465926052882/tm2612875d2_8ka.htm) |
 | Constellation Brands (STZ) | Nicholas I. Fink | William A. Newlands | board | 2026-04-13 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/16918/000119312526048815/d31913d8k.htm) |
-| Public Storage (PSA) | H. Thomas Boyle | Joseph D. Russell, Jr. | inside | 2026-04-01 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1393311/000119312526048660/d793613d8k.htm) |
+| Public Storage (PSA) | Tom Boyle | Joseph D. Russell, Jr. | inside | 2026-04-01 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1393311/000119312526048660/d793613d8k.htm) |
 | Coca-Cola (KO) | Henrique Braun | James Quincey | inside | 2026-03-31 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/21344/000155278125000454/e25454_ko-8k.htm) |
 | Camden Property Trust (CPT) | Alexander J. Jessett | Richard J. Campo | inside | 2026-03-24 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/906345/000119312526127725/d55686d8k.htm) |
 | Simon Property Group (SPG) | Eli Simon | David Simon | inside | 2026-03-23 | Died | [Filing](https://www.sec.gov/Archives/edgar/data/1063761/000110465926033931/tm269613d1_8k.htm) |
@@ -86,10 +86,10 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | Target (TGT) | Michael J. Fiddelke | Brian C. Cornell | inside | 2026-02-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm) |
 | Walmart (WMT) | John R. Furner | Doug McMillon | inside | 2026-02-01 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm) |
 | Lululemon (LULU) | Meghan Frank and André Maestrini | Calvin R. McDonald | inside | 2026-01-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251203.htm) |
-| CF Industries (CF) | Christopher D. Bohn | W. Anthony Will | inside | 2026-01-04 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465925088076/tm2525251d1_8k.htm) |
+| CF Industries (CF) | Christopher D. Bohn | Tony Will | inside | 2026-01-04 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465925088076/tm2525251d1_8k.htm) |
 | Textron (TXT) | Lisa M. Atherton | Scott C. Donnelly | inside | 2026-01-04 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm) |
 | Comcast (CMCSA) | Michael J. Cavanagh | — | inside | 2026-01-02 | — | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm) |
-| Berkshire Hathaway (BRK-B) | Gregory E. Abel | Warren E. Buffett | inside | 2026-01-01 | Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310d8k.htm) |
+| Berkshire Hathaway (BRK-B) | Greg Abel | Warren E. Buffett | inside | 2026-01-01 | Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1067983/000119312525115695/d28310d8k.htm) |
 | Dexcom (DXCM) | Jacob S. Leach | Kevin R. Sayer | inside | 2026-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1093557/000109355725000241/dxcm-20250725.htm) |
 | Kraft Heinz (KHC) | Steve Cahillane | Carlos Abrams-Rivera | outside | 2026-01-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1637459/000119312525319938/d95367d8k.htm) |
 | Newmont (NEM) | Natascha Viljoen | Tom Palmer | inside | 2026-01-01 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1164727/000110465925094520/tm2527102d1_8k.htm) |
