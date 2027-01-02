@@ -12,7 +12,7 @@ const { values: opts } = parseArgs({ options: {
   dist: { type: 'string' }, files: { type: 'boolean' },
 } });
 assert.ok(!opts.write || (!opts.dist && !opts.files), 'Only a live sync can write');
-const lists = ['ceo-changes', 'ceo-pay', 'ceo-tenure', 'director-votes', 'say-on-pay'];
+const lists = ['ceo-changes', 'cfo-changes', 'ceo-pay', 'ceo-tenure', 'director-votes', 'say-on-pay'];
 const paths = {
   'feeds/daily.atom': '/feeds/daily.atom',
   'assets/daily-brief.svg': '/api/v1/daily-brief.svg',
@@ -25,10 +25,10 @@ const paths = {
 };
 for (const id of lists) paths[`briefs/sp500-${id}.md`] = `/sp500/${id}.md`;
 for (const id of ['manifest', 'daily-brief', 'daily-edition', 'companies', 'persons', 'people-index',
-  'sectors', 'screener', 'sp500/governance-almanac', 'sp500/ceo-tenure', ...tracked]) {
+  'sectors', 'screener', 'changes', 'sp500/governance-almanac', 'sp500/ceo-tenure', 'sp500/cfo-changes', ...tracked]) {
   paths[`data/${id}.json`] = `/api/v1/${id}.json`;
 }
-for (const id of ['interlocks', 'committee-chairs', ...lists.map(id => 'sp500/' + id)]) {
+for (const id of ['changes', 'interlocks', 'committee-chairs', ...lists.map(id => 'sp500/' + id)]) {
   paths[`data/${id}.csv`] = `/api/v1/${id}.csv`;
 }
 
@@ -43,13 +43,15 @@ async function download(path) {
   return Buffer.from(await res.arrayBuffer()).toString('utf8');
 }
 
-function validate(files) {
+/** `before` is the copy in the repository: a file just added to the list isn't there until its first sync. */
+function validate(files, before = false) {
   const manifest = JSON.parse(files['data/manifest.json']);
   assert.equal(manifest.schemaVersion, 1);
   const tables = {};
   const json = {};
   for (const [name, path] of Object.entries(paths)) {
     const text = files[name];
+    if (before && text === undefined && !tracked.some(id => name === `data/${id}.json`)) continue;
     assert.ok(text?.trim() && !/^\s*(?:<!doctype html|<html)/i.test(text), name);
     if (!name.endsWith('.json') || name === 'data/manifest.json') continue;
     const meta = manifest.datasets.find(item => item.path === path);
@@ -125,7 +127,7 @@ if (opts.files) {
   }
   const previous = existing['data/daily-brief.json'];
   if (previous) assert.ok(asOf >= JSON.parse(previous).asOf, 'Refusing an older edition');
-  const prior = last ? validate(existing).current : null;
+  const prior = last ? validate(existing, true).current : null;
   const entry = nextEntry(asOf, current, last, prior);
   const changed = Object.keys(paths).filter(name => existing[name]?.replaceAll('\r\n', '\n') !== incoming[name]);
   console.log(JSON.stringify({ asOf, files: Object.keys(paths).length, changed,
