@@ -45,6 +45,28 @@ that edition: they say something about the file, not about a company.
 Routine rechecks, elapsed tenure and display order do not count as changes. The rolling
 news feed and daily graphic stay in Git history. Days without a sync have no entry.
 
+## Follow one correction
+
+On January 2, 2027 one row of the pay votes changed: Copart, meeting of December 1, 2026.
+
+1. The [report on the vote of 2025](https://www.sec.gov/Archives/edgar/data/900075/000119312525315830/d53415d8k.htm)
+   gives 770,518,442 votes for, 63,624,957 against and 1,744,104 "withheld". The list counted
+   withheld as against, so `previous` was 92.1797.
+2. The [report of 2026](https://www.sec.gov/Archives/edgar/data/900075/000119312526489724/d191794d8k.htm)
+   calls the same column "Abstentions". Abstentions don't count in `support`. That makes
+   770,518,442 ÷ (770,518,442 + 63,624,957) = 92.3724%.
+3. [ledger/2027-01-02.005.json](../ledger/2027-01-02.005.json) has the row before and after.
+   `previous` and `change` are new, the key is the same.
+
+## A question without an answer
+
+Jonathan Biller was the chief legal officer of Vertex. The annual report of February 13, 2026
+still names him. His successor's [first insider form](https://www.sec.gov/Archives/edgar/data/875320/000087532026000132/xslF345X02/wk-form3_1772574110.xml)
+puts her in the office on March 1, and we found no filing that announces the change. The record
+`vertex-pharmaceuticals:jonathan-biller:executive:departure:2026-03-01` in
+[data/changes.json](../data/changes.json) rests on that form and says so in `detail`. A field stays
+empty where nothing gives its value. If you know a source, [send it](https://github.com/Bortlesboat/execscout-data/issues/new?template=data-correction.yml).
+
 ## Reproduce an edition
 
 Use Node 22 in a clean checkout. The first command previews changes without writing.
