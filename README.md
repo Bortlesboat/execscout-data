@@ -197,7 +197,7 @@ codex mcp add execscout --url https://execscout.org/mcp
 | `get_governance_radar` | Filter dated, sourced signals by company or by pay committees, succession, bylaws, votes or insider purchases. |
 | `get_daily_brief` | Get the latest daily SEC filing wire (CEO transitions, executive moves, board appointments/exits, shareholder vote revolts, open-market Form 4 buys, governance watch events), imminent CEO handover countdowns, and lowest 2026 shareholder votes. |
 
-See [mcp/README.md](mcp/README.md) for full client setup and curl examples, or run `node examples/mcp_client.mjs` / `python examples/mcp_python.py`.
+See [mcp/README.md](mcp/README.md) for full client setup and curl examples, or run `node examples/mcp_client.mjs` / `python examples/mcp_python.py`. With LangChain: [`examples/mcp_langchain.py`](examples/mcp_langchain.py).
 
 ---
 
