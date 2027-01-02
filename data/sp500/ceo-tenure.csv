@@ -50,7 +50,7 @@ BRO,Brown & Brown,brown-brown,Financials,47,J. Powell Brown,j-powell-brown,CEO,2
 TMO,Thermo Fisher Scientific,thermo-fisher-scientific,Health Care,49,Marc N. Casper,marc-casper,CEO,2009-10-15,17.2,true,,,https://www.sec.gov/Archives/edgar/data/97745/000095012309043313/b77241e8vk.htm,
 BAC,Bank of America,bank-of-america,Financials,50,Brian T. Moynihan,brian-moynihan,CEO,2010-01-01,17,true,,,https://www.sec.gov/Archives/edgar/data/70858/000095012309071521/g21601e8vk.htm,
 MLM,Martin Marietta Materials,martin-marietta-materials,Materials,50,C. Howard Nye,c-howard-nye,CEO,2010-01-01,17,true,,,https://www.sec.gov/Archives/edgar/data/916076/000095012309061522/g21229e8vk.htm,c-howard-nye
-WSM,Williams-Sonoma,williams-sonoma,Consumer Discretionary,52,Laura Alber,laura-alber,CEO,2010-05-26,16.5,false,,,https://www.sec.gov/Archives/edgar/data/719955/000095013010002652/d8k.htm,laura-alber
+WSM,Williams-Sonoma,williams-sonoma,Consumer Discretionary,52,Laura Alber,laura-alber,CEO,2010-05-26,16.6,false,,,https://www.sec.gov/Archives/edgar/data/719955/000095013010002652/d8k.htm,laura-alber
 DDOG,Datadog,datadog,Information Technology,53,Olivier Pomel,olivier-pomel,CEO,2010-06,16.5,false,,,https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/ddog-20260429.htm,
 PKG,Packaging Corporation of America,packaging-corporation-of-america,Materials,54,Mark W. Kowlzan,mark-w-kowlzan,CEO,2010-07,16.4,true,,,https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm,mark-w-kowlzan
 EME,Emcor,emcor,Industrials,55,Anthony J. Guzzi,anthony-j-guzzi,CEO,2011-01,15.9,true,,,https://www.sec.gov/Archives/edgar/data/105634/000114036126015809/ny20062562x1_def14a.htm,anthony-j-guzzi
@@ -88,7 +88,7 @@ APTV,Aptiv,aptiv,Consumer Discretionary,86,Kevin P. Clark,kevin-p-clark,CEO,2015
 NTAP,NetApp,netapp,Information Technology,87,George Kurian,george-kurian,CEO,2015-06-01,11.5,false,,,https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/ntap-20260424.htm,george-kurian
 CSCO,Cisco,cisco,Information Technology,88,Chuck Robbins,charles-robbins,CEO,2015-07,11.4,true,,,https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm,
 RDDT,Reddit,reddit,Communication Services,88,Steven L. Huffman,steven-l-huffman,CEO,2015-07,11.4,false,,,https://www.sec.gov/Archives/edgar/data/1713445/000171344526000060/rddt-20260423.htm,steven-l-huffman
-WRB,W. R. Berkley,wr-berkley,Financials,90,"W. Robert Berkley, Jr.",w-robert-berkley-jr,CEO,2015-10,11.2,false,,,https://www.sec.gov/Archives/edgar/data/11544/000119312526170583/d82252ddef14a.htm,w-robert-berkley-jr
+WRB,W. R. Berkley,wr-berkley,Financials,90,"W. Robert Berkley, Jr.",w-robert-berkley-jr,CEO,2015-10,11.2,true,,,https://www.sec.gov/Archives/edgar/data/11544/000119312526170583/d82252ddef14a.htm,w-robert-berkley-jr
 TRV,The Travelers Companies,travelers,Financials,91,Alan D. Schnitzer,alan-d-schnitzer,CEO,2015-12,11,true,,,https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm,alan-d-schnitzer
 IR,Ingersoll Rand,ingersoll-rand,Industrials,92,Vicente Reynal,vicente-reynal,CEO,2016-01,10.9,true,,,https://www.sec.gov/Archives/edgar/data/1699150/000114036126016726/ny20063676x1_def14a.htm,vicente-reynal
 KIM,Kimco Realty,kimco-realty,Real Estate,92,Conor C. Flynn,conor-c-flynn,CEO,2016-01,10.9,false,,,https://www.sec.gov/Archives/edgar/data/879101/000120677426000197/kim4498121-def14a.htm,conor-c-flynn
@@ -147,7 +147,7 @@ GS,Goldman Sachs,goldman-sachs,Financials,143,David Solomon,david-solomon,CEO,20
 O,Realty Income,realty-income,Real Estate,143,Sumit Roy,sumit-roy,CEO,2018-10,8.2,false,,,https://www.sec.gov/Archives/edgar/data/726728/000072672826000021/o-20260325.htm,sumit-roy
 LRCX,Lam Research,lam-research,Information Technology,147,Timothy M. Archer,timothy-archer,CEO,2018-12,8,false,,,https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm,
 INTU,Intuit,intuit,Information Technology,148,Sasan K. Goodarzi,sasan-k-goodarzi,CEO,2019-01-01,8,true,,,https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm,sasan-goodarzi
-BR,Broadridge Financial Solutions,broadridge-financial-solutions,Industrials,149,Timothy C. Gokey,timothy-c-gokey,CEO,2019-01-02,7.9,false,,,https://www.sec.gov/Archives/edgar/data/1383312/000138331218000045/form8-kreleadershipannounce.htm,timothy-c-gokey
+BR,Broadridge Financial Solutions,broadridge-financial-solutions,Industrials,149,Timothy C. Gokey,timothy-c-gokey,CEO,2019-01-02,8,false,,,https://www.sec.gov/Archives/edgar/data/1383312/000138331218000045/form8-kreleadershipannounce.htm,timothy-c-gokey
 BF-B,Brown-Forman,brown-forman,Consumer Staples,150,Lawson E. Whiting,lawson-e-whiting,CEO,2019-01,7.9,false,,,https://www.sec.gov/Archives/edgar/data/14693/000001469326000024/bfb-20260430.htm,lawson-e-whiting
 BG,Bunge Global,bunge-global,Consumer Staples,150,Gregory Heckman,gregory-heckman,CEO,2019-01,7.9,false,,,https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/bg-20251231.htm,gregory-heckman
 CDW,CDW,cdw,Information Technology,150,Christine A. Leahy,christine-a-leahy,CEO,2019-01,7.9,true,,,https://www.sec.gov/Archives/edgar/data/1402057/000140205726000011/cdw-20251231.htm,christine-a-leahy
@@ -199,7 +199,7 @@ ABT,Abbott Laboratories,abbott-laboratories,Health Care,197,Robert B. Ford,rober
 IBM,IBM,ibm,Information Technology,198,Arvind Krishna,arvind-krishna,CEO,2020-04,6.7,true,,,https://www.sec.gov/Archives/edgar/data/51143/000005114326000025/ibm-20260306.htm,
 MDT,Medtronic,medtronic,Health Care,198,Geoff Martha,geoffrey-martha,CEO,2020-04,6.7,true,,,https://www.sec.gov/Archives/edgar/data/1613103/000162828026044354/mdt-20260424.htm,
 VRTX,Vertex Pharmaceuticals,vertex-pharmaceuticals,Health Care,198,Reshma Kewalramani,reshma-kewalramani,CEO,2020-04,6.7,false,,,https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm,
-ALB,Albemarle,albemarle,Materials,201,"J. Kent Masters, Jr.",j-kent-masters-jr,CEO,2020-04-20,6.6,true,,,https://www.sec.gov/Archives/edgar/data/915913/000091591326000050/alb-20260323.htm,j-kent-masters-jr
+ALB,Albemarle,albemarle,Materials,201,"J. Kent Masters, Jr.",j-kent-masters-jr,CEO,2020-04-20,6.7,true,,,https://www.sec.gov/Archives/edgar/data/915913/000091591326000050/alb-20260323.htm,j-kent-masters-jr
 EBAY,eBay,ebay,Consumer Discretionary,202,Jamie Iannone,jamie-iannone,CEO,2020-04-27,6.6,false,,,https://www.sec.gov/Archives/edgar/data/1065088/000155278126000285/e26002_ebay-def14a.htm,jamie-iannone
 KEY,KeyCorp,keycorp,Financials,203,Christopher M. Gorman,christopher-gorman,CEO,2020-05-01,6.6,true,,,https://www.sec.gov/Archives/edgar/data/91576/000162828026010546/key-20251231.htm,
 UAL,United Airlines Holdings,united-airlines-holdings,Industrials,204,J. Scott Kirby,j-scott-kirby,CEO,2020-05,6.6,false,,,https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm,j-scott-kirby
@@ -370,7 +370,7 @@ SW,Smurfit Westrock,smurfit-westrock,Materials,368,Tony Smurfit,anthony-smurfit,
 AEP,American Electric Power,american-electric-power,Utilities,369,William J. Fehrman,william-j-fehrman,CEO,2024-08-01,2.4,true,,,https://www.sec.gov/Archives/edgar/data/4904/000000490426000022/aep-20260318.htm,william-j-fehrman
 DECK,Deckers Brands,deckers-brands,Consumer Discretionary,369,Stefano Caroti,stefano-caroti,CEO,2024-08-01,2.4,false,,,https://www.sec.gov/Archives/edgar/data/910521/000091052126000018/deck-20260724.htm,stefano-caroti
 MPC,Marathon Petroleum,marathon-petroleum,Energy,369,Maryann T. Mannen,maryann-t-mannen,CEO,2024-08-01,2.4,true,,,https://www.sec.gov/Archives/edgar/data/1510295/000151029526000023/mpc-20260316.htm,maryann-t-mannen
-BA,Boeing,boeing,Industrials,372,Robert Kelly Ortberg,robert-ortberg,CEO,2024-08-08,2.3,false,,,https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm,
+BA,Boeing,boeing,Industrials,372,Robert Kelly Ortberg,robert-ortberg,CEO,2024-08-08,2.4,false,,,https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm,
 SBUX,Starbucks,starbucks,Consumer Discretionary,373,Brian Niccol,brian-niccol,CEO,2024-09-09,2.3,true,,,https://www.sec.gov/Archives/edgar/data/829224/000121390026007780/ea0270973-01.htm,brian-niccol-starbucks
 NSC,Norfolk Southern,norfolk-southern,Industrials,374,Mark R. George,mark-george,CEO,2024-09-11,2.3,false,,,https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/nsc-20251231.htm,
 AMCR,Amcor,amcor,Materials,375,Peter Konieczny,peter-konieczny,CEO,2024-09,2.2,false,Interim CEO from April 2024,,https://www.sec.gov/Archives/edgar/data/1748790/000174879026000025/amcr-20260929.htm,peter-konieczny
@@ -419,7 +419,7 @@ FTV,Fortive,fortive,Industrials,417,Olumide O. Soroye,olumide-o-soroye,CEO,2025-
 AOS,A. O. Smith,ao-smith,Industrials,418,Stephen M. Shafer,stephen-m-shafer,CEO,2025-07-01,1.5,true,,,https://www.sec.gov/Archives/edgar/data/91142/000119312526089938/d79196ddef14a.htm,stephen-m-shafer
 ISRG,Intuitive Surgical,intuitive-surgical,Health Care,418,David J. Rosa,david-rosa,CEO,2025-07-01,1.5,false,,,https://www.sec.gov/Archives/edgar/data/1035267/000103526726000023/isrg-20260313.htm,
 WMB,Williams Companies,williams-companies,Energy,418,Chad J. Zamarin,chad-j-zamarin,CEO,2025-07-01,1.5,false,,,https://www.sec.gov/Archives/edgar/data/107263/000119312525112822/d945295d8k.htm,chad-j-zamarin
-MCHP,Microchip Technology,microchip-technology,Information Technology,421,Steve Sanghi,steve-sanghi,CEO,2025-07-02,1.4,true,"Interim CEO from November 18, 2024; also CEO from October 1991 to March 2021",,https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm,steve-sanghi
+MCHP,Microchip Technology,microchip-technology,Information Technology,421,Steve Sanghi,steve-sanghi,CEO,2025-07-02,1.5,true,"Interim CEO from November 18, 2024; also CEO from October 1991 to March 2021",,https://www.sec.gov/Archives/edgar/data/827054/000082705426000016/mchp-20260331.htm,steve-sanghi
 MAS,Masco,masco,Industrials,422,Jonathon J. Nudi,jonathon-j-nudi,CEO,2025-07-07,1.4,false,,,https://www.sec.gov/Archives/edgar/data/62996/000119312526151241/d44594ddef14a.htm,jonathon-j-nudi
 SKYD,Skydance,skydance,Communication Services,423,David Ellison,david-ellison,co-CEO,2025-08,1.3,true,,,https://www.sec.gov/Archives/edgar/data/2041610/000114036126016758/ef20071103_10ka.htm,david-ellison
 HSY,The Hershey Company,hershey,Consumer Staples,424,Kirk Tanner,kirk-tanner,CEO,2025-08-18,1.3,false,,,https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm,kirk-tanner
@@ -446,7 +446,7 @@ NEM,Newmont,newmont,Materials,441,Natascha Viljoen,natascha-viljoen,CEO,2026-01-
 PG,Procter & Gamble,procter-gamble,Consumer Staples,441,Shailesh G. Jejurikar,shailesh-jejurikar,CEO,2026-01-01,1,true,,,https://www.sec.gov/Archives/edgar/data/80424/000008042425000061/ceotransition.htm,
 PLD,Prologis,prologis,Real Estate,441,Daniel S. Letter,daniel-s-letter,CEO,2026-01-01,1,false,,,https://www.sec.gov/Archives/edgar/data/1045609/000119312525029178/d874222d8k.htm,daniel-s-letter
 VMC,Vulcan Materials Company,vulcan-materials,Materials,441,Ronnie A. Pruitt,ronnie-a-pruitt,CEO,2026-01-01,1,true,,,https://www.sec.gov/Archives/edgar/data/1396009/000114036125037980/ef20056957_8k.htm,ronnie-a-pruitt
-CMCSA,Comcast,comcast,Communication Services,448,Michael J. Cavanagh,michael-j-cavanagh,co-CEO,2026-01-02,0.9,false,,,https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm,michael-j-cavanagh
+CMCSA,Comcast,comcast,Communication Services,448,Michael J. Cavanagh,michael-j-cavanagh,co-CEO,2026-01-02,1,false,,,https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm,michael-j-cavanagh
 CF,CF Industries,cf-industries,Materials,449,Christopher D. Bohn,christopher-bohn,CEO,2026-01-04,0.9,false,,,https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm,
 TXT,Textron,textron,Industrials,449,Lisa M. Atherton,lisa-m-atherton,CEO,2026-01-04,0.9,true,,,https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm,lisa-m-atherton
 TGT,Target,target,Consumer Staples,451,Michael J. Fiddelke,michael-j-fiddelke,CEO,2026-02-01,0.9,false,,,https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm,michael-j-fiddelke

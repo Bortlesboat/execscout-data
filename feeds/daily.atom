@@ -4,17 +4,17 @@
   <title>ExecScout · Daily executive &amp; board brief</title>
   <subtitle>Daily public filing feed of CEO handovers, executive moves, board appointments and exits, contested shareholder votes, insider buys and governance events across 542 public companies.</subtitle>
   <author><name>ExecScout</name><uri>https://execscout.org/</uri></author>
-  <updated>2027-01-01T00:00:00Z</updated>
+  <updated>2027-01-02T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://execscout.org/feeds/daily.atom"/>
   <link rel="alternate" type="text/html" href="https://execscout.org/"/>
   <entry>
-    <id>https://execscout.org/feeds/daily.atom#upcoming-2027-01-01</id>
-    <title>Next 7 days: 9 S&amp;P 500 CEO handovers taking office</title>
-    <published>2027-01-01T00:00:00Z</published>
-    <updated>2027-01-01T00:00:00Z</updated>
+    <id>https://execscout.org/feeds/daily.atom#upcoming-2027-01-02</id>
+    <title>Next 7 days: 3 S&amp;P 500 CEO handovers taking office</title>
+    <published>2027-01-02T00:00:00Z</published>
+    <updated>2027-01-02T00:00:00Z</updated>
     <category term="ceo" label="Scheduled handovers"/>
     <link rel="alternate" type="text/html" href="https://execscout.org/reports/january-2027-ceo-handovers"/>
-    <summary>Jan 1 (TODAY) — Dollar General (DG): JJ Fleeman succeeds Todd J. Vasos. Jan 1 (TODAY) — Extra Space Storage (EXR): W. Noah Springer succeeds Joseph D. Margolis. Jan 1 (TODAY) — General Dynamics (GD): Danny Deep succeeds Phebe N. Novakovic. Jan 1 (TODAY) — General Mills (GIS): Dana M. McNabb succeeds Jeff Harmening. Jan 1 (TODAY) — Steel Dynamics (STLD): Theresa E. Wagler succeeds Mark D. Millett. Jan 1 (TODAY) — Stryker Corporation (SYK): Spencer S. Stiles succeeds Kevin A. Lobo. Jan 4 (IN 3D) — HP (HPQ): Emma Walmsley succeeds Bruce Broussard. Jan 4 (IN 3D) — Waste Management (WM): John J. Morris, Jr. succeeds James C. Fish, Jr. Jan 5 (IN 4D) — Clorox (CLX): Fabian Garcia succeeds Linda Rendle.</summary>
+    <summary>Jan 4 (IN 2D) — HP (HPQ): Emma Walmsley succeeds Bruce Broussard. Jan 4 (IN 2D) — Waste Management (WM): John J. Morris, Jr. succeeds James C. Fish, Jr. Jan 5 (IN 3D) — Clorox (CLX): Fabian Garcia succeeds Linda Rendle.</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#start%3Adollar-general%3A2027-01-01%3Afleeman%3Aceo</id>
@@ -75,6 +75,16 @@
     <link rel="alternate" type="text/html" href="https://execscout.org/stryker/people/spencer-stiles"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm" title="Stryker Corporation · SEC 8-K"/>
     <summary>SYK (Stryker Corporation): Spencer S. Stiles became CEO, succeeding Kevin A. Lobo. New CEO. Source: SEC 8-K (2027-01-01).</summary>
+  </entry>
+  <entry>
+    <id>https://execscout.org/feeds/daily.atom#start%3Aatt%3A2027-01-01%3Abiry%3Aceo</id>
+    <title>[CFO] T: Jennifer Biry became CFO</title>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <category term="ceo" label="Execs"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/att/people/jennifer-biry"/>
+    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/732717/000119312526272580/d151168d8k.htm" title="AT&amp;T · SEC 8-K"/>
+    <summary>T (AT&amp;T): Jennifer Biry became CFO. New CFO. Source: SEC 8-K (2027-01-01).</summary>
   </entry>
   <entry>
     <id>https://execscout.org/feeds/daily.atom#start%3Achevron%3A2027-01-01%3Agustavson%3Aceo</id>
@@ -172,7 +182,7 @@
     <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/international-flavors-fragrances/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/brett-icahn"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/51253/000114036126049057/ef20088301_8k.htm" title="International Flavors &amp; Fragrances · SEC 8-K"/>
     <summary>IFF (International Flavors &amp; Fragrances): Brett Icahn left the board. Exit. Source: SEC 8-K (2026-12-21).</summary>
   </entry>
@@ -182,7 +192,7 @@
     <published>2026-12-21T00:00:00Z</published>
     <updated>2026-12-21T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/united-airlines-holdings/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/richard-johnsen"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/tm2632237d1_8k.htm" title="United Airlines Holdings · SEC 8-K"/>
     <summary>UAL (United Airlines Holdings): Richard Johnsen left the board (effective Dec 31). Effective Dec 31. Source: SEC 8-K (2026-12-21).</summary>
   </entry>
@@ -212,7 +222,7 @@
     <published>2026-12-18T00:00:00Z</published>
     <updated>2026-12-18T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/okta/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/padmanabhan-srinivasan"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1660134/000166013426000089/okta-20261217.htm" title="Okta · SEC 8-K"/>
     <summary>OKTA (Okta): Padmanabhan Srinivasan joined the board. Joined. Source: SEC 8-K (2026-12-18).</summary>
   </entry>
@@ -272,7 +282,7 @@
     <published>2026-12-16T00:00:00Z</published>
     <updated>2026-12-16T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/expand-energy/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/william-lin"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/tm2632051d1_8k.htm" title="Expand Energy · SEC 8-K"/>
     <summary>EXE (Expand Energy): William Lin joined the board (effective Jan 4). Effective Jan 4. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
@@ -292,7 +302,7 @@
     <published>2026-12-16T00:00:00Z</published>
     <updated>2026-12-16T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/sysco/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/bradley-fried"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/2134688/000110465926137625/tm2631345d27_8k12b.htm" title="Sysco · SEC 8-K"/>
     <summary>SYY (Sysco): Bradley Fried joined the board. Joined. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
@@ -302,7 +312,7 @@
     <published>2026-12-16T00:00:00Z</published>
     <updated>2026-12-16T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/trane-technologies/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/ken-bowles"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/tt-20261212.htm" title="Trane Technologies · SEC 8-K"/>
     <summary>TT (Trane Technologies): Kenneth Bowles joined the board (effective Jan 1). Effective Jan 1. Source: SEC 8-K (2026-12-16).</summary>
   </entry>
@@ -322,7 +332,7 @@
     <published>2026-12-15T00:00:00Z</published>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="ceo" label="Execs"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/nucor"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/stephen-d-laxton"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm" title="Nucor · SEC 8-K"/>
     <summary>NUE (Nucor): Stephen D. Laxton named CEO, succeeding Leon J. Topalian. Effective May 1. Source: SEC 8-K (2026-12-15).</summary>
   </entry>
@@ -332,7 +342,7 @@
     <published>2026-12-15T00:00:00Z</published>
     <updated>2026-12-15T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/nucor/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/stephen-d-laxton"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm" title="Nucor · SEC 8-K"/>
     <summary>NUE (Nucor): Stephen D. Laxton joined the board (effective Jan 1). Effective Jan 1. Source: SEC 8-K (2026-12-15).</summary>
   </entry>
@@ -392,7 +402,7 @@
     <published>2026-12-14T00:00:00Z</published>
     <updated>2026-12-14T00:00:00Z</updated>
     <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/steel-dynamics/board"/>
+    <link rel="alternate" type="text/html" href="https://execscout.org/people/paul-b-edgerley"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/1022671/000110465926136965/tm2629447d1_8k.htm" title="Steel Dynamics · SEC 8-K"/>
     <summary>STLD (Steel Dynamics): Paul B. Edgerley joined the board. Joined. Source: SEC 8-K (2026-12-14).</summary>
   </entry>
@@ -405,15 +415,5 @@
     <link rel="alternate" type="text/html" href="https://execscout.org/people/mark-f-mulhern"/>
     <link rel="related" href="https://www.sec.gov/Archives/edgar/data/764622/000076462226000056/pnw-20261209.htm" title="Pinnacle West Capital · SEC 8-K"/>
     <summary>PNW (Pinnacle West Capital): Mark Mulhern joined the board. Joined. Source: SEC 8-K (2026-12-11).</summary>
-  </entry>
-  <entry>
-    <id>https://execscout.org/feeds/daily.atom#ibc%3Ahershey%3A2026-12-11%3Asingleton</id>
-    <title>[BOARD EXIT] HSY: Harold Singleton III left the board</title>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <category term="board" label="Boards"/>
-    <link rel="alternate" type="text/html" href="https://execscout.org/hershey/board"/>
-    <link rel="related" href="https://www.sec.gov/Archives/edgar/data/47111/000162828026078627/hsy-20261209.htm" title="The Hershey Company · SEC 8-K"/>
-    <summary>HSY (The Hershey Company): Harold Singleton III left the board. Exit. Source: SEC 8-K (2026-12-11).</summary>
   </entry>
 </feed>

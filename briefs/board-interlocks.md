@@ -1,8 +1,8 @@
 # Public Company Board Interlocks
 
-Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://execscout.org/api/v1/interlocks.json) · [CSV](https://execscout.org/api/v1/interlocks.csv) · As of 2027-01-01
+Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://execscout.org/api/v1/interlocks.json) · [CSV](https://execscout.org/api/v1/interlocks.csv) · As of 2027-01-02
 
-**828** directors serve on 2+ covered boards (**122** on 3+ boards) creating **1,085** interlocked company pairs across 542 covered companies.
+**832** directors serve on 2+ covered boards (**123** on 3+ boards) creating **1,091** interlocked company pairs across 542 covered companies.
 
 ## Multi-Board Directors (top 100)
 
@@ -34,6 +34,7 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | [Bertram L. Scott](https://execscout.org/lowes/people/bertram-scott) | 3 | Lowe's (LOW); Becton Dickinson (BDX); Dollar Tree (DLTR) |
 | [Bob Moritz](https://execscout.org/sp-global/people/robert-moritz) | 3 | S&P Global (SPGI); Walmart (WMT); Northern Trust (NTRS) |
 | [Bob Swan](https://execscout.org/micron/people/robert-swan) | 3 | Micron (MU); Automatic Data Processing (ADP); Nike (NKE) |
+| [Brett Biggs](https://execscout.org/procter-gamble/people/brett-biggs) | 3 | Procter & Gamble (PG); J.B. Hunt (JBHT); Yum! Brands (YUM) |
 | [Carla A. Harris](https://execscout.org/walmart/people/carla-harris) | 3 | Walmart (WMT); Cummins (CMI); MetLife (MET) |
 | [Carmine Di Sibio](https://execscout.org/microsoft/people/carmine-sibio) | 3 | Microsoft (MSFT); PayPal (PYPL); Prudential Financial (PRU) |
 | [Cesar Conde](https://execscout.org/pepsico/people/cesar-conde) | 3 | PepsiCo (PEP); Walmart (WMT); Ralph Lauren (RL) |
@@ -107,7 +108,6 @@ Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://e
 | [Richard K. Davis](https://execscout.org/mastercard/people/richard-davis) | 3 | Mastercard (MA); Wells Fargo (WFC); Dow (DOW) |
 | [Richard L. Clemmer](https://execscout.org/hp#richard-l-clemmer) | 3 | HP (HPQ); Seagate Technology (STX); Skyworks Solutions (SWKS) |
 | [Roland A. Hernandez](https://execscout.org/fox#roland-a-hernandez) | 3 | Fox (FOX); Take-Two Interactive (TTWO); U.S. Bancorp (USB) |
-| [Roxanne S. Austin](https://execscout.org/abbvie/people/roxanne-austin) | 3 | AbbVie (ABBV); CrowdStrike (CRWD); Verizon (VZ) |
 
 ## Companies Sharing 2+ Directors
 

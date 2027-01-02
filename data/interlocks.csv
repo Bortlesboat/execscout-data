@@ -25,6 +25,7 @@ arnold-donald,Arnold Donald,3,Salesforce; Bank of America; GE Vernova,CRM; BAC; 
 bertram-scott,Bertram L. Scott,3,Lowe's; Becton Dickinson; Dollar Tree,LOW; BDX; DLTR,Lowe's: Independent director; Becton Dickinson: Director; Dollar Tree: Director,/lowes/people/bertram-scott
 robert-moritz,Bob Moritz,3,S&P Global; Walmart; Northern Trust,SPGI; WMT; NTRS,S&P Global: Independent director; Walmart: Independent director; Northern Trust: Director,/sp-global/people/robert-moritz
 robert-swan,Bob Swan,3,Micron; Automatic Data Processing; Nike,MU; ADP; NKE,Micron: Independent director; Automatic Data Processing: Director; Nike: Director,/micron/people/robert-swan
+brett-biggs,Brett Biggs,3,Procter & Gamble; J.B. Hunt; Yum! Brands,PG; JBHT; YUM,Procter & Gamble: Independent director; J.B. Hunt: Director; Yum! Brands: Director,/procter-gamble/people/brett-biggs
 carla-harris,Carla A. Harris,3,Walmart; Cummins; MetLife,WMT; CMI; MET,Walmart: Independent director; Cummins: Director; MetLife: Director,/walmart/people/carla-harris
 carmine-sibio,Carmine Di Sibio,3,Microsoft; PayPal; Prudential Financial,MSFT; PYPL; PRU,Microsoft: Independent director; PayPal: Director; Prudential Financial: Director,/microsoft/people/carmine-sibio
 cesar-conde,Cesar Conde,3,PepsiCo; Walmart; Ralph Lauren,PEP; WMT; RL,"PepsiCo: Presiding Director, independent; Walmart: Independent director; Ralph Lauren: Director",/pepsico/people/cesar-conde
@@ -166,6 +167,7 @@ arvind-krishna,Arvind Krishna,2,IBM; Northrop Grumman,IBM; NOC,"IBM: CEO, Execut
 ashley-mcevoy,Ashley McEvoy,2,Insulet; Procter & Gamble,PODD; PG,"Insulet: CEO, CEO & Director; Procter & Gamble: Independent director",/insulet#ashley-a-mcevoy
 avedick-poladian,Avedick B. Poladian,2,Public Storage; Occidental Petroleum,PSA; OXY,Public Storage: Independent director; Occidental Petroleum: Director,/public-storage/people/avedick-poladian
 ayanna-howard,Ayanna M. Howard,2,Autodesk; Motorola Solutions,ADSK; MSI,Autodesk: Director; Motorola Solutions: Director,/autodesk#ayanna-howard
+evan-bayh,B. Evan Bayh III,2,Fifth Third Bancorp; Marathon Petroleum,FITB; MPC,Fifth Third Bancorp: Director; Marathon Petroleum: Director,/fifth-third-bancorp#b-evan-bayh-iii
 barbara-j-duganier,Barbara J. Duganier,2,CenterPoint Energy; Texas Pacific Land,CNP; TPL,CenterPoint Energy: Director; Texas Pacific Land: Director,/centerpoint-energy#barbara-j-duganier
 barbara-r-smith,Barbara R. Smith,2,D. R. Horton; Fifth Third Bancorp,DHI; FITB,D. R. Horton: Director; Fifth Third Bancorp: Director,/dr-horton#barbara-r-smith
 barbara-snyder,Barbara R. Snyder,2,KeyCorp; Progressive Corporation,KEY; PGR,KeyCorp: Independent director; Progressive Corporation: Independent director,/keycorp/people/barbara-snyder
@@ -181,7 +183,6 @@ borje-ekholm,Börje Ekholm,2,Nasdaq; Trimble,NDAQ; TRMB,Nasdaq: Director; Trimbl
 brad-smith,Brad D. Smith,2,Amazon; JPMorgan Chase,AMZN; JPM,Amazon: Independent director; JPMorgan Chase: Independent director,/amazon/people/brad-smith
 bradley-halverson,Bradley M. Halverson,2,Constellation Energy; Sysco,CEG; SYY,Constellation Energy: Director; Sysco: Director,/constellation-energy#bradley-halverson
 brendan-t-cavanagh,Brendan T. Cavanagh,2,SBA Communications; Consolidated Edison,SBAC; ED,"SBA Communications: CEO, CEO & Director; Consolidated Edison: Director",/sba-communications#brendan-t-cavanagh
-brett-biggs,Brett Biggs,2,Procter & Gamble; J.B. Hunt,PG; JBHT,Procter & Gamble: Independent director; J.B. Hunt: Director,/procter-gamble/people/brett-biggs
 brian-c-cornell,Brian C. Cornell,2,Target; Yum! Brands,TGT; YUM,Target: Director; Yum! Brands: Director,/target#brian-c-cornell
 brian-rogers,Brian C. Rogers,2,Lowe's; RTX,LOW; RTX,Lowe's: Independent director; RTX: Independent director,/lowes/people/brian-rogers
 brian-h-sharples,Brian H. Sharples,2,eBay; GoDaddy,EBAY; GDDY,eBay: Director; GoDaddy: Director,/ebay#brian-h-sharples
@@ -361,6 +362,7 @@ gregory-j-moore,Gregory J. Moore,2,DaVita; Fortive,DVA; FTV,DaVita: Director; Fo
 gregory-page,Gregory R. Page,2,Eaton Corporation; Deere & Company,ETN; DE,Eaton Corporation: Independent chair; Deere & Company: Independent director,/eaton/people/gregory-page
 guy-a-metcalfe,Guy A. Metcalfe,2,CBRE Group; Prologis,CBRE; PLD,CBRE Group: Director; Prologis: Director,/cbre-group#guy-a-metcalfe
 james-dallas,H. James Dallas,2,KeyCorp; Centene,KEY; CNC,KeyCorp: Independent director; Centene: Director,/keycorp/people/james-dallas
+lamar-mckay,H. Lamar McKay,2,APA; CRH,APA; CRH,APA: Director; CRH: Director,/apa#h-lamar-mckay
 heath-a-mitts,Heath A. Mitts,2,TE Connectivity; Veralto,TEL; VLTO,TE Connectivity: Director; Veralto: Director,/te-connectivity#heath-a-mitts
 herald-chen,Herald Chen,2,AppLovin; GoDaddy,APP; GDDY,AppLovin: Director; GoDaddy: Director,/applovin#herald-chen
 herman-e-bulls,Herman E. Bulls,2,Comfort Systems USA; Host Hotels & Resorts,FIX; HST,Comfort Systems USA: Director; Host Hotels & Resorts: Director,/comfort-systems-usa#herman-e-bulls
@@ -446,6 +448,7 @@ jonathan-z-cohen,Jonathan Z. Cohen,2,Marathon Petroleum; Norwegian Cruise Line H
 jonathon-j-nudi,Jonathon J. Nudi,2,Masco; Church & Dwight,MAS; CHD,"Masco: CEO, CEO & Director; Church & Dwight: Director",/masco#jonathon-j-nudi
 jorge-s-mesquita,Jorge S. Mesquita,2,Humana; Mondelez International,HUM; MDLZ,Humana: Director; Mondelez International: Director,/humana#jorge-s-mesquita
 jørgen-vig-knudstorp,Jørgen Vig Knudstorp,2,Nike; Starbucks,NKE; SBUX,Nike: Director; Starbucks: Director,/nike#jørgen-vig-knudstorp
+larry-quinlan,Joseph “Larry” Quinlan,2,Booking Holdings; ServiceNow,BKNG; NOW,Booking Holdings: Director; ServiceNow: Director,/booking-holdings#larry-quinlan
 joseph-creed,Joseph E. Creed,2,Caterpillar; Walmart,CAT; WMT,"Caterpillar: CEO, Executive chair; Walmart: Director",/caterpillar/people/joseph-creed
 joseph-echevarria,Joseph J. Echevarria,2,Pfizer; BNY Mellon,PFE; BNY,Pfizer: Independent director; BNY Mellon: Director,/pfizer/people/joseph-echevarria
 joseph-jimenez,Joseph Jimenez,2,Procter & Gamble; General Motors,PG; GM,Procter & Gamble: Lead Independent Director; General Motors: Director,/procter-gamble/people/joseph-jimenez
@@ -473,6 +476,7 @@ kc-mcclure,KC McClure,2,AMD; Goldman Sachs,AMD; GS,AMD: Independent director; Go
 keith-meister,Keith A. Meister,2,Illumina; MGM Resorts,ILMN; MGM,Illumina: Director; MGM Resorts: Director,/illumina#keith-meister
 keith-w-demmings,Keith W. Demmings,2,Assurant; Moody's,AIZ; MCO,"Assurant: CEO, CEO & Director; Moody's: Director",/assurant#keith-w-demmings
 kelly-kramer,Kelly A. Kramer,2,Gilead Sciences; Coinbase,GILD; COIN,Gilead Sciences: Independent director; Coinbase: Director,/gilead-sciences/people/kelly-kramer
+ken-bowles,Ken Bowles,2,Smurfit Westrock; Trane Technologies,SW; TT,"Smurfit Westrock: CFO, Executive director; Trane Technologies: Director",/smurfit-westrock/people/ken-bowles
 kenneth-chenault,Kenneth Chenault,2,Airbnb; Berkshire Hathaway,ABNB; BRK-B,Airbnb: Lead Independent Director; Berkshire Hathaway: Independent director,/airbnb/people/kenneth-chenault
 kenneth-denman,Kenneth D. Denman,2,Costco; Motorola Solutions,COST; MSI,Costco: Independent director; Motorola Solutions: Director,/costco/people/kenneth-denman
 kenneth-bacon,Kenneth J. Bacon,2,Welltower; Comcast,WELL; CMCSA,Welltower: Independent chair; Comcast: Director,/welltower/people/kenneth-bacon

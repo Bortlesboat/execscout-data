@@ -1,14 +1,13 @@
 # S&P 500 CEO Changes (2026)
 
-Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://execscout.org/api/v1/sp500/ceo-changes.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-changes.csv) · Checked 2026-12-28
+Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://execscout.org/api/v1/sp500/ceo-changes.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-changes.csv) · Checked 2026-12-31
 
-**61 in effect** across 57 companies; **22 announced** (83 total across 78 companies; 16 outside hires of 73 lasting appointments; 31 departing CEOs staying as board chair).
+**62 in effect** across 58 companies; **21 announced** (83 total across 78 companies; 16 outside hires of 73 lasting appointments; 31 departing CEOs staying as board chair).
 
 ## Announced / Upcoming
 
 | Company | New CEO | Replaces | Origin | Effective | Outgoing Role | Filing |
 | --- | --- | --- | --- | --- | --- | --- |
-| Align Technology (ALGN) | Jennifer L. Davis | Joseph M. Hogan | outside | 2026-12-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1097149/000109714926000078/algn-20261026.htm) |
 | Dollar General (DG) | Jerry W. "JJ" Fleeman, Jr. | Todd J. Vasos | outside | 2027-01-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/29534/000110465926033643/tm269511d1_8k.htm) |
 | Extra Space Storage (EXR) | W. Noah Springer | Joseph D. Margolis | inside | 2027-01-01 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/1289490/000128949026000058/exr-20260824.htm) |
 | General Dynamics (GD) | Danny Deep | Phebe N. Novakovic | inside | 2027-01-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm) |
@@ -27,21 +26,22 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | Mettler Toledo (MTD) | Roland Rott | Patrick Kaltenbach | outside | 2027-04-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/mtd-20261211.htm) |
 | Globe Life (GL) | J. Matthew Darden | Frank M. Svoboda | inside | 2027-04-29 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/320335/000032033526000240/gl-20261216.htm) |
 | Nucor (NUE) | Stephen D. Laxton | Leon J. Topalian | inside | 2027-05-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/d155636d8k.htm) |
-| Brown-Forman (BF-B) | None named | Lawson Whiting | — | No date | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/14693/000001469326000033/bfb-20260713.htm) |
-| Genuine Parts Company (GPC) | Court Carruthers | Will Stengel | board | No date | — | [Filing](https://www.sec.gov/Archives/edgar/data/40987/000119312526385959/d136093d8k.htm) |
-| Otis Worldwide (OTIS) | None named | Judith F. Marks | — | No date | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/1781335/000114036126036566/ef20081992_8k.htm) |
+| Brown-Forman (BF-B) | None named | Lawson Whiting | — | When a successor is appointed | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/14693/000001469326000033/bfb-20260713.htm) |
+| Genuine Parts Company (GPC) | Court Carruthers | Will Stengel | board | When the company splits in two | — | [Filing](https://www.sec.gov/Archives/edgar/data/40987/000119312526385959/d136093d8k.htm) |
+| Otis Worldwide (OTIS) | None named | Judith F. Marks | — | By July 31, 2027, when a successor starts | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/1781335/000114036126036566/ef20081992_8k.htm) |
 
 ## In Effect
 
 | Company | New CEO | Replaces | Origin | Effective | Outgoing Role | Filing |
 | --- | --- | --- | --- | --- | --- | --- |
+| Align Technology (ALGN) | Jennifer L. Davis | Joseph M. Hogan | outside | 2026-12-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1097149/000109714926000078/algn-20261026.htm) |
 | Bio-Techne (TECH) | None named | Kim Kelderman | — | 2026-12-02 | — | [Filing](https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_8k.htm) |
 | Adobe (ADBE) | Anil Chakravarthy | Shantanu Narayen | inside | 2026-12-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm) |
 | AES (AES) | Ricardo Manuel Falú | Andrés Gluski | inside | 2026-12-01 | Chair | [Filing](https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_8k.htm) |
 | Home Depot (HD) | Richard V. McPhail | Edward P. Decker | inside | 2026-11-23 | Chair | [Filing](https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm) |
 | NVIDIA (NVDA) | Jensen Huang | Colette Kress | inside | 2026-11-22 | CFO | [Filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) |
-| NVIDIA (NVDA) | Colette Kress | Jensen Huang | inside | 2026-11-11 | Resigned | [Filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) |
-| Erie Indemnity (ERIE) | Brian W. Bolash | Timothy G. NeCastro | inside | 2026-11-03 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/922621/000162828026069468/erie-20261102.htm) |
+| NVIDIA (NVDA) | Colette Kress (interim) | Jensen Huang | inside | 2026-11-11 | Resigned | [Filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) |
+| Erie Indemnity (ERIE) | Brian W. Bolash (interim) | Timothy G. NeCastro | inside | 2026-11-03 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/922621/000162828026069468/erie-20261102.htm) |
 | Best Buy (BBY) | Jason Bonfig | Corie Barry | inside | 2026-11-01 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/764478/000076447826000012/bby-20260419.htm) |
 | The Cooper Companies (COO) | None named | Albert G. White III | — | 2026-10-27 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/711404/000119312526434317/d141889d8k.htm) |
 | Expand Energy (EXE) | Daniel E. Brown | Michael Wichterich | outside | 2026-10-26 | — | [Filing](https://www.sec.gov/Archives/edgar/data/895126/000110465926116739/tm2627775d1_8k.htm) |
@@ -52,7 +52,7 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | Domino's (DPZ) | Joseph H. Jordan | Russell J. Weiner | inside | 2026-10-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1286681/000119312526277510/d50178d8k.htm) |
 | Lululemon (LULU) | Heidi O'Neill | Meghan Frank and André Maestrini | outside | 2026-09-08 | — | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000070/lulu-20260421.htm) |
 | Apple (AAPL) | John Ternus | Tim Cook | inside | 2026-09-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm) |
-| ConocoPhillips (COP) | Andy O'Brien | Ryan M. Lance | inside | 2026-09-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm) |
+| ConocoPhillips (COP) | Andrew M. O'Brien | Ryan M. Lance | inside | 2026-09-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm) |
 | Truist Financial (TFC) | Michael P. Lyons | William H. Rogers, Jr. | outside | 2026-09-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/92230/000119312526270320/d118981d8k.htm) |
 | West Pharmaceutical Services (WST) | Michel Lagarde | Eric M. Green | outside | 2026-08-31 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/105770/000010577026000080/wst-20260531.htm) |
 | L3Harris (LHX) | Sam Mehta | Christopher Kubasik | inside | 2026-08-17 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/202058/000020205826000066/hrs-20260816.htm) |
@@ -79,13 +79,13 @@ Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://e
 | PayPal (PYPL) | Enrique Lores | Jamie Miller | board | 2026-03-01 | — | [Filing](https://www.sec.gov/Archives/edgar/data/1633917/000119312526035860/d68718d8k.htm) |
 | Norwegian Cruise Line Holdings (NCLH) | John W. Chidsey | Harry Sommer | board | 2026-02-12 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/1513761/000117184326000788/f8k_021226.htm) |
 | Kroger (KR) | Gregory S. Foran | Ronald Sargent | outside | 2026-02-10 | Chair | [Filing](https://www.sec.gov/Archives/edgar/data/56873/000110465926012061/tm265602d1_8k.htm) |
-| Expand Energy (EXE) | Michael Wichterich | Domenic J. Dell'Osso, Jr. | board | 2026-02-06 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/895126/000089512626000003/exe-20260206.htm) |
+| Expand Energy (EXE) | Michael Wichterich (interim) | Domenic J. Dell'Osso, Jr. | board | 2026-02-06 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/895126/000089512626000003/exe-20260206.htm) |
 | Workday (WDAY) | Aneel Bhusri | Carl Eschenbach | inside | 2026-02-06 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000007/wday-20260206.htm) |
-| HP (HPQ) | Bruce Broussard | Enrique Lores | board | 2026-02-03 | CEO of PayPal | [Filing](https://www.sec.gov/Archives/edgar/data/47217/000114036126003514/ef20064653_8k.htm) |
-| PayPal (PYPL) | Jamie Miller | Alex Chriss | inside | 2026-02-02 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/1633917/000119312526035860/d68718d8k.htm) |
+| HP (HPQ) | Bruce Broussard (interim) | Enrique Lores | board | 2026-02-03 | CEO of PayPal | [Filing](https://www.sec.gov/Archives/edgar/data/47217/000114036126003514/ef20064653_8k.htm) |
+| PayPal (PYPL) | Jamie Miller (interim) | Alex Chriss | inside | 2026-02-02 | Left | [Filing](https://www.sec.gov/Archives/edgar/data/1633917/000119312526035860/d68718d8k.htm) |
 | Target (TGT) | Michael J. Fiddelke | Brian C. Cornell | inside | 2026-02-01 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm) |
 | Walmart (WMT) | John R. Furner | Doug McMillon | inside | 2026-02-01 | Retiring | [Filing](https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm) |
-| Lululemon (LULU) | Meghan Frank and André Maestrini | Calvin R. McDonald | inside | 2026-01-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251203.htm) |
+| Lululemon (LULU) | Meghan Frank and André Maestrini (interim) | Calvin R. McDonald | inside | 2026-01-31 | Adviser | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251203.htm) |
 | CF Industries (CF) | Christopher D. Bohn | Tony Will | inside | 2026-01-04 | Retired | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465925088076/tm2525251d1_8k.htm) |
 | Textron (TXT) | Lisa M. Atherton | Scott C. Donnelly | inside | 2026-01-04 | Executive Chair | [Filing](https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm) |
 | Comcast (CMCSA) | Michael J. Cavanagh | — | inside | 2026-01-02 | — | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm) |

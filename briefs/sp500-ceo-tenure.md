@@ -1,8 +1,8 @@
 # S&P 500 CEOs by Tenure
 
-Source: [ExecScout](https://execscout.org/sp500/ceo-tenure) · [JSON](https://execscout.org/api/v1/sp500/ceo-tenure.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-tenure.csv) · As of 2027-01-01
+Source: [ExecScout](https://execscout.org/sp500/ceo-tenure) · [JSON](https://execscout.org/api/v1/sp500/ceo-tenure.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-tenure.csv) · As of 2027-01-02
 
-Stephen A. Schwarzman of Blackstone is the longest-serving S&P 500 CEO, in office since 1985, followed by Larry Fink of BlackRock (1988) and Leonard S. Schleifer of Regeneron Pharmaceuticals (1988). Median time in office **5.0 years**, average **7.2 years** across 504 CEOs of 498 companies; **112** have served 10 years or more, **34** 20 years or more, and **57** are in their first year. **198** also chair the board.
+Stephen A. Schwarzman of Blackstone is the longest-serving S&P 500 CEO, in office since 1985, followed by Larry Fink of BlackRock (1988) and Leonard S. Schleifer of Regeneron Pharmaceuticals (1988). Median time in office **5.0 years**, average **7.2 years** across 504 CEOs of 498 companies; **112** have served 10 years or more, **34** 20 years or more, and **56** are in their first year. **199** also chair the board.
 
 A start date given only as a year or a month counts from its middle, and a year alone is marked “~”. Time as interim or co-CEO, at a predecessor company or in an earlier term is noted and not counted.
 
@@ -61,7 +61,7 @@ A start date given only as a year or a month counts from its middle, and a year 
 | 49 | Thermo Fisher Scientific (TMO) | Marc N. Casper | 2009-10-15 | 17.2 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/97745/000095012309043313/b77241e8vk.htm) |
 | 50 | Bank of America (BAC) | Brian T. Moynihan | 2010-01-01 | 17.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/70858/000095012309071521/g21601e8vk.htm) |
 | 50 | Martin Marietta Materials (MLM) | C. Howard Nye | 2010-01-01 | 17.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/916076/000095012309061522/g21229e8vk.htm) |
-| 52 | Williams-Sonoma (WSM) | Laura Alber | 2010-05-26 | 16.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/719955/000095013010002652/d8k.htm) |
+| 52 | Williams-Sonoma (WSM) | Laura Alber | 2010-05-26 | 16.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/719955/000095013010002652/d8k.htm) |
 | 53 | Datadog (DDOG) | Olivier Pomel | 2010-06 | 16.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/ddog-20260429.htm) |
 | 54 | Packaging Corporation of America (PKG) | Mark W. Kowlzan | 2010-07 | 16.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/75677/000119312526074129/pkg-20251231.htm) |
 | 55 | Emcor (EME) | Anthony J. Guzzi | 2011-01 | 15.9 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/105634/000114036126015809/ny20062562x1_def14a.htm) |
@@ -99,7 +99,7 @@ A start date given only as a year or a month counts from its middle, and a year 
 | 87 | NetApp (NTAP) | George Kurian | 2015-06-01 | 11.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1002047/000119312526259683/ntap-20260424.htm) |
 | 88 | Cisco (CSCO) | Chuck Robbins | 2015-07 | 11.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm) |
 | 88 | Reddit (RDDT) | Steven L. Huffman | 2015-07 | 11.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1713445/000171344526000060/rddt-20260423.htm) |
-| 90 | W. R. Berkley (WRB) | W. Robert Berkley, Jr. | 2015-10 | 11.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/11544/000119312526170583/d82252ddef14a.htm) |
+| 90 | W. R. Berkley (WRB) | W. Robert Berkley, Jr. | 2015-10 | 11.2 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/11544/000119312526170583/d82252ddef14a.htm) |
 | 91 | The Travelers Companies (TRV) | Alan D. Schnitzer | 2015-12 | 11.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/trv-20251231.htm) |
 | 92 | Ingersoll Rand (IR) | Vicente Reynal | 2016-01 | 10.9 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1699150/000114036126016726/ny20063676x1_def14a.htm) |
 | 92 | Kimco Realty (KIM) | Conor C. Flynn | 2016-01 | 10.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/879101/000120677426000197/kim4498121-def14a.htm) |
@@ -123,11 +123,10 @@ A start date given only as a year or a month counts from its middle, and a year 
 | 109 | ExxonMobil (XOM) | Darren W. Woods | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm) |
 | 109 | Nasdaq (NDAQ) | Adena T. Friedman | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1120193/000162828026027245/ndaq-20260424.htm) |
 
-## In Their First Year (57 CEOs)
+## In Their First Year (56 CEOs)
 
 | Rank | Company | CEO | CEO Since | Years | Chairs Board | Note | Filing |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |
-| 448 | Comcast (CMCSA) | Michael J. Cavanagh (co-CEO) | 2026-01-02 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1166691/000162828025058790/cmcsa-20251219.htm) |
 | 449 | CF Industries (CF) | Christopher D. Bohn | 2026-01-04 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm) |
 | 449 | Textron (TXT) | Lisa M. Atherton | 2026-01-04 | 0.9 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm) |
 | 451 | Target (TGT) | Michael J. Fiddelke | 2026-02-01 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm) |

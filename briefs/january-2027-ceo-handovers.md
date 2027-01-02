@@ -1,6 +1,6 @@
 # January 2027 S&P 500 CEO Handovers
 
-Source: [ExecScout](https://execscout.org/reports/january-2027-ceo-handovers) · [All S&P 500 CEO changes](https://execscout.org/sp500/ceo-changes) · [CSV](https://execscout.org/api/v1/sp500/ceo-changes.csv) · Checked 2026-12-28
+Source: [ExecScout](https://execscout.org/reports/january-2027-ceo-handovers) · [All S&P 500 CEO changes](https://execscout.org/sp500/ceo-changes) · [CSV](https://execscout.org/api/v1/sp500/ceo-changes.csv) · Checked 2026-12-31
 
 **9** S&P 500 CEO transitions take effect in January 2027 (**6** on January 1). **4** departing CEOs stay on as executive chair.
 

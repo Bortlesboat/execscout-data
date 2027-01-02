@@ -1,7 +1,7 @@
 # 2026 S&P 500 Corporate Governance Almanac (ExecScout)
 
 - Canonical URL: https://execscout.org/reports/sp500-governance-2026
-- Edition checked: 2027-01-01
+- Edition checked: 2027-01-02
 - Coverage: 542 public companies (all S&P 500 + 161 full global dossiers)
 
 ## Headline Benchmarks
@@ -9,9 +9,9 @@
 - **Median S&P 500 CEO pay:** $18.5M · **Median pay ratio:** 204:1 · **CEOs at $50M+:** 33
 - **Say-on-pay (2026):** 5 failed (<50%), 25 under 70%, median 93.3% across 487 votes
 - **Director elections (2026):** 3 under 50%, 24 under 70%, 76 under 80%, median 98.1% across 4813 nominees
-- **CEO transitions (2026–2027):** 61 in effect, 22 announced (9 in January 2027), 16 outside hires
-- **Board structure & interlocks:** Median board size 11, median director age 64, 828 multi-board directors (122 on 3+, 14 on 4+), 1085 shared boardroom pairs
-- **Executive org structures (160 full dossiers):** 46 functional, 85 divisional, 29 hybrid · 44 with a named COO, 116 without
+- **CEO transitions (2026–2027):** 62 in effect, 21 announced (9 in January 2027), 16 outside hires
+- **Board structure & interlocks:** Median board size 11, median director age 64, 832 multi-board directors (123 on 3+, 14 on 4+), 1091 shared boardroom pairs
+- **Executive org structures (160 full dossiers):** 45 functional, 88 divisional, 27 hybrid · 45 with a named COO, 115 without
 
 ## Failed 2026 Say-on-Pay Votes (<50%)
 
