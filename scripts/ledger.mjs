@@ -91,7 +91,7 @@ export function nextEntry(asOf, current, last = null, prior = null) {
     const ids = new Set([...prior.rows.keys(), ...current.rows.keys()]);
     for (const id of [...ids].sort()) {
       const [dataset, ...key] = JSON.parse(id);
-      if (!had.has(dataset)) continue;   // counted for the first time: nothing to compare
+      if (!(dataset in last.counts)) continue;   // counted for the first time: nothing to compare
       const before = prior.rows.get(id) ?? null;
       const after = current.rows.get(id) ?? null;
       if (JSON.stringify(before) !== JSON.stringify(known(dataset, after))) changes.push({ dataset, key, before, after });

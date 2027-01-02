@@ -87,6 +87,12 @@ test('a new field and a new dataset are no corrections, and a correction beside 
   assert.deepEqual(nextEntry('2026-12-30', snapshot(two), nextEntry(day, both), both).changes.map(c => c.key), [['b:move']]);
 });
 
+test('the first row of a list that was empty is news, unlike a list counted for the first time', () => {
+  const empty = snapshot({ ...inputs, 'governance-radar': [] });
+  const { counts, changes } = nextEntry('2026-12-30', first, nextEntry(day, empty), empty);
+  assert.deepEqual([counts['governance-radar'], changes.map(c => [c.dataset, c.before])], [1, [['governance-radar', null]]]);
+});
+
 test('fail closed on stale, incomplete, ambiguous or edited input', () => {
   assert.throws(() => nextEntry('2026-12-28', first, baseline, first), /older edition/);
   assert.throws(() => snapshot({ ...inputs, 'sp500/ceo-pay': undefined }), /Missing records/);

@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '35 12 * * 1-5'
   workflow_dispatch:
+    inputs:
+      accept:
+        description: A loss of rows that was checked and is right, word for word as the failed run printed it
+        required: false
 
 permissions:
   contents: read
@@ -27,9 +31,11 @@ jobs:
         with:
           node-version: '22'
       - name: Check and collect the public edition
+        env:
+          ACCEPT: ${{ inputs.accept }}
         run: |
-          node --test tests/ledger.test.mjs
-          node scripts/sync.mjs --write --today
+          node --test tests/*.test.mjs
+          node scripts/sync.mjs --write --today ${ACCEPT:+--accept "$ACCEPT"}
           node scripts/validate.mjs
           node scripts/sync.mjs --files
       - name: Publish changed files

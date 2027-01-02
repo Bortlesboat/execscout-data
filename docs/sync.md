@@ -4,8 +4,25 @@ The [weekday sync](https://github.com/Bortlesboat/execscout-data/actions/workflo
 starts at 12:35 UTC. It checks the [published edition](https://execscout.org/api/v1/daily-edition.json)
 against the daily brief, Atom feed, graphic and governance radar. A stale edition or a
 failed validation stops publication. So does a CSV file that differs from its JSON file,
-and one that lost more than a tenth of its rows since the edition before, unless it starts a
-new year. The release date uses New York time. Each disclosure keeps its own reporting dates.
+and one that lost more than a tenth of its rows since the edition before. The release date
+uses New York time. Each disclosure keeps its own reporting dates.
+
+## Votes by year
+
+`say-on-pay` and `director-votes` show one year and move on to the next one in May. Each year
+also has files of its own, such as [say-on-pay-2026.csv](../data/sp500/say-on-pay-2026.csv),
+and those stay. The sync takes the years from the lists and checks that
+
+- the list on show is the same as the file of its year, and both lists have the same years
+- every company of the index has a row or is named in `without`, which tells a year that has
+  just begun, even one without a vote, from a file that was cut short
+- the number of companies and the date of the index are those in the manifest
+- no published year goes missing, and a year that is over keeps every row
+
+A row can be taken out for a good reason. The sync stops all the same and prints a line such as
+`sp500/say-on-pay-2026: 486 records, 487 before`. Find out what happened, then start the
+workflow by hand and give it that line as `accept`. On your own machine it is
+`node scripts/sync.mjs --accept "LINE"`.
 
 ## Read the change history
 
@@ -22,7 +39,8 @@ to the underlying seat profiles. Corrections to key fields appear as a removal a
 The history covers role stints, roster events, every executive and director change, CEO
 changes, shared directors, committee chairs, governance radar findings, CEO pay, say-on-pay
 and director elections. `counts` lists what an entry covers. A file covered for the first
-time is counted and has no changes yet. `fields` names the fields that every row gained in
+time is counted and has no changes yet. The votes of all years count together, so a list that
+moves on to the next year removes nothing. `fields` names the fields that every row gained in
 that edition: they say something about the file, not about a company.
 Routine rechecks, elapsed tenure and display order do not count as changes. The rolling
 news feed and daily graphic stay in Git history. Days without a sync have no entry.
@@ -33,17 +51,19 @@ Use Node 22 in a clean checkout. The first command previews changes without writ
 
 ```sh
 node scripts/sync.mjs
-node --test tests/ledger.test.mjs
+node --test tests/*.test.mjs
 node scripts/sync.mjs --today --write
 node scripts/validate.mjs
 node scripts/sync.mjs --files
 ```
 
 The sync downloads a fixed list of public JSON, CSV, Markdown, text, SVG and Atom files
-from execscout.org. It writes [SCHEMA.md](../SCHEMA.md) and [datapackage.json](../datapackage.json)
+from execscout.org, and the votes of each year. It writes [SCHEMA.md](../SCHEMA.md) and [datapackage.json](../datapackage.json)
 from the column descriptions in [data/columns.json](../data/columns.json), and stops if a CSV
 file has other columns. It leaves examples, other prose, scripts and GitHub settings intact.
-Use `--dist PATH` to check a local site build without writing. For a correction, update
+Use `--dist PATH` to check a local site build without writing. To collect something new, release
+the site with it first, then the scripts here, and then run the sync. Older scripts leave out
+what they don't know. For a correction, update
 the source record upstream and sync again. Editing an archived row breaks the digest check.
 
 ## Hugging Face mirror

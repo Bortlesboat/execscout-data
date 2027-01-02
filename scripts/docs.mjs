@@ -3,6 +3,11 @@
 const site = 'https://execscout.org';
 /** Where a file of the site is in this repository. */
 export const localPath = path => path.replace(/^\/api\/v1\//, 'data/');
+/** A list that moves on to the next year has a file for each: [year, its CSV file here], the newest first. */
+function yearsOf(f, files) {
+  const [head, tail] = localPath(f.yearly ?? '').split('{year}');
+  return tail ? Object.keys(files).filter(name => name.startsWith(head) && name.endsWith(tail)).map(name => [name.slice(head.length, -tail.length), name]).filter(([year]) => /^\d{4}$/.test(year)).sort().reverse() : [];
+}
 
 const others = `## JSON only
 
@@ -19,10 +24,11 @@ Every JSON file has \`schemaVersion\` \`1\`, its \`dataset\` name and a \`record
 `;
 
 const cell = text => text.replaceAll('|', '\\|');
-function table(f, here) {
+function table(f, here, files) {
   const links = [here ? `[\`${localPath(f.csv)}\`](${localPath(f.csv)})` : f.csv.includes('{') ? `\`${site}${f.csv}\`` : `[CSV](${site}${f.csv})`, f.json && (here ? `[JSON](${localPath(f.json)})` : f.json.includes('{') ? `\`${site}${f.json}\`` : `[JSON](${site}${f.json})`)].filter(Boolean);
   const rows = f.columns.map(c => `| \`${c.name}\` | ${[c.type, c.unit, !c.required && 'can be empty'].filter(Boolean).join(', ')} | ${cell([c.text, c.values && `One of ${c.values.map(v => `\`${v}\``).join(', ')}.`, c.calculated && 'Calculated.'].filter(Boolean).join(' '))} |`);
-  return `### ${f.title}\n\n${links.join(' · ')}\n\n${f.row} Key: ${f.key.map(k => `\`${k}\``).join(', ')}.\n\n| Column | Type | Meaning |\n| --- | --- | --- |\n${rows.join('\n')}\n`;
+  const years = yearsOf(f, files).map(([year, name]) => `[${year}](${name})`);
+  return `### ${f.title}\n\n${links.join(' · ')}\n\n${f.row}${years.length ? ` \`yearly\`: ${years.join(', ')}.` : ''} Key: ${f.key.map(k => `\`${k}\``).join(', ')}.\n\n| Column | Type | Meaning |\n| --- | --- | --- |\n${rows.join('\n')}\n`;
 }
 
 /** `files`: what this repository holds, by its path here. */
@@ -40,10 +46,10 @@ ${Object.entries(types).map(([name, text]) => `| ${name} | ${cell(text)} |`).joi
 
 ## CSV files in this repository
 
-${here.map(f => table(f, true)).join('\n')}
+${here.map(f => table(f, true, files)).join('\n')}
 ## CSV files on execscout.org
 
-${away.map(f => table(f, false)).join('\n')}
+${away.map(f => table(f, false, files)).join('\n')}
 ${others}`;
 }
 
@@ -60,8 +66,9 @@ export function dataPackage({ files: tables }, files, { asOf, companies, covered
     version: asOf,
     licenses: [{ name: 'CC-BY-4.0', path: 'https://creativecommons.org/licenses/by/4.0/', title: 'Creative Commons Attribution 4.0 International' }],
     sources: [{ title: 'SEC EDGAR and company disclosures', path: 'https://www.sec.gov/edgar/searchedgar/companysearch' }],
-    resources: tables.filter(f => localPath(f.csv) in files).map(f => ({
-      profile: 'tabular-data-resource', name: NAMED[f.id] ?? f.id, path: localPath(f.csv), format: 'csv', mediatype: 'text/csv', encoding: 'utf-8', title: f.title, description: f.row,
+    resources: tables.filter(f => localPath(f.csv) in files).flatMap(f => [[f, NAMED[f.id] ?? f.id, localPath(f.csv), f.title],
+      ...yearsOf(f, files).map(([year, path]) => [f, `${f.id}-${year}`, path, `${f.title}, ${year}`])]).map(([f, name, path, title]) => ({
+      profile: 'tabular-data-resource', name, path, format: 'csv', mediatype: 'text/csv', encoding: 'utf-8', title, description: f.row,
       schema: {
         fields: f.columns.map(c => ({ name: c.name, type: 'string', ...TYPES[c.type], description: [c.text, c.unit && `In ${c.unit}.`].filter(Boolean).join(' '),
           ...((c.required || c.values || c.type === 'partial-date') && { constraints: { ...(c.required && { required: true }), ...(c.values && { enum: c.values }), ...(c.type === 'partial-date' && { pattern: '\\d{4}(-\\d{2}(-\\d{2})?)?' }) } }) })),
