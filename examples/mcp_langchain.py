@@ -1,24 +1,16 @@
-"""Which CEO handover is next, and how did that company's say-on-pay vote go?
+"""Which companies change CEOs next, and how did their say-on-pay votes go?
 
 Python 3.12: pip install langchain-mcp-adapters==0.3.2
 Run: python examples/mcp_langchain.py  (no model or API key)
-
-Optional: keep the citations from today's brief with a local Hexagon control plane.
-pip install https://github.com/NexusFox88/Hexagon/releases/download/sdk-v0.2.0/hexagon_agent_sdk-0.2.0-py3-none-any.whl
-python examples/mcp_langchain.py --save
-python examples/mcp_langchain.py --read RUN_ID
 """
 
-import argparse
 import asyncio
 from uuid import uuid4
 
-SOURCE = "execscout-brief"
+from langchain_mcp_adapters.client import MultiServerMCPClient
 
 
-async def snapshot():
-    from langchain_mcp_adapters.client import MultiServerMCPClient
-
+async def main():
     client = MultiServerMCPClient({
         "execscout": {"transport": "streamable_http", "url": "https://execscout.org/mcp"}
     })
@@ -34,49 +26,29 @@ async def snapshot():
         return msg.artifact["structured_content"]
 
     brief = await call("get_daily_brief", kind="all", limit=1)
-    lines = [f"ExecScout (https://execscout.org) as of {brief['asOf']}"]
+    print(f"ExecScout (https://execscout.org) as of {brief['asOf']}")
     upcoming = [r for r in brief["upcoming"] if r["kind"] == "ceo" and r.get("ticker")]
     if not upcoming:
-        return lines + ["No upcoming CEO handover with a ticker in this brief."]
+        print("No upcoming CEO handover with a ticker in this brief.")
+        return
 
-    move = min(upcoming, key=lambda r: r["date"])
-    ticker = move["ticker"]
-    lines.append(f"{move['date']}  {ticker}  Incoming CEO: {move['inName']}")
-    lines.append(move["sourceUrl"])
-    votes = await call("get_board_votes", kind="say-on-pay", company=ticker)
-    rows = [r for r in votes["results"] if r.get("ticker") == ticker]
-    if not rows:
-        return lines + [f"No matching say-on-pay vote for {ticker} in this dataset."]
-    vote = max(rows, key=lambda r: r["meeting"])
-    lines.append(f"{vote['meeting']}  {ticker}  Say-on-pay support: {vote['supportPct']}%")
-    return lines + [vote["filingUrl"]]
+    first_date = min(move["date"] for move in upcoming)
+    for move in upcoming:
+        if move["date"] != first_date:
+            continue
+        ticker = move["ticker"]
+        print(f"{first_date}  {ticker}  Incoming CEO: {move['inName']}")
+        print(move["sourceUrl"])
+        votes = await call("get_board_votes", kind="say-on-pay", company=ticker)
+        rows = [r for r in votes["results"] if r.get("ticker") == ticker]
+        if not rows:
+            print(f"No matching say-on-pay vote for {ticker} in this dataset.")
+            continue
 
-
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--save", action="store_true")
-    mode.add_argument("--read", metavar="RUN_ID")
-    args = parser.parse_args()
-    if args.save or args.read:
-        from hexagon import Hexagon
-
-        client = Hexagon.local()
-    if args.read:
-        run = client.external_run(args.read)
-        if run["executor"] != SOURCE or run["state"] != "completed":
-            parser.error("Expected a completed ExecScout brief")
-        events = client.external_events(args.read)["events"]
-        lines, = [e["data"]["lines"] for e in events if e["type"] == "brief.snapshot"]
-    else:
-        lines = asyncio.run(snapshot())
-        if args.save:
-            job = client.track(SOURCE, str(uuid4()))
-            job.emit("brief", "brief.snapshot", {"lines": lines})
-            job.finish()
-            print(f"Run ID: {job.id}")
-    print(*lines, sep="\n")
+        vote = max(rows, key=lambda r: r["meeting"])
+        print(f"{vote['meeting']}  {ticker}  Say-on-pay support: {vote['supportPct']}%")
+        print(vote["filingUrl"])
 
 
 if __name__ == "__main__":
-    main()
+    asyncio.run(main())
