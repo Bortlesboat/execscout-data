@@ -707,7 +707,146 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "title": "S&P 500 say-on-pay votes",
-      "description": "One S&P 500 company's advisory vote on executive pay in the year the JSON file gives, lowest support first.",
+      "description": "One S&P 500 company's advisory vote on executive pay in the year the JSON file gives, lowest support first. The file moves on to the next year, and `yearly` keeps each one.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "meeting",
+            "type": "date",
+            "description": "Day of the meeting.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "support",
+            "type": "number",
+            "description": "Votes for, as a share of votes for and against. In percent.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "previous",
+            "type": "number",
+            "description": "The same at the meeting a year before. In percent."
+          },
+          {
+            "name": "change",
+            "type": "number",
+            "description": "`support` minus `previous`. In percentage points."
+          },
+          {
+            "name": "ceoPay",
+            "type": "number",
+            "description": "Total pay of the CEO for the last fiscal year that ended before the meeting. Where two people were CEO in that year it is the higher pay, and `ceoPayName` says whose. The vote itself is on the pay of all named executives. In USD."
+          },
+          {
+            "name": "for",
+            "type": "number",
+            "description": "Votes for. In shares.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "against",
+            "type": "number",
+            "description": "Votes against, and votes withheld where the ballot had those. In shares.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "abstain",
+            "type": "number",
+            "description": "Abstentions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "brokerNonVotes",
+            "type": "number",
+            "description": "Shares whose broker had no instructions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with the result.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceoPayName",
+            "type": "string",
+            "description": "Whose pay `ceoPay` is. It can be somebody who has left the office since."
+          },
+          {
+            "name": "ceoPayId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "ceoPayYearEnd",
+            "type": "date",
+            "description": "Last day of the fiscal year it was paid for."
+          },
+          {
+            "name": "ceoPayFiling",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with that pay."
+          }
+        ],
+        "primaryKey": [
+          "companyId"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "sp500-say-on-pay-2026",
+      "path": "data/sp500/say-on-pay-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 say-on-pay votes, 2026",
+      "description": "One S&P 500 company's advisory vote on executive pay in the year the JSON file gives, lowest support first. The file moves on to the next year, and `yearly` keeps each one.",
       "schema": {
         "fields": [
           {
@@ -846,7 +985,138 @@
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "title": "S&P 500 director votes",
-      "description": "One nominee at one S&P 500 company's election in the year the JSON file gives, lowest support first.",
+      "description": "One nominee at one S&P 500 company's election in the year the JSON file gives, lowest support first. The file moves on to the next year, and `yearly` keeps each one.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "director",
+            "type": "string",
+            "description": "Name of the nominee.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "directorId",
+            "type": "string",
+            "description": "Their ID at this company. Empty for someone our record of it doesn't have."
+          },
+          {
+            "name": "meeting",
+            "type": "date",
+            "description": "Day of the vote.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "support",
+            "type": "number",
+            "description": "Votes for, as a share of votes for, against and withheld. In percent.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "for",
+            "type": "number",
+            "description": "Votes for. In shares.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "against",
+            "type": "number",
+            "description": "Votes against. In shares."
+          },
+          {
+            "name": "withheld",
+            "type": "number",
+            "description": "Votes withheld. In shares."
+          },
+          {
+            "name": "abstain",
+            "type": "number",
+            "description": "Abstentions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "brokerNonVotes",
+            "type": "number",
+            "description": "Shares whose broker had no instructions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "shareClass",
+            "type": "string",
+            "description": "Class of shares, where the company's classes vote or count apart."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with the result.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "directorLedgerId",
+            "type": "string",
+            "description": "ID of the nominee across companies, for those with a page at `https://execscout.org/people/{id}`."
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "meeting",
+          "director",
+          "shareClass"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "sp500-director-votes-2026",
+      "path": "data/sp500/director-votes-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 director votes, 2026",
+      "description": "One nominee at one S&P 500 company's election in the year the JSON file gives, lowest support first. The file moves on to the next year, and `yearly` keeps each one.",
       "schema": {
         "fields": [
           {
@@ -1121,6 +1391,11 @@
             "name": "ceoLedgerId",
             "type": "string",
             "description": "ID of the person across companies, for those with a page at `https://execscout.org/people/{id}`."
+          },
+          {
+            "name": "meeting",
+            "type": "date",
+            "description": "Day of the vote behind `support`, as in the say-on-pay files."
           }
         ],
         "primaryKey": [

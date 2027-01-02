@@ -141,7 +141,7 @@ One CEO in office, longest-serving first. Two co-CEOs are two rows. Key: `compan
 
 [`data/sp500/say-on-pay.csv`](data/sp500/say-on-pay.csv) · [JSON](data/sp500/say-on-pay.json)
 
-One S&P 500 company's advisory vote on executive pay in the year the JSON file gives, lowest support first. Key: `companyId`.
+One S&P 500 company's advisory vote on executive pay in the year the JSON file gives, lowest support first. The file moves on to the next year, and `yearly` keeps each one. `yearly`: [2026](data/sp500/say-on-pay-2026.csv). Key: `companyId`.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -168,7 +168,7 @@ One S&P 500 company's advisory vote on executive pay in the year the JSON file g
 
 [`data/sp500/director-votes.csv`](data/sp500/director-votes.csv) · [JSON](data/sp500/director-votes.json)
 
-One nominee at one S&P 500 company's election in the year the JSON file gives, lowest support first. Key: `companyId`, `meeting`, `director`, `shareClass`.
+One nominee at one S&P 500 company's election in the year the JSON file gives, lowest support first. The file moves on to the next year, and `yearly` keeps each one. `yearly`: [2026](data/sp500/director-votes-2026.csv). Key: `companyId`, `meeting`, `director`, `shareClass`.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -220,6 +220,7 @@ One person who was CEO of an S&P 500 company during its last reported fiscal yea
 | `ratioPay` | number, USD, can be empty | The amount it used, where that isn't `total`. |
 | `ratioMismatch` | boolean, can be empty | `true` where the printed ratio is more than one off `ratioPay` divided by `medianEmployee`. |
 | `ceoLedgerId` | string, can be empty | ID of the person across companies, for those with a page at `https://execscout.org/people/{id}`. |
+| `meeting` | date, can be empty | Day of the vote behind `support`, as in the say-on-pay files. |
 
 ### Board interlocks
 

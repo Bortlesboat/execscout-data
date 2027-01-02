@@ -1,4 +1,4 @@
-# S&P 500 CEO Changes (2026)
+# S&P 500 CEO Changes (2026–2027)
 
 Source: [ExecScout](https://execscout.org/sp500/ceo-changes) · [JSON](https://execscout.org/api/v1/sp500/ceo-changes.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-changes.csv) · Checked 2026-12-31
 

@@ -2,7 +2,7 @@
 
 > Sourced directory of executives, boards, compensation, shareholder votes and leadership changes covering all 500 S&P 500 companies and 161 full company dossiers (542 companies in total). Every record cites its primary SEC filing or company disclosure.
 
-Latest filing check: 2026-12-31. All `/api/v1/` JSON and CSV endpoints, the `/mcp` Model Context Protocol server, and Markdown mirrors are public, free, CORS-enabled (`Access-Control-Allow-Origin: *`) and require no API key.
+Latest filing check: 2027-01-02. All `/api/v1/` JSON and CSV endpoints, the `/mcp` Model Context Protocol server, and Markdown mirrors are public, free, CORS-enabled (`Access-Control-Allow-Origin: *`) and require no API key.
 
 ## Look Up a Company
 
@@ -12,8 +12,8 @@ Latest filing check: 2026-12-31. All `/api/v1/` JSON and CSV endpoints, the `/mc
 
 ## Key Pages
 
-- [S&P 500 CEO changes (2026)](https://execscout.org/sp500/ceo-changes): 62 in effect and 21 announced (83 total across 78 companies, checked 2026-12-31).
-- [S&P 500 CFO changes (2026)](https://execscout.org/sp500/cfo-changes): 111 in effect and 25 announced (136 total across 122 companies, checked 2026-12-31). 13 CFOs leave to be CFO of another S&P 500 company and 7 become CEO of their own.
+- [S&P 500 CEO changes (2026–2027)](https://execscout.org/sp500/ceo-changes): 62 in effect and 21 announced (83 total across 78 companies, checked 2026-12-31).
+- [S&P 500 CFO changes (2026–2027)](https://execscout.org/sp500/cfo-changes): 111 in effect and 25 announced (136 total across 122 companies, checked 2026-12-31). 13 CFOs leave to be CFO of another S&P 500 company and 7 become CEO of their own.
 - [Longest-serving S&P 500 CEOs](https://execscout.org/sp500/ceo-tenure): all 504 chief executives in office by tenure, each start date with its filing. Longest: Stephen A. Schwarzman, Blackstone, since 1985. Median 5.0 years, average 7.2; 112 have served 10 years or more, 56 are in their first year (as of 2027-01-02).
 - [S&P 500 say on pay (2026)](https://execscout.org/sp500/say-on-pay): 487 advisory pay votes (5 failed under 50%, 25 under 70%, median 93.3%).
 - [S&P 500 director votes (2026)](https://execscout.org/sp500/director-votes): 4,813 director election tallies across 493 companies (3 under 50%, 24 under 70%, median 98.1%).
@@ -75,7 +75,7 @@ Latest filing check: 2026-12-31. All `/api/v1/` JSON and CSV endpoints, the `/mc
 
 ## API Endpoints (/api/v1/)
 
-- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 36 datasets (161 full records).
+- [Dataset manifest (JSON)](https://execscout.org/api/v1/manifest.json): Schema v1 catalog of 36 datasets (161 full records). `coverage.companies` is how many companies a file was checked for, `of` how many belong in it and `withRows`, where that is fewer, how many have a row. `checked` is the day its facts were last compared with the filings, and `checkedFrom` the oldest such day where companies have their own.
 - [CSV columns (JSON)](https://execscout.org/api/v1/columns.json): What a row of each CSV file is, its key, and the type, unit and meaning of every column.
 - [Companies and sources (JSON)](https://execscout.org/api/v1/companies.json): 161 records — Company IDs, listings, check dates and the sources behind each record.
 - [People (JSON)](https://execscout.org/api/v1/persons.json): 2,985 records — Person identities and the company rosters where they appear.
@@ -90,9 +90,9 @@ Latest filing check: 2026-12-31. All `/api/v1/` JSON and CSV endpoints, the `/mc
 - [S&P 500 CFO changes (CSV)](https://execscout.org/api/v1/sp500/cfo-changes.csv): 136 records — RFC 4180 CSV with UTF-8 BOM.
 - [S&P 500 CEO tenure (JSON)](https://execscout.org/api/v1/sp500/ceo-tenure.json): 504 records — Every chief executive in office today, longest-serving first: since when, for how many years, whether they also chair the board, and the filing that gives the date.
 - [S&P 500 CEO tenure (CSV)](https://execscout.org/api/v1/sp500/ceo-tenure.csv): 504 records — RFC 4180 CSV with UTF-8 BOM.
-- [S&P 500 say-on-pay votes (JSON)](https://execscout.org/api/v1/sp500/say-on-pay.json): 487 records — Advisory votes on executive pay: this year’s support and last year’s, the votes cast and the filing.
+- [S&P 500 say-on-pay votes (JSON)](https://execscout.org/api/v1/sp500/say-on-pay.json): 487 records — Advisory votes on executive pay: this year’s support and last year’s, the votes cast and the filing. Each year stays at its own address.
 - [S&P 500 say-on-pay votes (CSV)](https://execscout.org/api/v1/sp500/say-on-pay.csv): 487 records — RFC 4180 CSV with UTF-8 BOM.
-- [S&P 500 director votes (JSON)](https://execscout.org/api/v1/sp500/director-votes.json): 4,813 records — Votes for, against and withheld for each nominee in this year’s director elections, with the filing.
+- [S&P 500 director votes (JSON)](https://execscout.org/api/v1/sp500/director-votes.json): 4,813 records — Votes for, against and withheld for each nominee in this year’s director elections, with the filing. Each year stays at its own address.
 - [S&P 500 director votes (CSV)](https://execscout.org/api/v1/sp500/director-votes.csv): 4,813 records — RFC 4180 CSV with UTF-8 BOM.
 - [S&P 500 CEO pay (JSON)](https://execscout.org/api/v1/sp500/ceo-pay.json): 554 records — Total pay in the latest fiscal year, the pay ratio, median employee pay, shareholder return and the pay vote.
 - [S&P 500 CEO pay (CSV)](https://execscout.org/api/v1/sp500/ceo-pay.csv): 554 records — RFC 4180 CSV with UTF-8 BOM.

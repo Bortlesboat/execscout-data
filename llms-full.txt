@@ -5,8 +5,8 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 
 ## Headline Numbers
 
-- S&P 500 CEO changes (2026): **62** in effect across 58 companies; **21** announced still to come (https://execscout.org/sp500/ceo-changes).
-- S&P 500 CFO changes (2026): **111** in effect across 98 companies; **25** announced still to come (https://execscout.org/sp500/cfo-changes).
+- S&P 500 CEO changes (2026–2027): **62** in effect across 58 companies; **21** announced still to come (https://execscout.org/sp500/ceo-changes).
+- S&P 500 CFO changes (2026–2027): **111** in effect across 98 companies; **25** announced still to come (https://execscout.org/sp500/cfo-changes).
 - S&P 500 CEO tenure: median **5.0 years**, average **7.2**; **112** of 504 CEOs have served 10 years or more, **56** are in their first year (https://execscout.org/sp500/ceo-tenure).
 - S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes (https://execscout.org/sp500/say-on-pay).
 - S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees (https://execscout.org/sp500/director-votes).

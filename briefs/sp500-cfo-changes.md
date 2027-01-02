@@ -1,4 +1,4 @@
-# S&P 500 CFO Changes (2026)
+# S&P 500 CFO Changes (2026–2027)
 
 Source: [ExecScout](https://execscout.org/sp500/cfo-changes) · [JSON](https://execscout.org/api/v1/sp500/cfo-changes.json) · [CSV](https://execscout.org/api/v1/sp500/cfo-changes.csv) · Checked 2026-12-31
 

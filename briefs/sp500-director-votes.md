@@ -1,6 +1,6 @@
 # S&P 500 Director Election Votes (2026)
 
-Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https://execscout.org/api/v1/sp500/director-votes.json) · [CSV](https://execscout.org/api/v1/sp500/director-votes.csv) · Checked 2026-12-29
+Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https://execscout.org/api/v1/sp500/director-votes.json) · [CSV](https://execscout.org/api/v1/sp500/director-votes.csv) · Checked 2027-01-02
 
 **3 failed (<50%)**, **24 under 70%**, **76 under 80%**, median support **98.1%** across 4,813 nominees at 493 companies.
 

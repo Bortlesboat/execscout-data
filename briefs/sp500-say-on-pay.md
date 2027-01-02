@@ -1,6 +1,6 @@
 # S&P 500 Say-on-Pay Votes (2026)
 
-Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://execscout.org/api/v1/sp500/say-on-pay.json) · [CSV](https://execscout.org/api/v1/sp500/say-on-pay.csv) · Checked 2026-12-29
+Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://execscout.org/api/v1/sp500/say-on-pay.json) · [CSV](https://execscout.org/api/v1/sp500/say-on-pay.csv) · Checked 2027-01-02
 
 **5 failed (<50%)**, **25 under 70%**, median support **93.3%** across 487 S&P 500 advisory votes.
 
