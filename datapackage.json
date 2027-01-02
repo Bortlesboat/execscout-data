@@ -1,10 +1,10 @@
 {
   "profile": "tabular-data-package",
   "name": "execscout-open-data",
-  "title": "ExecScout — Public Company Executives, Boards, Pay & Shareholder Votes",
-  "description": "SEC-filing-sourced datasets covering all 500 S&P 500 companies and 161 full company dossiers (542 issuers total).",
+  "title": "ExecScout: executives, boards, pay and shareholder votes of public companies",
+  "description": "Sourced from SEC filings: every S&P 500 company, 161 companies with a full record, 542 in all.",
   "homepage": "https://execscout.org",
-  "version": "2026-12-28",
+  "version": "2027-01-02",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -14,82 +14,1343 @@
   ],
   "sources": [
     {
-      "title": "U.S. SEC EDGAR & Issuer Disclosures",
+      "title": "SEC EDGAR and company disclosures",
       "path": "https://www.sec.gov/edgar/searchedgar/companysearch"
     }
   ],
   "resources": [
     {
-      "name": "sp500-ceo-changes",
-      "path": "data/sp500/ceo-changes.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "title": "S&P 500 CEO Changes (2026–2027)"
-    },
-    {
-      "name": "sp500-cfo-changes",
-      "path": "data/sp500/cfo-changes.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "encoding": "utf-8",
-      "title": "S&P 500 CFO Changes (2026–2027)"
-    },
-    {
+      "profile": "tabular-data-resource",
       "name": "changes",
       "path": "data/changes.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "Executive and Director Changes since January 1, 2026"
+      "title": "Executive and director changes",
+      "description": "One change of one person at one company since January 1, 2026, newest announcement first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "ID of the change. It stays the same when a date, a name or the kind is corrected, so don't read facts from it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "announced",
+            "type": "string",
+            "description": "Day the change became public: the day of the filing or press release, or an earlier one it gives. The first news can be a few days older.",
+            "constraints": {
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "effective",
+            "type": "string",
+            "description": "First day in the office or seat, or the last day of whoever leaves.",
+            "constraints": {
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "person",
+            "type": "string",
+            "description": "Name of the person.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "personId",
+            "type": "string",
+            "description": "ID of the person at this company."
+          },
+          {
+            "name": "office",
+            "type": "string",
+            "description": "Office or seat.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "CEO",
+                "CFO",
+                "executive",
+                "director"
+              ]
+            }
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "`appointment` is a new office or seat. `departure` is from that office or seat, not always from the company. `role-change` is a new title or new duties.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "appointment",
+                "departure",
+                "role-change"
+              ]
+            }
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "The office in the filing's words."
+          },
+          {
+            "name": "interim",
+            "type": "boolean",
+            "description": "Whether the office is held for the time being.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "succeeds",
+            "type": "string",
+            "description": "Who held the office before. CEOs and CFOs only."
+          },
+          {
+            "name": "before",
+            "type": "string",
+            "description": "Previous job. CEOs and CFOs only."
+          },
+          {
+            "name": "next",
+            "type": "string",
+            "description": "What the person does next, where the filing says so."
+          },
+          {
+            "name": "headline",
+            "type": "string",
+            "description": "The change in one line.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "A fuller sentence, where the record has one."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "The SEC filing. Where there is none, the company's own notice or page, or a press report.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "path",
+            "type": "string",
+            "description": "Page of the person, or of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filed",
+            "type": "string",
+            "description": "Day that source was filed or published. Empty for a web page without a date.",
+            "constraints": {
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "recorded",
+            "type": "date",
+            "description": "Day the change first appeared in this file. The file began on 2027-01-02.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "updated",
+            "type": "date",
+            "description": "Day one of the facts was last corrected. Empty if none was."
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
+      "profile": "tabular-data-resource",
+      "name": "sp500-ceo-changes",
+      "path": "data/sp500/ceo-changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 CEO changes",
+      "description": "One change of CEO at an S&P 500 company, in effect since January 1, 2026 or announced for later.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "newCeo",
+            "type": "string",
+            "description": "Who takes the office. Empty while nobody is named."
+          },
+          {
+            "name": "newCeoId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "cameFrom",
+            "type": "string",
+            "description": "Their previous job."
+          },
+          {
+            "name": "origin",
+            "type": "string",
+            "description": "Whether they come from inside the company, from its board or from outside.",
+            "constraints": {
+              "enum": [
+                "inside",
+                "board",
+                "outside"
+              ]
+            }
+          },
+          {
+            "name": "interim",
+            "type": "boolean",
+            "description": "Whether they hold the office for the time being.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "newRole",
+            "type": "string",
+            "description": "`CEO`, or another form of it such as `co-CEO`."
+          },
+          {
+            "name": "oldCeo",
+            "type": "string",
+            "description": "Who leaves the office."
+          },
+          {
+            "name": "oldCeoId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "oldCeoNext",
+            "type": "string",
+            "description": "What they do next, such as `Retiring` or `Executive Chair`."
+          },
+          {
+            "name": "oldInterim",
+            "type": "boolean",
+            "description": "Whether they held the office for the time being.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "oldRole",
+            "type": "string",
+            "description": "Like `newRole`, for whoever leaves."
+          },
+          {
+            "name": "announced",
+            "type": "date",
+            "description": "Day of the filing, or an earlier one it gives.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "effective",
+            "type": "string",
+            "description": "Day of the handover. Empty where the filing gives none.",
+            "constraints": {
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "When it happens, where the filing gives no day, or another remark."
+          },
+          {
+            "name": "quote",
+            "type": "string",
+            "description": "The sentence of the filing that says so.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing behind the row.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "oldCeoLedgerId",
+            "type": "string",
+            "description": "ID across companies of whoever leaves, for those with a page at `https://execscout.org/people/{id}`."
+          },
+          {
+            "name": "newCeoLedgerId",
+            "type": "string",
+            "description": "The same for whoever takes the office."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Day of that filing.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "announced",
+          "oldCeo",
+          "newCeo"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "sp500-cfo-changes",
+      "path": "data/sp500/cfo-changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 CFO changes",
+      "description": "One change of CFO at an S&P 500 company, in effect since January 1, 2026 or announced for later.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "newCfo",
+            "type": "string",
+            "description": "Who takes the office. Empty while nobody is named."
+          },
+          {
+            "name": "newCfoId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "cameFrom",
+            "type": "string",
+            "description": "Their previous job."
+          },
+          {
+            "name": "origin",
+            "type": "string",
+            "description": "Whether they come from inside the company, from its board or from outside.",
+            "constraints": {
+              "enum": [
+                "inside",
+                "board",
+                "outside"
+              ]
+            }
+          },
+          {
+            "name": "interim",
+            "type": "boolean",
+            "description": "Whether they hold the office for the time being.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "newRole",
+            "type": "string",
+            "description": "`CFO`, or `principal financial officer` for whoever signs the reports at a company without a CFO."
+          },
+          {
+            "name": "oldCfo",
+            "type": "string",
+            "description": "Who leaves the office."
+          },
+          {
+            "name": "oldCfoId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "oldCfoNext",
+            "type": "string",
+            "description": "What they do next, such as `Retiring` or `CFO of FIS`."
+          },
+          {
+            "name": "oldInterim",
+            "type": "boolean",
+            "description": "Whether they held the office for the time being.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "oldRole",
+            "type": "string",
+            "description": "Like `newRole`, for whoever leaves."
+          },
+          {
+            "name": "announced",
+            "type": "date",
+            "description": "Day of the filing, or an earlier one it gives.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "effective",
+            "type": "string",
+            "description": "Day of the handover. Empty where the filing gives none.",
+            "constraints": {
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "When it happens, where the filing gives no day, or another remark."
+          },
+          {
+            "name": "quote",
+            "type": "string",
+            "description": "The sentence of the filing that says so.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing behind the row.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "oldCfoLedgerId",
+            "type": "string",
+            "description": "ID across companies of whoever leaves, for those with a page at `https://execscout.org/people/{id}`."
+          },
+          {
+            "name": "newCfoLedgerId",
+            "type": "string",
+            "description": "The same for whoever takes the office."
+          },
+          {
+            "name": "filed",
+            "type": "date",
+            "description": "Day of that filing.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "announced",
+          "oldCfo",
+          "newCfo"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
       "name": "sp500-ceo-tenure",
       "path": "data/sp500/ceo-tenure.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "S&P 500 CEO Tenure"
+      "title": "S&P 500 CEO tenure",
+      "description": "One CEO in office, longest-serving first. Two co-CEOs are two rows.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Place by time in office. CEOs who began on one date share it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceo",
+            "type": "string",
+            "description": "Name of the CEO.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceoId",
+            "type": "string",
+            "description": "Their ID at this company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "description": "`CEO`, `co-CEO`, `interim CEO`, or the office the company gives its principal executive officer.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "since",
+            "type": "string",
+            "description": "Start of the current term in that office.",
+            "constraints": {
+              "required": true,
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "years",
+            "type": "number",
+            "description": "Time in office in full tenths. A year or a month alone counts from its middle. In years.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "chair",
+            "type": "boolean",
+            "description": "Whether they also chair the board.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Interim, co-CEO, predecessor-company or earlier terms, which `years` leaves out."
+          },
+          {
+            "name": "noteFiling",
+            "type": "string",
+            "format": "uri",
+            "description": "Filing for the note, where it isn't `filing`."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing that gives the start date.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceoLedgerId",
+            "type": "string",
+            "description": "ID of the CEO across companies, for those with a page at `https://execscout.org/people/{id}`."
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "ceoId"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
+      "profile": "tabular-data-resource",
       "name": "sp500-say-on-pay",
       "path": "data/sp500/say-on-pay.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "S&P 500 Say-on-Pay Votes (2026)"
+      "title": "S&P 500 say-on-pay votes",
+      "description": "One S&P 500 company's advisory vote on executive pay in the year the JSON file gives, lowest support first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "meeting",
+            "type": "date",
+            "description": "Day of the meeting.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "support",
+            "type": "number",
+            "description": "Votes for, as a share of votes for and against. In percent.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "previous",
+            "type": "number",
+            "description": "The same at the meeting a year before. In percent."
+          },
+          {
+            "name": "change",
+            "type": "number",
+            "description": "`support` minus `previous`. In percentage points."
+          },
+          {
+            "name": "ceoPay",
+            "type": "number",
+            "description": "Total pay of the CEO for the last fiscal year that ended before the meeting. Where two people were CEO in that year it is the higher pay, and `ceoPayName` says whose. The vote itself is on the pay of all named executives. In USD."
+          },
+          {
+            "name": "for",
+            "type": "number",
+            "description": "Votes for. In shares.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "against",
+            "type": "number",
+            "description": "Votes against, and votes withheld where the ballot had those. In shares.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "abstain",
+            "type": "number",
+            "description": "Abstentions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "brokerNonVotes",
+            "type": "number",
+            "description": "Shares whose broker had no instructions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with the result.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceoPayName",
+            "type": "string",
+            "description": "Whose pay `ceoPay` is. It can be somebody who has left the office since."
+          },
+          {
+            "name": "ceoPayId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "ceoPayYearEnd",
+            "type": "date",
+            "description": "Last day of the fiscal year it was paid for."
+          },
+          {
+            "name": "ceoPayFiling",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with that pay."
+          }
+        ],
+        "primaryKey": [
+          "companyId"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
+      "profile": "tabular-data-resource",
       "name": "sp500-director-votes",
       "path": "data/sp500/director-votes.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "S&P 500 Director Election Votes (2026)"
+      "title": "S&P 500 director votes",
+      "description": "One nominee at one S&P 500 company's election in the year the JSON file gives, lowest support first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "director",
+            "type": "string",
+            "description": "Name of the nominee.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "directorId",
+            "type": "string",
+            "description": "Their ID at this company. Empty for someone our record of it doesn't have."
+          },
+          {
+            "name": "meeting",
+            "type": "date",
+            "description": "Day of the vote.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "support",
+            "type": "number",
+            "description": "Votes for, as a share of votes for, against and withheld. In percent.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "for",
+            "type": "number",
+            "description": "Votes for. In shares.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "against",
+            "type": "number",
+            "description": "Votes against. In shares."
+          },
+          {
+            "name": "withheld",
+            "type": "number",
+            "description": "Votes withheld. In shares."
+          },
+          {
+            "name": "abstain",
+            "type": "number",
+            "description": "Abstentions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "brokerNonVotes",
+            "type": "number",
+            "description": "Shares whose broker had no instructions. They don't count in the support percentage. In shares."
+          },
+          {
+            "name": "shareClass",
+            "type": "string",
+            "description": "Class of shares, where the company's classes vote or count apart."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with the result.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "directorLedgerId",
+            "type": "string",
+            "description": "ID of the nominee across companies, for those with a page at `https://execscout.org/people/{id}`."
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "meeting",
+          "director",
+          "shareClass"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
+      "profile": "tabular-data-resource",
       "name": "sp500-ceo-pay",
       "path": "data/sp500/ceo-pay.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "S&P 500 CEO Compensation"
+      "title": "S&P 500 CEO pay",
+      "description": "One person who was CEO of an S&P 500 company during its last reported fiscal year, highest total first. A year with two CEOs has two rows.",
+      "schema": {
+        "fields": [
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceo",
+            "type": "string",
+            "description": "Who was paid.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ceoId",
+            "type": "string",
+            "description": "Their ID at this company."
+          },
+          {
+            "name": "successor",
+            "type": "string",
+            "description": "Who has the office now, if it was handed over for good since."
+          },
+          {
+            "name": "fiscalYearEnd",
+            "type": "date",
+            "description": "Last day of the fiscal year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "total",
+            "type": "number",
+            "description": "Total pay in the Summary Compensation Table. In USD.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ratio",
+            "type": "number",
+            "description": "Pay ratio to the median employee, as the company reports it."
+          },
+          {
+            "name": "medianEmployee",
+            "type": "number",
+            "description": "Pay of the median employee, as the company reports it. In USD."
+          },
+          {
+            "name": "tsr",
+            "type": "number",
+            "description": "What $100 in the stock became over the years of the pay-versus-performance table. In USD."
+          },
+          {
+            "name": "peerTsr",
+            "type": "number",
+            "description": "The same for the peer group or index the company chose. In USD."
+          },
+          {
+            "name": "support",
+            "type": "number",
+            "description": "Support in the say-on-pay vote after this fiscal year. In percent."
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with the total.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "actuallyPaid",
+            "type": "number",
+            "description": "“Compensation actually paid” under SEC rules. It counts changes in the value of equity and pensions and can be negative. In USD."
+          },
+          {
+            "name": "payNote",
+            "type": "string",
+            "description": "Remark on the pay or the returns."
+          },
+          {
+            "name": "performanceFiling",
+            "type": "string",
+            "format": "uri",
+            "description": "Filing for the returns and `actuallyPaid`, where it isn't `filing`."
+          },
+          {
+            "name": "ratioFiling",
+            "type": "string",
+            "format": "uri",
+            "description": "Filing for the pay ratio, where it isn't `filing`."
+          },
+          {
+            "name": "ratioBasis",
+            "type": "string",
+            "description": "Whose pay the company used for the ratio, or what it counted."
+          },
+          {
+            "name": "ratioPay",
+            "type": "number",
+            "description": "The amount it used, where that isn't `total`. In USD."
+          },
+          {
+            "name": "ratioMismatch",
+            "type": "boolean",
+            "description": "`true` where the printed ratio is more than one off `ratioPay` divided by `medianEmployee`."
+          },
+          {
+            "name": "ceoLedgerId",
+            "type": "string",
+            "description": "ID of the person across companies, for those with a page at `https://execscout.org/people/{id}`."
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "fiscalYearEnd",
+          "ceo"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
+      "profile": "tabular-data-resource",
       "name": "board-interlocks",
       "path": "data/interlocks.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "Public Company Board Interlocks"
+      "title": "Board interlocks",
+      "description": "One person on two or more boards, most boards first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "ID of the person across companies. Their page is `https://execscout.org/people/{id}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the person.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "seatCount",
+            "type": "integer",
+            "description": "Number of boards among the companies covered.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companies",
+            "type": "string",
+            "description": "Names of the companies, separated by `; `.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "tickers",
+            "type": "string",
+            "description": "Their tickers, in the same order.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "roles",
+            "type": "string",
+            "description": "Role at each, as `company: role`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Page of the person.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "companyIds",
+            "type": "string",
+            "description": "IDs of the companies, in the same order.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "id"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
+      "profile": "tabular-data-resource",
       "name": "committee-chairs",
       "path": "data/committee-chairs.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "title": "Board Committee Chairs & Lead Directors"
+      "title": "Committee chairs and lead directors",
+      "description": "One chair of an audit, compensation or governance committee, or one lead independent director, lowest support first.",
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string",
+            "description": "Name of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "ticker",
+            "type": "string",
+            "description": "Main ticker of the company.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "GICS sector.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "description": "The role, in our words.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Audit chair",
+                "Compensation chair",
+                "Nominating & governance chair",
+                "Lead independent director"
+              ]
+            }
+          },
+          {
+            "name": "committee",
+            "type": "string",
+            "description": "Name of the committee, in the company's words.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "director",
+            "type": "string",
+            "description": "Name of the director.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "since",
+            "type": "string",
+            "description": "When they joined the board.",
+            "constraints": {
+              "pattern": "\\d{4}(-\\d{2}(-\\d{2})?)?"
+            }
+          },
+          {
+            "name": "tenureYears",
+            "type": "number",
+            "description": "Time on the board. In whole years where only the year they joined is on file. In years."
+          },
+          {
+            "name": "supportPct",
+            "type": "number",
+            "description": "Votes for them at that meeting, as a share of votes for, against and withheld. Empty for a director who wasn't up for election. In percent."
+          },
+          {
+            "name": "supportChangePts",
+            "type": "number",
+            "description": "Change from the meeting before. In percentage points."
+          },
+          {
+            "name": "meeting",
+            "type": "date",
+            "description": "Day of the latest meeting on file."
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Page of the director.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "filing",
+            "type": "string",
+            "format": "uri",
+            "description": "SEC filing with the votes or with the role."
+          },
+          {
+            "name": "companyId",
+            "type": "string",
+            "description": "ID of the company. Its page is `https://execscout.org/{companyId}`.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "personId",
+            "type": "string",
+            "description": "ID of the director at this company.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": [
+          "companyId",
+          "role",
+          "committee",
+          "director"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ]
 }

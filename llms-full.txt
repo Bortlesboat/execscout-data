@@ -11,7 +11,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 - S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes (https://execscout.org/sp500/say-on-pay).
 - S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees (https://execscout.org/sp500/director-votes).
 - S&P 500 CEO pay: median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
-- Board interlocks: **832** directors on 2+ boards (**123** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
+- Board interlocks: **838** directors on 2+ boards (**123** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
 
 ## Upcoming S&P 500 CEO Handovers (21)
 
