@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "execscout-open-data",
   "title": "ExecScout: executives, boards, pay and shareholder votes of public companies",
-  "description": "Sourced from SEC filings: every S&P 500 company, 161 companies with a full record, 542 in all.",
+  "description": "Sourced from SEC filings: every S&P 500 company, 161 companies with a full record, 546 in all.",
   "homepage": "https://execscout.org",
   "version": "2027-01-02",
   "licenses": [

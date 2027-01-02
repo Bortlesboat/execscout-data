@@ -2,9 +2,9 @@
 
 Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://execscout.org/api/v1/sp500/say-on-pay.json) · [CSV](https://execscout.org/api/v1/sp500/say-on-pay.csv) · Checked 2027-01-02
 
-**5 failed (<50%)**, **25 under 70%**, median support **93.3%** across 487 S&P 500 advisory votes.
+**5 failed (<50%)**, **26 under 70%**, median support **93.3%** across 490 S&P 500 advisory votes.
 
-## Votes Below 80% (41 companies; full 487-row table in JSON/CSV)
+## Votes Below 80% (42 companies; full 490-row table in JSON/CSV)
 
 | Company | Support | Prior Year | Change | CEO Pay | Meeting | Filing |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
@@ -14,6 +14,7 @@ Source: [ExecScout](https://execscout.org/sp500/say-on-pay) · [JSON](https://ex
 | Gen Digital (GEN) | 40.6% | 93.3% | -52.7 pts | $83.6M | 2026-09-09 | [Filing](https://www.sec.gov/Archives/edgar/data/849399/000084939926000053/gen-20260909.htm) |
 | Skyworks Solutions (SWKS) | 49.8% | 91.2% | -41.3 pts | $24.7M | 2026-05-13 | [Filing](https://www.sec.gov/Archives/edgar/data/4127/000000412726000031/swks-20260513.htm) |
 | Adobe (ADBE) | 50.7% | 80.3% | -29.7 pts | $51.2M | 2026-04-15 | [Filing](https://www.sec.gov/Archives/edgar/data/796343/000079634326000101/adbe-20260415.htm) |
+| Roivant Sciences (ROIV) | 54.1% | — | — | $3.1M | 2026-09-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm) |
 | BNY Mellon (BNY) | 55.6% | 94.4% | -38.8 pts | $83.5M | 2026-04-14 | [Filing](https://www.sec.gov/Archives/edgar/data/1390777/000119312526161599/d885145d8ka.htm) |
 | Corpay (CPAY) | 55.7% | 53.5% | +2.2 pts | $3.4M | 2026-05-07 | [Filing](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
 | Marvell Technology (MRVL) | 55.9% | 83.4% | -27.6 pts | $25.1M | 2026-06-25 | [Filing](https://www.sec.gov/Archives/edgar/data/1835632/000162828026045564/mrvl-20260625.htm) |

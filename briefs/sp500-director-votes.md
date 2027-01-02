@@ -2,9 +2,9 @@
 
 Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https://execscout.org/api/v1/sp500/director-votes.json) · [CSV](https://execscout.org/api/v1/sp500/director-votes.csv) · Checked 2027-01-02
 
-**3 failed (<50%)**, **24 under 70%**, **76 under 80%**, median support **98.1%** across 4,813 nominees at 493 companies.
+**3 failed (<50%)**, **25 under 70%**, **80 under 80%**, median support **98.1%** across 4,834 nominees at 497 companies.
 
-## Directors Below 85% Support (129 nominees; full 4,813-row dataset in JSON/CSV)
+## Directors Below 85% Support (134 nominees; full 4,834-row dataset in JSON/CSV)
 
 | Company | Director | Support | For | Against / Withheld | Meeting | Filing |
 | --- | --- | ---: | ---: | ---: | --- | --- |
@@ -24,6 +24,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Arista Networks (ANET) | Mark B. Templeton | 63.3% | 655,362,300 | 380,564,767 | 2026-05-29 | [Filing](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
 | A. O. Smith (AOS) | Christopher L. Mapes | 63.6% | 61,888,554 | 35,396,165 | 2026-04-13 | [Filing](https://www.sec.gov/Archives/edgar/data/91142/000009114226000078/aos-20260413.htm) |
 | Veeva Systems (VEEV) | Matthew J. Wallach | 63.7% | 84,161,990 | 47,870,106 | 2026-06-17 | [Filing](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000029/veev-20260617.htm) |
+| Roivant Sciences (ROIV) | Daniel Gold | 64.1% | 375,791,264 | 210,203,958 | 2026-09-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm) |
 | Ralph Lauren (RL) | Darren Walker | 65.6% | 19,909,048 | 10,438,404 | 2026-07-30 | [Filing](https://www.sec.gov/Archives/edgar/data/1037038/000095014226002236/eh260814840_8k.htm) |
 | Trimble (TRMB) | Kaigham (Ken) Gabriel | 66.7% | 133,387,509 | 66,477,828 | 2026-05-26 | [Filing](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
 | Trimble (TRMB) | Thomas Sweet | 67.2% | 134,302,119 | 65,563,218 | 2026-05-26 | [Filing](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
@@ -36,6 +37,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Vertiv (VRT) | Roger Fradin | 70.3% | 207,619,818 | 87,785,552 | 2026-06-17 | [Filing](https://www.sec.gov/Archives/edgar/data/1674101/000162828026044317/vrt-20260617.htm) |
 | Supermicro (SMCI) | Tally Liu | 70.9% | 198,617,591 | 81,683,964 | 2026-04-15 | [Filing](https://www.sec.gov/Archives/edgar/data/1375365/000137536526000012/smci-20260415.htm) |
 | Labcorp (LH) | Garheng Kong | 71.4% | 50,153,535 | 20,110,931 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/920148/000092014826000143/lh-20260521.htm) |
+| Roivant Sciences (ROIV) | Meghan FitzGerald | 72.1% | 422,428,908 | 163,566,314 | 2026-09-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm) |
 | Corpay (CPAY) | Steven T. Stull | 72.5% | 42,038,207 | 15,952,350 | 2026-05-07 | [Filing](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
 | Verisign (VRSN) | Matthew J. Desch | 72.7% | 55,667,984 | 20,863,958 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/1014473/000101447326000023/vrsn-20260521.htm) |
 | Welltower (WELL) | Johnese M. Spisso | 73.4% | 465,929,347 | 169,190,898 | 2026-05-21 | [Filing](https://www.sec.gov/Archives/edgar/data/766704/000119312526237176/d113025d8k.htm) |
@@ -73,6 +75,8 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | T-Mobile US (TMUS) | Raphael Kübler | 78.3% | 773,236,481 | 214,179,998 | 2026-06-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1283699/000119312526275787/d167113d8k.htm) |
 | T-Mobile US (TMUS) | Dominique Leroy | 78.3% | 773,292,579 | 214,123,900 | 2026-06-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1283699/000119312526275787/d167113d8k.htm) |
 | Alexandria Real Estate Equities (ARE) | James P. Cain | 78.4% | 112,086,084 | 30,933,159 | 2026-05-13 | [Filing](https://www.sec.gov/Archives/edgar/data/1035443/000103544326000054/are-20260513.htm) |
+| Rocket Companies (RKT) | Matthew Rizik | 78.5% | 1,817,131,045 | 496,753,483 | 2026-06-10 | [Filing](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000070/rkt-20260610.htm) |
+| SharkNinja (SN) | Chi Kin Max Hui | 78.7% | 98,131,389 | 26,564,567 | 2026-06-18 | [Filing](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm) |
 | T-Mobile US (TMUS) | Christian P. Illek | 78.9% | 779,242,326 | 208,174,153 | 2026-06-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1283699/000119312526275787/d167113d8k.htm) |
 | CSX (CSX) | John J. Zillmer | 79.0% | 1,122,661,746 | 299,018,366 | 2026-05-12 | [Filing](https://www.sec.gov/Archives/edgar/data/277948/000095010326007181/dp246573_8k.htm) |
 | Ecolab (ECL) | John J. Zillmer | 79.1% | 188,749,720 | 50,009,354 | 2026-05-07 | [Filing](https://www.sec.gov/Archives/edgar/data/31462/000110465926058710/ecl-20260507x8k.htm) |
@@ -125,6 +129,7 @@ Source: [ExecScout](https://execscout.org/sp500/director-votes) · [JSON](https:
 | Copart (CPRT) | Daniel J. Englander | 83.8% | 597,496,889 | 115,554,283 | 2026-12-01 | [Filing](https://www.sec.gov/Archives/edgar/data/900075/000119312526489724/d191794d8k.htm) |
 | Biogen (BIIB) | William A. Hawkins | 83.8% | 102,135,204 | 19,683,098 | 2026-06-09 | [Filing](https://www.sec.gov/Archives/edgar/data/875045/000095015726000700/form8-k.htm) |
 | Skyworks Solutions (SWKS) | Kevin L. Beebe | 84.0% | 91,307,647 | 17,426,070 | 2026-05-13 | [Filing](https://www.sec.gov/Archives/edgar/data/4127/000000412726000031/swks-20260513.htm) |
+| SharkNinja (SN) | Timothy R. Warner | 84.2% | 104,937,676 | 19,757,587 | 2026-06-18 | [Filing](https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm) |
 | CenterPoint Energy (CNP) | Theodore F. Pound | 84.2% | 488,153,294 | 91,694,397 | 2026-04-16 | [Filing](https://www.sec.gov/Archives/edgar/data/1130310/000110465926044889/tm2612010d1_8k.htm) |
 | Lennar (LEN) | Jeffrey Sonnenfeld | 84.2% | 383,992,151 | 72,088,684 | 2026-04-08 | [Filing](https://www.sec.gov/Archives/edgar/data/920760/000162828026024894/len-20260408.htm) |
 | Incyte (INCY) | Jean-Jacques Bienaimé | 84.2% | 146,654,017 | 27,455,623 | 2026-06-08 | [Filing](https://www.sec.gov/Archives/edgar/data/879169/000087916926000043/incy-20260608.htm) |

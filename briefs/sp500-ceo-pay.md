@@ -2,9 +2,9 @@
 
 Source: [ExecScout](https://execscout.org/sp500/ceo-pay) · [JSON](https://execscout.org/api/v1/sp500/ceo-pay.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-pay.csv) · Checked 2026-12-29
 
-Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median pay ratio **204:1**; **33** at $50M+.
+Median CEO total pay **$18.6M** across 497 companies (553 CEO records); median pay ratio **205:1**; **34** at $50M+.
 
-## Top 100 Highest-Paid S&P 500 CEOs (full 554-row dataset in JSON/CSV)
+## Top 100 Highest-Paid S&P 500 CEOs (full 553-row dataset in JSON/CSV)
 
 | Company | CEO | Total Pay | Pay Ratio | Median Employee | Say-on-Pay | FY End | Filing |
 | --- | --- | ---: | ---: | ---: | ---: | --- | --- |
@@ -38,6 +38,7 @@ Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median p
 | Cadence Design Systems (CDNS) | Anirudh Devgan | $56.7M | 592:1 | $95,689 | 86.9% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/813672/000119312526124264/d932644ddef14a.htm) |
 | AMD (AMD) | Lisa T. Su | $55.2M | 341:1 | $161,780 | 92.6% | 2025-12-28 | [Filing](https://www.sec.gov/Archives/edgar/data/2488/000119312526129057/d85856ddef14a.htm) |
 | Netflix (NFLX) | Ted Sarandos | $53.9M | 255:1 | $211,201 | 83.7% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm) |
+| Rocket Companies (RKT) | Varun Krishna | $52.9M | 469:1 | $112,820 | — | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm) |
 | ServiceNow (NOW) | William R. McDermott | $51.6M | 251:1 | $205,259 | 85.5% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now-20260406.htm) |
 | Adobe (ADBE) | Shantanu Narayen | $51.2M | 217:1 | $235,989 | 50.7% | 2025-11-28 | [Filing](https://www.sec.gov/Archives/edgar/data/796343/000079634326000043/adbe-20260227.htm) |
 | T-Mobile US (TMUS) | Mike Sievert | $50.4M | 499:1 | $76,141 | 73.3% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm) |
@@ -107,4 +108,3 @@ Median CEO total pay **$18.5M** across 497 companies (554 CEO records); median p
 | Gilead Sciences (GILD) | Daniel P. O’Day | $28.4M | 119:1 | $238,979 | 92.5% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/882095/000130817926000106/gild014721-def14a.htm) |
 | Coherent (COHR) | James R. Anderson | $28.3M | 1381:1 | $20,527 | 90.6% | 2026-06-30 | [Filing](https://www.sec.gov/Archives/edgar/data/820318/000110465926114847/tm264288-6_def14a.htm) |
 | Southern Company (SO) | Christopher C. Womack | $28.2M | 163:1 | $173,100 | 95.2% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/92122/000009212226000028/so-20260402.htm) |
-| IQVIA (IQV) | Ari Bousbib | $28.1M | 275:1 | $102,424 | 80.1% | 2025-12-31 | [Filing](https://www.sec.gov/Archives/edgar/data/1478242/000162828026012892/iqv-20260227.htm) |

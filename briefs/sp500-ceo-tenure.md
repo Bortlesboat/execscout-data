@@ -2,11 +2,11 @@
 
 Source: [ExecScout](https://execscout.org/sp500/ceo-tenure) · [JSON](https://execscout.org/api/v1/sp500/ceo-tenure.json) · [CSV](https://execscout.org/api/v1/sp500/ceo-tenure.csv) · As of 2027-01-02
 
-Stephen A. Schwarzman of Blackstone is the longest-serving S&P 500 CEO, in office since 1985, followed by Larry Fink of BlackRock (1988) and Leonard S. Schleifer of Regeneron Pharmaceuticals (1988). Median time in office **5.0 years**, average **7.2 years** across 504 CEOs of 498 companies; **112** have served 10 years or more, **34** 20 years or more, and **56** are in their first year. **199** also chair the board.
+Stephen A. Schwarzman of Blackstone is the longest-serving S&P 500 CEO, in office since 1985, followed by Larry Fink of BlackRock (1988) and Leonard S. Schleifer of Regeneron Pharmaceuticals (1988). Median time in office **5.0 years**, average **7.2 years** across 505 CEOs of 499 companies; **113** have served 10 years or more, **34** 20 years or more, and **55** are in their first year. **200** also chair the board.
 
 A start date given only as a year or a month counts from its middle, and a year alone is marked “~”. Time as interim or co-CEO, at a predecessor company or in an earlier term is noted and not counted.
 
-## In Office 10 Years or More (112 CEOs; all 504 in JSON/CSV)
+## In Office 10 Years or More (113 CEOs; all 505 in JSON/CSV)
 
 | Rank | Company | CEO | CEO Since | Years | Chairs Board | Note | Filing |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |
@@ -106,80 +106,80 @@ A start date given only as a year or a month counts from its middle, and a year 
 | 92 | TJX Companies (TJX) | Ernie Herrman | 2016-01 | 10.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/109198/000010919826000008/tjx-20260131.htm) |
 | 95 | Quanta Services (PWR) | Earl C. Austin, Jr. | 2016-03 | 10.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1050915/000119312526150293/d118470ddef14a.htm) |
 | 96 | Ametek (AME) | David A. Zapico | 2016-05-05 | 10.6 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1037868/000129993316002406/htm_53468.htm) |
+| 97 | Cheniere Energy (LNG) | Jack A. Fusco | 2016-05 | 10.6 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/3570/000119312526144572/d93921ddef14a.htm) |
 | 97 | Delta Air Lines (DAL) | Edward H. Bastian | 2016-05 | 10.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm) |
 | 97 | The J.M. Smucker Company (SJM) | Mark Smucker | 2016-05 | 10.6 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/91419/000119312526283858/d227901ddef14a.htm) |
-| 99 | First Solar (FSLR) | Mark R. Widmar | 2016-07 | 10.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm) |
-| 99 | Marvell Technology (MRVL) | Matthew J. Murphy | 2016-07 | 10.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1835632/000110465926060253/tm261486-1_def14a.htm) |
-| 99 | Progressive Corporation (PGR) | Susan Patricia Griffith | 2016-07 | 10.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm) |
-| 99 | Rockwell Automation (ROK) | Blake D. Moret | 2016-07 | 10.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000091/rok-20261222.htm) |
-| 103 | PulteGroup (PHM) | Ryan R. Marshall | 2016-09-08 | 10.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/822416/000082241626000016/phm-20260312.htm) |
-| 104 | Edison International (EIX) | Pedro J. Pizarro | 2016-10 | 10.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm) |
-| 104 | IQVIA (IQV) | Ari Bousbib | 2016-10 | 10.2 | Yes | CEO of IMS Health from 2010 until the merger that formed IQVIA | [Filing](https://www.sec.gov/Archives/edgar/data/1478242/000119312517052162/d324461ddef14a.htm) |
-| 104 | W. W. Grainger (GWW) | Donald G. Macpherson | 2016-10 | 10.2 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm) |
-| 107 | CME Group (CME) | Terrence A. Duffy | 2016-11 | 10.1 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm) |
-| 107 | Waste Management (WM) | James C. Fish, Jr. | 2016-11 | 10.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/823768/000110465926037381/tm261369-1_def14a.htm) |
-| 109 | Booking Holdings (BKNG) | Glenn D. Fogel | 2017-01-01 | 10.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1075531/000107553116000122/a8-kceoappointmentxdec2016.htm) |
-| 109 | Eli Lilly (LLY) | David Ricks | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/59478/000005947816000395/a8-kceoannouncement2016.htm) |
-| 109 | ExxonMobil (XOM) | Darren W. Woods | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm) |
-| 109 | Nasdaq (NDAQ) | Adena T. Friedman | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1120193/000162828026027245/ndaq-20260424.htm) |
+| 100 | First Solar (FSLR) | Mark R. Widmar | 2016-07 | 10.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1274494/000127449426000021/fslr-20251231.htm) |
+| 100 | Marvell Technology (MRVL) | Matthew J. Murphy | 2016-07 | 10.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1835632/000110465926060253/tm261486-1_def14a.htm) |
+| 100 | Progressive Corporation (PGR) | Susan Patricia Griffith | 2016-07 | 10.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm) |
+| 100 | Rockwell Automation (ROK) | Blake D. Moret | 2016-07 | 10.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000091/rok-20261222.htm) |
+| 104 | PulteGroup (PHM) | Ryan R. Marshall | 2016-09-08 | 10.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/822416/000082241626000016/phm-20260312.htm) |
+| 105 | Edison International (EIX) | Pedro J. Pizarro | 2016-10 | 10.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/827052/000082705226000012/eix-20251231.htm) |
+| 105 | IQVIA (IQV) | Ari Bousbib | 2016-10 | 10.2 | Yes | CEO of IMS Health from 2010 until the merger that formed IQVIA | [Filing](https://www.sec.gov/Archives/edgar/data/1478242/000119312517052162/d324461ddef14a.htm) |
+| 105 | W. W. Grainger (GWW) | Donald G. Macpherson | 2016-10 | 10.2 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/277135/000027713526000011/gww-20251231.htm) |
+| 108 | CME Group (CME) | Terrence A. Duffy | 2016-11 | 10.1 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1156375/000162828026020500/cme-20260323.htm) |
+| 108 | Waste Management (WM) | James C. Fish, Jr. | 2016-11 | 10.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/823768/000110465926037381/tm261369-1_def14a.htm) |
+| 110 | Booking Holdings (BKNG) | Glenn D. Fogel | 2017-01-01 | 10.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1075531/000107553116000122/a8-kceoappointmentxdec2016.htm) |
+| 110 | Eli Lilly (LLY) | David Ricks | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/59478/000005947816000395/a8-kceoannouncement2016.htm) |
+| 110 | ExxonMobil (XOM) | Darren W. Woods | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/34088/000003408826000045/xom-20251231.htm) |
+| 110 | Nasdaq (NDAQ) | Adena T. Friedman | 2017-01-01 | 10.0 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1120193/000162828026027245/ndaq-20260424.htm) |
 
-## In Their First Year (56 CEOs)
+## In Their First Year (55 CEOs)
 
 | Rank | Company | CEO | CEO Since | Years | Chairs Board | Note | Filing |
 | ---: | --- | --- | --- | ---: | --- | --- | --- |
-| 449 | CF Industries (CF) | Christopher D. Bohn | 2026-01-04 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm) |
-| 449 | Textron (TXT) | Lisa M. Atherton | 2026-01-04 | 0.9 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm) |
-| 451 | Target (TGT) | Michael J. Fiddelke | 2026-02-01 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm) |
-| 452 | HP (HPQ) | Bruce Broussard (interim CEO) | 2026-02-03 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/47217/000114036126003514/ef20064653_8k.htm) |
-| 453 | Workday (WDAY) | Aneel Bhusri | 2026-02-06 | 0.9 | Yes | Also CEO from 2014 to 2020, and co-CEO from 2009 to 2014 and from 2020 to January 2024 | [Filing](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000007/wday-20260206.htm) |
-| 454 | Kroger (KR) | Gregory S. Foran | 2026-02-10 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/56873/000110465926012061/tm265602d1_8k.htm) |
-| 455 | Norwegian Cruise Line Holdings (NCLH) | John W. Chidsey | 2026-02-12 | 0.8 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1513761/000117184326000788/f8k_021226.htm) |
-| 456 | Walmart (WMT) | John R. Furner | 2026-02 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm) |
-| 457 | Las Vegas Sands (LVS) | Patrick Dumont | 2026-03-01 | 0.8 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm) |
-| 457 | PayPal (PYPL) | Enrique Lores | 2026-03-01 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1633917/000119312526035860/d68718d8k.htm) |
-| 459 | Henry Schein (HSIC) | Frederick M. Lowery | 2026-03-02 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1000228/000119312526009725/d52378d8k.htm) |
-| 460 | Walt Disney (DIS) | Josh D'Amaro | 2026-03-18 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000022/dis-20260202.htm) |
-| 461 | Simon Property Group (SPG) | Eli Simon | 2026-03-23 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1063761/000110465926033931/tm269613d1_8k.htm) |
-| 462 | Camden Property Trust (CPT) | Alexander J. Jessett | 2026-03-24 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/906345/000119312526127725/d55686d8k.htm) |
-| 463 | Coca-Cola (KO) | Henrique Braun | 2026-03-31 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/21344/000155278125000454/e25454_ko-8k.htm) |
-| 464 | Public Storage (PSA) | Tom Boyle | 2026-04-01 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1393311/000119312526048660/d793613d8k.htm) |
-| 465 | Constellation Brands (STZ) | Nicholas I. Fink | 2026-04-13 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/16918/000119312526048815/d31913d8k.htm) |
-| 466 | NRG Energy (NRG) | Robert J. Gaudette | 2026-04-30 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1013871/000110465926052882/tm2612875d2_8ka.htm) |
-| 467 | Charles River Laboratories (CRL) | Birgit Girshick | 2026-05-05 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1100682/000162828026001603/crl-20260108.htm) |
-| 468 | Idexx Laboratories (IDXX) | Michael Erickson | 2026-05-12 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/874716/000110465926003103/tm262817d1_8k.htm) |
-| 469 | Altria (MO) | Salvatore Mancuso | 2026-05-14 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/764180/000076418026000073/mo-20260513.htm) |
-| 470 | American International Group (AIG) | Eric Andersen | 2026-06-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/5272/000000527226000042/aig-20260427.htm) |
-| 470 | FedEx Freight (FDXF) | John A. Smith | 2026-06-01 | 0.5 | No | Since the spin-off from FedEx | [Filing](https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/fdxf-20260531.htm) |
-| 470 | Occidental Petroleum (OXY) | Richard A. Jackson | 2026-06-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/797468/000095015726000569/form8-k.htm) |
-| 473 | Fiserv (FISV) | Panagiotis Georgakopoulos | 2026-06-14 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/798354/000119312526270336/d153349d8k.htm) |
-| 474 | Honeywell Aerospace (HONA) | James Currier | 2026-06-29 | 0.5 | No | Since the spin-off from Honeywell | [Filing](https://www.sec.gov/Archives/edgar/data/2089271/000119312526302021/d132076d424b3.htm) |
-| 475 | Cigna (CI) | Brian C. Evanko | 2026-07-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1739940/000114036126007450/ef20066976_8k.htm) |
-| 475 | Dow (DOW) | Karen S. Carter | 2026-07-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1751788/000119312526153769/d103960d8k.htm) |
-| 477 | Fastenal (FAST) | Jeffery M. Watts | 2026-07-16 | 0.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/815556/000081555625000123/fast-20251219.htm) |
-| 478 | Copart (CPRT) | A. Jayson Adair | 2026-07-31 | 0.4 | Yes | Also CEO from February 2010 to April 2022, and co-CEO from then to April 2024 | [Filing](https://www.sec.gov/Archives/edgar/data/900075/000119312526286982/d70617d8k.htm) |
-| 479 | L3Harris (LHX) | Samir Mehta | 2026-08-17 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/202058/000020205826000066/hrs-20260816.htm) |
-| 479 | Vivmark Residential (VMRK) | Benjamin W. Schall | 2026-08-17 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/906107/000119312526233381/d228019d8k.htm) |
-| 481 | West Pharmaceutical Services (WST) | Michel Lagarde | 2026-08-31 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/105770/000010577026000080/wst-20260531.htm) |
-| 482 | Apple (AAPL) | John Ternus | 2026-09-01 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm) |
-| 482 | ConocoPhillips (COP) | Andrew M. O'Brien | 2026-09-01 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm) |
-| 482 | Truist Financial (TFC) | Michael P. Lyons | 2026-09-01 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/92230/000119312526270320/d118981d8k.htm) |
-| 485 | Lululemon (LULU) | Heidi O'Neill | 2026-09-08 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000129/lulu-20260908.htm) |
-| 486 | Danaher Corporation (DHR) | Julie Sawyer Montgomery | 2026-10-01 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm) |
-| 486 | Domino's (DPZ) | Joseph H. Jordan | 2026-10-01 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1286681/000119312526277510/d50178d8k.htm) |
-| 486 | Vylor (VYLR) | Charles V. Magro | 2026-10-01 | 0.2 | No | CEO of Corteva from November 2021 until the separation | [Filing](https://www.sec.gov/Archives/edgar/data/2128626/000119312526417083/d332956d8k.htm) |
-| 489 | Tyson Foods (TSN) | Jeffrey K. Schomburger | 2026-10-04 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/100493/000010049326000026/tsn-20260528.htm) |
-| 490 | Skydance (SKYD) | Ynon Kreiz (co-CEO) | 2026-10-05 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/2041610/000110465926112829/tm2626659d2_8k.htm) |
-| 491 | Expand Energy (EXE) | Daniel E. Brown | 2026-10-26 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/895126/000110465926116739/tm2627775d1_8k.htm) |
-| 491 | Hormel Foods (HRL) | John F. Ghingo | 2026-10-26 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/48465/000004846526000047/hrl-20260727.htm) |
-| 493 | Best Buy (BBY) | Jason Bonfig | 2026-11-01 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/764478/000076447826000012/bby-20260419.htm) |
-| 494 | Erie Indemnity (ERIE) | Brian W. Bolash (interim CEO) | 2026-11-03 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/922621/000162828026069468/erie-20261102.htm) |
-| 495 | Home Depot (HD) | Richard V. McPhail | 2026-11-23 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm) |
-| 496 | Adobe (ADBE) | Anil Chakravarthy | 2026-12-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm) |
-| 496 | AES (AES) | Ricardo Manuel Falú | 2026-12-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_8k.htm) |
-| 498 | Align Technology (ALGN) | Jennifer L. Davis | 2026-12-31 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1097149/000109714926000078/algn-20261026.htm) |
-| 499 | Dollar General (DG) | Jerry W. "JJ" Fleeman, Jr. | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/29534/000110465926033643/tm269511d1_8k.htm) |
-| 499 | Extra Space Storage (EXR) | W. Noah Springer | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1289490/000128949026000058/exr-20260824.htm) |
-| 499 | General Dynamics (GD) | Danny Deep | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm) |
-| 499 | General Mills (GIS) | Dana M. McNabb | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/40704/000162828026063892/gis-20260929.htm) |
-| 499 | Steel Dynamics (STLD) | Theresa E. Wagler | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1022671/000110465926090129/tm2622182d1_8k.htm) |
-| 499 | Stryker Corporation (SYK) | Spencer S. Stiles | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |
+| 451 | CF Industries (CF) | Christopher D. Bohn | 2026-01-04 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm) |
+| 451 | Textron (TXT) | Lisa M. Atherton | 2026-01-04 | 0.9 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/217346/000110465925101558/tm2529295d1_8k.htm) |
+| 453 | Target (TGT) | Michael J. Fiddelke | 2026-02-01 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/27419/000002741925000114/tgt-20250815.htm) |
+| 454 | HP (HPQ) | Bruce Broussard (interim CEO) | 2026-02-03 | 0.9 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/47217/000114036126003514/ef20064653_8k.htm) |
+| 455 | Workday (WDAY) | Aneel Bhusri | 2026-02-06 | 0.9 | Yes | Also CEO from 2014 to 2020, and co-CEO from 2009 to 2014 and from 2020 to January 2024 | [Filing](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000007/wday-20260206.htm) |
+| 456 | Kroger (KR) | Gregory S. Foran | 2026-02-10 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/56873/000110465926012061/tm265602d1_8k.htm) |
+| 457 | Norwegian Cruise Line Holdings (NCLH) | John W. Chidsey | 2026-02-12 | 0.8 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1513761/000117184326000788/f8k_021226.htm) |
+| 458 | Walmart (WMT) | John R. Furner | 2026-02 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm) |
+| 459 | Las Vegas Sands (LVS) | Patrick Dumont | 2026-03-01 | 0.8 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm) |
+| 459 | PayPal (PYPL) | Enrique Lores | 2026-03-01 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1633917/000119312526035860/d68718d8k.htm) |
+| 461 | Henry Schein (HSIC) | Frederick M. Lowery | 2026-03-02 | 0.8 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1000228/000119312526009725/d52378d8k.htm) |
+| 462 | Walt Disney (DIS) | Josh D'Amaro | 2026-03-18 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000022/dis-20260202.htm) |
+| 463 | Simon Property Group (SPG) | Eli Simon | 2026-03-23 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1063761/000110465926033931/tm269613d1_8k.htm) |
+| 464 | Camden Property Trust (CPT) | Alexander J. Jessett | 2026-03-24 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/906345/000119312526127725/d55686d8k.htm) |
+| 465 | Coca-Cola (KO) | Henrique Braun | 2026-03-31 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/21344/000155278125000454/e25454_ko-8k.htm) |
+| 466 | Public Storage (PSA) | Tom Boyle | 2026-04-01 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1393311/000119312526048660/d793613d8k.htm) |
+| 467 | Constellation Brands (STZ) | Nicholas I. Fink | 2026-04-13 | 0.7 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/16918/000119312526048815/d31913d8k.htm) |
+| 468 | NRG Energy (NRG) | Robert J. Gaudette | 2026-04-30 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1013871/000110465926052882/tm2612875d2_8ka.htm) |
+| 469 | Charles River Laboratories (CRL) | Birgit Girshick | 2026-05-05 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1100682/000162828026001603/crl-20260108.htm) |
+| 470 | Idexx Laboratories (IDXX) | Michael Erickson | 2026-05-12 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/874716/000110465926003103/tm262817d1_8k.htm) |
+| 471 | Altria (MO) | Salvatore Mancuso | 2026-05-14 | 0.6 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/764180/000076418026000073/mo-20260513.htm) |
+| 472 | American International Group (AIG) | Eric Andersen | 2026-06-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/5272/000000527226000042/aig-20260427.htm) |
+| 472 | FedEx Freight (FDXF) | John A. Smith | 2026-06-01 | 0.5 | No | Since the spin-off from FedEx | [Filing](https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/fdxf-20260531.htm) |
+| 472 | Occidental Petroleum (OXY) | Richard A. Jackson | 2026-06-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/797468/000095015726000569/form8-k.htm) |
+| 475 | Fiserv (FISV) | Panagiotis Georgakopoulos | 2026-06-14 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/798354/000119312526270336/d153349d8k.htm) |
+| 476 | Honeywell Aerospace (HONA) | James Currier | 2026-06-29 | 0.5 | No | Since the spin-off from Honeywell | [Filing](https://www.sec.gov/Archives/edgar/data/2089271/000119312526302021/d132076d424b3.htm) |
+| 477 | Cigna (CI) | Brian C. Evanko | 2026-07-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1739940/000114036126007450/ef20066976_8k.htm) |
+| 477 | Dow (DOW) | Karen S. Carter | 2026-07-01 | 0.5 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1751788/000119312526153769/d103960d8k.htm) |
+| 479 | Fastenal (FAST) | Jeffery M. Watts | 2026-07-16 | 0.4 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/815556/000081555625000123/fast-20251219.htm) |
+| 480 | Copart (CPRT) | A. Jayson Adair | 2026-07-31 | 0.4 | Yes | Also CEO from February 2010 to April 2022, and co-CEO from then to April 2024 | [Filing](https://www.sec.gov/Archives/edgar/data/900075/000119312526286982/d70617d8k.htm) |
+| 481 | L3Harris (LHX) | Samir Mehta | 2026-08-17 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/202058/000020205826000066/hrs-20260816.htm) |
+| 481 | Vivmark Residential (VMRK) | Benjamin W. Schall | 2026-08-17 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/906107/000119312526233381/d228019d8k.htm) |
+| 483 | West Pharmaceutical Services (WST) | Michel Lagarde | 2026-08-31 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/105770/000010577026000080/wst-20260531.htm) |
+| 484 | Apple (AAPL) | John Ternus | 2026-09-01 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm) |
+| 484 | ConocoPhillips (COP) | Andrew M. O'Brien | 2026-09-01 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1163165/000110465926094062/tm2622739d1_8k.htm) |
+| 484 | Truist Financial (TFC) | Michael P. Lyons | 2026-09-01 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/92230/000119312526270320/d118981d8k.htm) |
+| 487 | Lululemon (LULU) | Heidi O'Neill | 2026-09-08 | 0.3 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000129/lulu-20260908.htm) |
+| 488 | Danaher Corporation (DHR) | Julie Sawyer Montgomery | 2026-10-01 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm) |
+| 488 | Domino's (DPZ) | Joseph H. Jordan | 2026-10-01 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1286681/000119312526277510/d50178d8k.htm) |
+| 488 | Vylor (VYLR) | Charles V. Magro | 2026-10-01 | 0.2 | No | CEO of Corteva from November 2021 until the separation | [Filing](https://www.sec.gov/Archives/edgar/data/2128626/000119312526417083/d332956d8k.htm) |
+| 491 | Tyson Foods (TSN) | Jeffrey K. Schomburger | 2026-10-04 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/100493/000010049326000026/tsn-20260528.htm) |
+| 492 | Skydance (SKYD) | Ynon Kreiz (co-CEO) | 2026-10-05 | 0.2 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/2041610/000110465926112829/tm2626659d2_8k.htm) |
+| 493 | Expand Energy (EXE) | Daniel E. Brown | 2026-10-26 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/895126/000110465926116739/tm2627775d1_8k.htm) |
+| 493 | Hormel Foods (HRL) | John F. Ghingo | 2026-10-26 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/48465/000004846526000047/hrl-20260727.htm) |
+| 495 | Best Buy (BBY) | Jason Bonfig | 2026-11-01 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/764478/000076447826000012/bby-20260419.htm) |
+| 496 | Erie Indemnity (ERIE) | Brian W. Bolash (interim CEO) | 2026-11-03 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/922621/000162828026069468/erie-20261102.htm) |
+| 497 | Home Depot (HD) | Richard V. McPhail | 2026-11-23 | 0.1 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/354950/000035495026000182/hd-20261113.htm) |
+| 498 | Adobe (ADBE) | Anil Chakravarthy | 2026-12-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm) |
+| 499 | Align Technology (ALGN) | Jennifer L. Davis | 2026-12-31 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1097149/000109714926000078/algn-20261026.htm) |
+| 500 | Dollar General (DG) | Jerry W. "JJ" Fleeman, Jr. | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/29534/000110465926033643/tm269511d1_8k.htm) |
+| 500 | Extra Space Storage (EXR) | W. Noah Springer | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1289490/000128949026000058/exr-20260824.htm) |
+| 500 | General Dynamics (GD) | Danny Deep | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/40533/000119312526417188/d122892d8k.htm) |
+| 500 | General Mills (GIS) | Dana M. McNabb | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/40704/000162828026063892/gis-20260929.htm) |
+| 500 | Steel Dynamics (STLD) | Theresa E. Wagler | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/1022671/000110465926090129/tm2622182d1_8k.htm) |
+| 500 | Stryker Corporation (SYK) | Spencer S. Stiles | 2027-01-01 | 0.0 | No | — | [Filing](https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm) |

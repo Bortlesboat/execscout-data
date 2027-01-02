@@ -1,0 +1,5276 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-01-02",
+  "revision": 4,
+  "parent": "7a1da5f6c8e0067c6498b73e5fe9b2be105f368ba9e98d10c3e49540fb3b1ea0",
+  "snapshot": "bf308f7c2f84e8d268412a02606bf5e550b789c2bd3cac2a27bd34da293b05a4",
+  "counts": {
+    "changes": 1747,
+    "role-stints": 3895,
+    "roster-events": 860,
+    "interlocks": 841,
+    "committee-chairs": 1838,
+    "sp500/ceo-changes": 83,
+    "sp500/ceo-pay": 553,
+    "sp500/say-on-pay": 490,
+    "sp500/director-votes": 4834,
+    "governance-radar": 90
+  },
+  "changes": [
+    {
+      "dataset": "changes",
+      "key": [
+        "cheniere-energy:britt-vitalone:director:appointment:2026-07-14"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-07-14",
+        "before": null,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "detail": null,
+        "effective": "2026-07-14",
+        "filed": "2026-07-14",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000023/lng-20260714.htm",
+        "headline": "Britt Vitalone joins the board",
+        "id": "cheniere-energy:britt-vitalone:director:appointment:2026-07-14",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "director",
+        "path": "/people/britt-vitalone",
+        "person": "Britt Vitalone",
+        "personId": "britt-vitalone",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "LNG",
+        "title": "Director",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "cheniere-energy:jack-a-fusco:executive:role-change:2026-11-12"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-11-16",
+        "before": null,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "detail": null,
+        "effective": "2026-11-12",
+        "filed": "2026-11-16",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000119312526463597/d158128d8k.htm",
+        "headline": "Jack A. Fusco changes title to Chairman and CEO",
+        "id": "cheniere-energy:jack-a-fusco:executive:role-change:2026-11-12",
+        "interim": false,
+        "kind": "role-change",
+        "next": null,
+        "office": "executive",
+        "path": "/people/jack-a-fusco",
+        "person": "Jack A. Fusco",
+        "personId": "jack-a-fusco",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "LNG",
+        "title": "Chairman and Chief Executive Officer",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "cheniere-energy:zach-davis:executive:appointment:2026-11-12"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-11-11",
+        "before": null,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "detail": null,
+        "effective": "2026-11-12",
+        "filed": "2026-11-16",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000119312526463597/d158128d8k.htm",
+        "headline": "Zach Davis becomes President and CFO",
+        "id": "cheniere-energy:zach-davis:executive:appointment:2026-11-12",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "executive",
+        "path": "/people/zach-davis",
+        "person": "Zach Davis",
+        "personId": "zach-davis",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "LNG",
+        "title": "President and Chief Financial Officer",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "rocket:adam-blitzer:director:appointment:2026-11-16"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-11-10",
+        "before": null,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "detail": null,
+        "effective": "2026-11-16",
+        "filed": "2026-11-12",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000123/rkt-20261112.htm",
+        "headline": "Adam Blitzer joins the board",
+        "id": "rocket:adam-blitzer:director:appointment:2026-11-16",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "director",
+        "path": "/people/adam-blitzer",
+        "person": "Adam Blitzer",
+        "personId": "adam-blitzer",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "RKT",
+        "title": "Director",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "rocket:bill-emerson:director:departure:2026-11-06"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-11-12",
+        "before": null,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "detail": null,
+        "effective": "2026-11-06",
+        "filed": "2026-11-12",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000123/rkt-20261112.htm",
+        "headline": "Bill Emerson leaves the board",
+        "id": "rocket:bill-emerson:director:departure:2026-11-06",
+        "interim": false,
+        "kind": "departure",
+        "next": null,
+        "office": "director",
+        "path": "/people/bill-emerson",
+        "person": "Bill Emerson",
+        "personId": "bill-emerson",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "RKT",
+        "title": "Director",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "rocket:brian-brown:executive:appointment:2026-02-26"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-02-24",
+        "before": null,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "detail": null,
+        "effective": "2026-02-26",
+        "filed": "2026-03-02",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm",
+        "headline": "Brian Brown becomes President, CFO and Treasurer",
+        "id": "rocket:brian-brown:executive:appointment:2026-02-26",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "executive",
+        "path": "/people/brian-brown",
+        "person": "Brian Brown",
+        "personId": "brian-brown",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "RKT",
+        "title": "President, Chief Financial Officer and Treasurer",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "rocket:sarah-watterson:director:appointment:2026-08-17"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-08-17",
+        "before": null,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "detail": null,
+        "effective": "2026-08-17",
+        "filed": "2026-08-17",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026057366/rkt-20260817.htm",
+        "headline": "Sarah Watterson joins the board",
+        "id": "rocket:sarah-watterson:director:appointment:2026-08-17",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "director",
+        "path": "/people/sarah-watterson",
+        "person": "Sarah Watterson",
+        "personId": "sarah-watterson",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "RKT",
+        "title": "Director",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "rocket:varun-krishna:executive:role-change:2026-02-26"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-02-24",
+        "before": null,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "detail": null,
+        "effective": "2026-02-26",
+        "filed": "2026-03-02",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm",
+        "headline": "Varun Krishna changes title to CEO",
+        "id": "rocket:varun-krishna:executive:role-change:2026-02-26",
+        "interim": false,
+        "kind": "role-change",
+        "next": null,
+        "office": "executive",
+        "path": "/people/varun-krishna",
+        "person": "Varun Krishna",
+        "personId": "varun-krishna",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "RKT",
+        "title": "Chief Executive Officer",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "roivant-sciences:jeffrey-hammerbacher:director:appointment:2026-11-09"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-11-09",
+        "before": null,
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "detail": null,
+        "effective": "2026-11-09",
+        "filed": "2026-11-09",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000132/roiv-20260930.htm",
+        "headline": "Jeffrey Hammerbacher joins the board",
+        "id": "roivant-sciences:jeffrey-hammerbacher:director:appointment:2026-11-09",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "director",
+        "path": "/people/jeffrey-hammerbacher",
+        "person": "Jeffrey Hammerbacher",
+        "personId": "jeffrey-hammerbacher",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "ROIV",
+        "title": "Director",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "changes",
+      "key": [
+        "sharkninja:kaitlin-folan:executive:appointment:2026-01-20"
+      ],
+      "before": null,
+      "after": {
+        "announced": "2026-01-19",
+        "before": null,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "detail": null,
+        "effective": "2026-01-20",
+        "filed": "2026-01-20",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000005/sharkninja-20260119.htm",
+        "headline": "Kaitlin Folan becomes CAO",
+        "id": "sharkninja:kaitlin-folan:executive:appointment:2026-01-20",
+        "interim": false,
+        "kind": "appointment",
+        "next": null,
+        "office": "executive",
+        "path": "/people/kaitlin-folan",
+        "person": "Kaitlin Folan",
+        "personId": "kaitlin-folan",
+        "recorded": "2027-01-02",
+        "succeeds": null,
+        "ticker": "SN",
+        "title": "Chief Accounting Officer",
+        "updated": null
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "cheniere-energy",
+        "audit",
+        "donald-f-robillard-jr"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/cheniere-energy/board",
+        "boardRole": "Director",
+        "committee": "Audit Committee",
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000119312526144572/d93921ddef14a.htm",
+        "meeting": "2026-05-14",
+        "name": "Donald F. Robillard, Jr.",
+        "path": "/people/donald-f-robillard-jr",
+        "personId": "donald-f-robillard-jr",
+        "roleKey": "audit",
+        "roleLabel": "Audit chair",
+        "sector": "Energy",
+        "since": "2014",
+        "supportChangePts": null,
+        "supportPct": 94.9,
+        "ticker": "LNG"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "cheniere-energy",
+        "compensation",
+        "w-benjamin-moreland"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/cheniere-energy/board",
+        "boardRole": "Director",
+        "committee": "Compensation Committee",
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000119312526144572/d93921ddef14a.htm",
+        "meeting": "2026-05-14",
+        "name": "W. Benjamin Moreland",
+        "path": "/people/w-benjamin-moreland",
+        "personId": "w-benjamin-moreland",
+        "roleKey": "compensation",
+        "roleLabel": "Compensation chair",
+        "sector": "Energy",
+        "since": "2025",
+        "supportChangePts": null,
+        "supportPct": 97.6,
+        "ticker": "LNG"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "cheniere-energy",
+        "governance",
+        "patricia-k-collawn"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/cheniere-energy/board",
+        "boardRole": "Lead Independent Director",
+        "committee": "Governance and Nominating Committee",
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000119312526144572/d93921ddef14a.htm",
+        "meeting": "2026-05-14",
+        "name": "Patricia K. Collawn",
+        "path": "/people/patricia-k-collawn",
+        "personId": "patricia-k-collawn",
+        "roleKey": "governance",
+        "roleLabel": "Nominating & governance chair",
+        "sector": "Energy",
+        "since": "2021",
+        "supportChangePts": null,
+        "supportPct": 94.2,
+        "ticker": "LNG"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "cheniere-energy",
+        "lead",
+        "patricia-k-collawn"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/cheniere-energy/board",
+        "boardRole": "Lead Independent Director",
+        "committee": "Board of Directors",
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000008/lng-20260402.htm",
+        "meeting": "2026-05-14",
+        "name": "Patricia K. Collawn",
+        "path": "/people/patricia-k-collawn",
+        "personId": "patricia-k-collawn",
+        "roleKey": "lead",
+        "roleLabel": "Lead independent director",
+        "sector": "Energy",
+        "since": "2021",
+        "supportChangePts": null,
+        "supportPct": 94.2,
+        "ticker": "LNG"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "rocket",
+        "audit",
+        "jonathan-mariner"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/rocket/board",
+        "boardRole": "Director",
+        "committee": "Audit Committee",
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm",
+        "meeting": null,
+        "name": "Jonathan Mariner",
+        "path": "/people/jonathan-mariner",
+        "personId": "jonathan-mariner",
+        "roleKey": "audit",
+        "roleLabel": "Audit chair",
+        "sector": "Financials",
+        "since": "2020",
+        "supportChangePts": null,
+        "supportPct": null,
+        "ticker": "RKT"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "rocket",
+        "compensation",
+        "matthew-rizik"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/rocket/board",
+        "boardRole": "Director",
+        "committee": "Compensation Committee",
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm",
+        "meeting": "2026-06-10",
+        "name": "Matthew Rizik",
+        "path": "/people/matthew-rizik",
+        "personId": "matthew-rizik",
+        "roleKey": "compensation",
+        "roleLabel": "Compensation chair",
+        "sector": "Financials",
+        "since": "2020",
+        "supportChangePts": null,
+        "supportPct": 78.5,
+        "ticker": "RKT"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "rocket",
+        "governance",
+        "matthew-rizik"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/rocket/board",
+        "boardRole": "Director",
+        "committee": "Nominating and Governance Committee",
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm",
+        "meeting": "2026-06-10",
+        "name": "Matthew Rizik",
+        "path": "/people/matthew-rizik",
+        "personId": "matthew-rizik",
+        "roleKey": "governance",
+        "roleLabel": "Nominating & governance chair",
+        "sector": "Financials",
+        "since": "2020",
+        "supportChangePts": null,
+        "supportPct": 78.5,
+        "ticker": "RKT"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "roivant-sciences",
+        "audit",
+        "melissa-epperly"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/roivant-sciences/board",
+        "boardRole": "Director",
+        "committee": "Audit Committee",
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126029955/ny20073886x1_def14a.htm",
+        "meeting": null,
+        "name": "Melissa Epperly",
+        "path": "/people/melissa-epperly",
+        "personId": "melissa-epperly",
+        "roleKey": "audit",
+        "roleLabel": "Audit chair",
+        "sector": "Health Care",
+        "since": "2022",
+        "supportChangePts": null,
+        "supportPct": null,
+        "ticker": "ROIV"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "roivant-sciences",
+        "compensation",
+        "daniel-gold"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/roivant-sciences/board",
+        "boardRole": "Director",
+        "committee": "Compensation Committee",
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126029955/ny20073886x1_def14a.htm",
+        "meeting": "2026-09-16",
+        "name": "Daniel Gold",
+        "path": "/people/daniel-gold",
+        "personId": "daniel-gold",
+        "roleKey": "compensation",
+        "roleLabel": "Compensation chair",
+        "sector": "Health Care",
+        "since": "2020",
+        "supportChangePts": null,
+        "supportPct": 64.1,
+        "ticker": "ROIV"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "roivant-sciences",
+        "governance",
+        "ilan-oren"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/roivant-sciences/board",
+        "boardRole": "Independent Chair",
+        "committee": "Nominating and Governance Committee",
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126029955/ny20073886x1_def14a.htm",
+        "meeting": null,
+        "name": "Ilan Oren",
+        "path": "/people/ilan-oren",
+        "personId": "ilan-oren",
+        "roleKey": "governance",
+        "roleLabel": "Nominating & governance chair",
+        "sector": "Health Care",
+        "since": "2014",
+        "supportChangePts": null,
+        "supportPct": null,
+        "ticker": "ROIV"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "sharkninja",
+        "audit",
+        "kathryn-j-barton"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/sharkninja/board",
+        "boardRole": "Director",
+        "committee": "Audit Committee",
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+        "meeting": "2026-06-18",
+        "name": "Kathryn J. Barton",
+        "path": "/people/kathryn-j-barton",
+        "personId": "kathryn-j-barton",
+        "roleKey": "audit",
+        "roleLabel": "Audit chair",
+        "sector": "Consumer Discretionary",
+        "since": "2024",
+        "supportChangePts": null,
+        "supportPct": 96.4,
+        "ticker": "SN"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "sharkninja",
+        "compensation",
+        "timothy-r-warner"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/sharkninja/board",
+        "boardRole": "Director",
+        "committee": "Compensation Committee",
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+        "meeting": "2026-06-18",
+        "name": "Timothy R. Warner",
+        "path": "/people/timothy-r-warner",
+        "personId": "timothy-r-warner",
+        "roleKey": "compensation",
+        "roleLabel": "Compensation chair",
+        "sector": "Consumer Discretionary",
+        "since": "2023",
+        "supportChangePts": null,
+        "supportPct": 84.2,
+        "ticker": "SN"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "sharkninja",
+        "governance",
+        "chi-kin-max-hui"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/sharkninja/board",
+        "boardRole": "Director",
+        "committee": "Nominating and Corporate Governance Committee",
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+        "meeting": "2026-06-18",
+        "name": "Chi Kin Max Hui",
+        "path": "/people/chi-kin-max-hui",
+        "personId": "chi-kin-max-hui",
+        "roleKey": "governance",
+        "roleLabel": "Nominating & governance chair",
+        "sector": "Consumer Discretionary",
+        "since": "2023",
+        "supportChangePts": null,
+        "supportPct": 78.7,
+        "ticker": "SN"
+      }
+    },
+    {
+      "dataset": "committee-chairs",
+      "key": [
+        "sharkninja",
+        "lead",
+        "peter-feld"
+      ],
+      "before": null,
+      "after": {
+        "boardPath": "/sharkninja/board",
+        "boardRole": "Lead Independent Director",
+        "committee": "Board of Directors",
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+        "meeting": "2026-06-18",
+        "name": "Peter Feld",
+        "path": "/people/peter-feld",
+        "personId": "peter-feld",
+        "roleKey": "lead",
+        "roleLabel": "Lead independent director",
+        "sector": "Consumer Discretionary",
+        "since": "2023",
+        "supportChangePts": null,
+        "supportPct": 99.3,
+        "ticker": "SN"
+      }
+    },
+    {
+      "dataset": "interlocks",
+      "key": [
+        "britt-vitalone"
+      ],
+      "before": null,
+      "after": {
+        "id": "britt-vitalone",
+        "name": "Britt Vitalone",
+        "seatCount": 2,
+        "seats": [
+          {
+            "company": "Align Technology",
+            "companyId": "align-technology",
+            "execRole": null,
+            "full": false,
+            "path": "https://execscout.org/align-technology#britt-vitalone",
+            "personId": "britt-vitalone",
+            "role": "Director",
+            "sector": "Health Care",
+            "ticker": "ALGN"
+          },
+          {
+            "company": "Cheniere Energy",
+            "companyId": "cheniere-energy",
+            "execRole": null,
+            "full": false,
+            "path": "https://execscout.org/cheniere-energy#britt-vitalone",
+            "personId": "britt-vitalone",
+            "role": "Director",
+            "sector": "Energy",
+            "ticker": "LNG"
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "interlocks",
+      "key": [
+        "suzanne-shank"
+      ],
+      "before": null,
+      "after": {
+        "id": "suzanne-shank",
+        "name": "Suzanne F. Shank",
+        "seatCount": 2,
+        "seats": [
+          {
+            "company": "CMS Energy",
+            "companyId": "cms-energy",
+            "execRole": null,
+            "full": true,
+            "path": "https://execscout.org/cms-energy/people/suzanne-shank",
+            "personId": "suzanne-shank",
+            "role": "Independent director",
+            "sector": "utilities",
+            "ticker": "CMS"
+          },
+          {
+            "company": "Rocket Companies",
+            "companyId": "rocket",
+            "execRole": null,
+            "full": false,
+            "path": "https://execscout.org/rocket#suzanne-shank",
+            "personId": "suzanne-shank",
+            "role": "Director",
+            "sector": "Financials",
+            "ticker": "RKT"
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "interlocks",
+      "key": [
+        "varun-krishna"
+      ],
+      "before": null,
+      "after": {
+        "id": "varun-krishna",
+        "name": "Varun Krishna",
+        "seatCount": 2,
+        "seats": [
+          {
+            "company": "Rocket Companies",
+            "companyId": "rocket",
+            "execRole": "CEO",
+            "full": false,
+            "path": "https://execscout.org/rocket#varun-krishna",
+            "personId": "varun-krishna",
+            "role": "CEO & Director",
+            "sector": "Financials",
+            "ticker": "RKT"
+          },
+          {
+            "company": "Southwest Airlines",
+            "companyId": "southwest-airlines",
+            "execRole": null,
+            "full": false,
+            "path": "https://execscout.org/southwest-airlines#varun-krishna",
+            "personId": "varun-krishna",
+            "role": "Director",
+            "sector": "Industrials",
+            "ticker": "LUV"
+          }
+        ]
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "accenture:john-walsh:executive:2025-09"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "accenture",
+        "end": "2026-12-06",
+        "entryType": null,
+        "id": "accenture:john-walsh:executive:2025-09",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "john-walsh",
+        "rawTitle": "Chief Executive Officer, Americas",
+        "sources": [
+          {
+            "companyId": "accenture",
+            "id": "s-0001308179-26-000464",
+            "published": "2026-12-17",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1467373/000130817926000464/acn-20261215.htm"
+          },
+          {
+            "companyId": "accenture",
+            "id": "s-0001467373-26-000049",
+            "published": "2026-10-16",
+            "title": "Annual report on Form 10-K (filed 2026-10-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000049/acn-20260831.htm"
+          },
+          {
+            "companyId": "accenture",
+            "id": "s-0001467373-26-000051",
+            "published": "2026-12-07",
+            "title": "Form 8-K, Item 5.02 (filed 2026-12-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm"
+          },
+          {
+            "companyId": "accenture",
+            "id": "s-john-walsh",
+            "published": null,
+            "title": "John Walsh | Accenture",
+            "url": "https://www.accenture.com/en/about/leadership/john-walsh"
+          }
+        ],
+        "start": "2025-09",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "altria:william-gifford:executive:undated"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "altria",
+        "end": "2026-05-14",
+        "entryType": null,
+        "id": "altria:william-gifford:executive:undated",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "william-gifford",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "altria",
+            "id": "s-0000764180-25-000133",
+            "published": "2025-12-11",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418025000133/mo-20251208.htm"
+          },
+          {
+            "companyId": "altria",
+            "id": "s-0000764180-26-000073",
+            "published": "2026-05-18",
+            "title": "Form 8-K, Item 5.02 (filed 2026-05-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000073/mo-20260513.htm"
+          },
+          {
+            "companyId": "altria",
+            "id": "s-0001104659-26-038900",
+            "published": "2026-04-02",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/764180/000110465926038900/tmb-20260514xdef14a.htm"
+          }
+        ],
+        "start": null,
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "apple:kate-adams:executive:2017-11"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "apple",
+        "end": "2026-03-01",
+        "entryType": "external",
+        "id": "apple:kate-adams:executive:2017-11",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "kate-adams",
+        "rawTitle": "Senior Vice President, General Counsel and Secretary",
+        "sources": [
+          {
+            "companyId": "apple",
+            "id": "s-0001140361-25-044561",
+            "published": "2025-12-05",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-05)",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036125044561/ef20060722_8k.htm"
+          },
+          {
+            "companyId": "apple",
+            "id": "s-0001308179-26-000008",
+            "published": "2026-01-08",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm"
+          },
+          {
+            "companyId": "apple",
+            "id": "s-adams-appointment",
+            "published": "2017-10-06",
+            "title": "Katherine Adams joins Apple as general counsel and SVP",
+            "url": "https://www.apple.com/newsroom/2017/10/katherine-adams-joins-apple-as-general-counsel-and-svp/"
+          },
+          {
+            "companyId": "apple",
+            "id": "s-start-jennifer-newstead",
+            "published": "2025-12-04",
+            "title": "Apple announces executive transitions",
+            "url": "https://www.apple.com/newsroom/2025/12/apple-announces-executive-transitions/"
+          }
+        ],
+        "start": "2017-11",
+        "tier": 3
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "apple:luca-maestri:executive:2014-05"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "apple",
+        "end": "2025-01-01",
+        "entryType": "internal",
+        "id": "apple:luca-maestri:executive:2014-05",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "luca-maestri",
+        "rawTitle": "Senior Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "apple",
+            "id": "s-0001308179-24-000010",
+            "published": "2024-01-11",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817924000010/laapl2024_def14a.pdf#page=44"
+          },
+          {
+            "companyId": "apple",
+            "id": "s-0001308179-26-000008",
+            "published": "2026-01-08",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm"
+          },
+          {
+            "companyId": "apple",
+            "id": "s-maestri-transition",
+            "published": "2024-08-26",
+            "title": "Apple announces Chief Financial Officer transition",
+            "url": "https://www.apple.com/newsroom/2024/08/apple-announces-chief-financial-officer-transition/"
+          }
+        ],
+        "start": "2014-05",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "att:lori-lee:executive:2022-12"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "att",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "att:lori-lee:executive:2022-12",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "lori-lee",
+        "rawTitle": "Global Marketing Officer and Senior Executive Vice President - International",
+        "sources": [
+          {
+            "companyId": "att",
+            "id": "s-0000732717-26-000120",
+            "published": "2026-02-09",
+            "title": "Annual report on Form 10-K (filed 2026-02-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm"
+          },
+          {
+            "companyId": "att",
+            "id": "s-0001193125-26-424057",
+            "published": "2026-10-16",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526424057/d905556d8k.htm"
+          },
+          {
+            "companyId": "att",
+            "id": "s-0001193125-26-492125",
+            "published": "2026-12-09",
+            "title": "Form 8-K, Item 5.02 (filed 2026-12-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm"
+          }
+        ],
+        "start": "2022-12",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "att:pascal-desroches:executive:2021-04"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "att",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "att:pascal-desroches:executive:2021-04",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "pascal-desroches",
+        "rawTitle": "Senior Executive Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "att",
+            "id": "s-0000732717-26-000120",
+            "published": "2026-02-09",
+            "title": "Annual report on Form 10-K (filed 2026-02-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/t-20251231.htm"
+          },
+          {
+            "companyId": "att",
+            "id": "s-0001193125-26-272580",
+            "published": "2026-06-16",
+            "title": "Form 8-K, Item 5.02 (filed 2026-06-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526272580/d151168d8k.htm"
+          },
+          {
+            "companyId": "att",
+            "id": "s-0001193125-26-492125",
+            "published": "2026-12-09",
+            "title": "Form 8-K, Item 5.02 (filed 2026-12-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm"
+          }
+        ],
+        "start": "2021-04",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "autozone:jamere-jackson:executive:2020-09"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "autozone",
+        "end": "2026-11-25",
+        "entryType": "external",
+        "id": "autozone:jamere-jackson:executive:2020-09",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jamere-jackson",
+        "rawTitle": "Chief Financial Officer, Customer Satisfaction",
+        "sources": [
+          {
+            "companyId": "autozone",
+            "id": "s-0001104659-26-118791",
+            "published": "2026-10-26",
+            "title": "Annual report on Form 10-K (filed 2026-10-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/866787/000110465926118791/azo-20260829x10k.htm"
+          },
+          {
+            "companyId": "autozone",
+            "id": "s-0001171843-26-006805",
+            "published": "2026-10-26",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/866787/000117184326006805/f8k_102326.htm"
+          }
+        ],
+        "start": "2020-09",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "berkshire-hathaway:marc-hamburg:executive:1992"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "berkshire-hathaway",
+        "end": "2026-06-01",
+        "entryType": "internal",
+        "id": "berkshire-hathaway:marc-hamburg:executive:1992",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "marc-hamburg",
+        "rawTitle": "Senior Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "berkshire-hathaway",
+            "id": "s-0001193125-25-314935",
+            "published": "2025-12-11",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312525314935/d10933d8k.htm"
+          },
+          {
+            "companyId": "berkshire-hathaway",
+            "id": "s-0001193125-26-083899",
+            "published": "2026-03-02",
+            "title": "Annual report on Form 10-K (filed 2026-03-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+          },
+          {
+            "companyId": "berkshire-hathaway",
+            "id": "s-0001193125-26-106253",
+            "published": "2026-03-13",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm"
+          },
+          {
+            "companyId": "berkshire-hathaway",
+            "id": "s-hamburg-succession",
+            "published": "2025-12-08",
+            "title": "Berkshire Hathaway announces leadership appointments",
+            "url": "https://www.berkshirehathaway.com/news/dec0825.pdf"
+          }
+        ],
+        "start": "1992",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "broadcom:kirsten-spears:executive:2020-12"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "broadcom",
+        "end": "2026-06-12",
+        "entryType": null,
+        "id": "broadcom:kirsten-spears:executive:2020-12",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "kirsten-spears",
+        "rawTitle": "Chief Financial Officer and Chief Accounting Officer",
+        "sources": [
+          {
+            "companyId": "broadcom",
+            "id": "s-0001193125-26-085691",
+            "published": "2026-03-02",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+          },
+          {
+            "companyId": "broadcom",
+            "id": "s-0001193125-26-140574",
+            "published": "2026-04-02",
+            "title": "Form 8-K, Item 5.02 (filed 2026-04-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526140574/d109450d8k.htm"
+          },
+          {
+            "companyId": "broadcom",
+            "id": "s-0001730168-25-000121",
+            "published": "2025-12-18",
+            "title": "Annual report on Form 10-K (filed 2025-12-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+          },
+          {
+            "companyId": "broadcom",
+            "id": "s-bio-kirsten-spears",
+            "published": null,
+            "title": "Kirsten M. Spears | KLA Corporation",
+            "url": "https://ir.kla.com/corporate-governance/board-of-directors"
+          }
+        ],
+        "start": "2020-12",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "cf-industries:anthony-will:executive:2014-01-02"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "cf-industries",
+        "end": "2026-01-04",
+        "entryType": "internal",
+        "id": "cf-industries:anthony-will:executive:2014-01-02",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "anthony-will",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "cf-industries",
+            "id": "s-0000100885-26-000098",
+            "published": "2026-03-25",
+            "title": "DEF 14A proxy statement (filed 2026-03-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000098/unp-20260324.htm"
+          },
+          {
+            "companyId": "cf-industries",
+            "id": "s-0001104659-13-091612",
+            "published": "2013-12-20",
+            "title": "News release filed with Form 8-K (filed 2013-12-20)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1324404/000110465913091612/a13-26843_1ex99d1.htm"
+          },
+          {
+            "companyId": "cf-industries",
+            "id": "s-0001104659-25-027767",
+            "published": "2025-03-25",
+            "title": "DEF 14A proxy statement (filed 2025-03-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1324404/000110465925027767/tm252413-1_def14a.htm"
+          },
+          {
+            "companyId": "cf-industries",
+            "id": "s-0001104659-25-088076",
+            "published": "2025-09-08",
+            "title": "Form 8-K (filed 2025-09-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1324404/000110465925088076/tm2525251d1_8k.htm"
+          },
+          {
+            "companyId": "cf-industries",
+            "id": "s-0001104659-26-029482",
+            "published": "2026-03-17",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1324404/000110465926029482/tm261459-1_def14a.htm"
+          }
+        ],
+        "start": "2014-01-02",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "chevron:hewitt-pate:executive:2009-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "chevron",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "chevron:hewitt-pate:executive:2009-08",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "hewitt-pate",
+        "rawTitle": "Chief Legal Officer",
+        "sources": [
+          {
+            "companyId": "chevron",
+            "id": "s-0000093410-26-000078",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+          },
+          {
+            "companyId": "chevron",
+            "id": "s-0000093410-26-000123",
+            "published": "2026-05-29",
+            "title": "Form 8-K, Item 5.02 (filed 2026-05-29)",
+            "url": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000123/cvx-20260527.htm"
+          }
+        ],
+        "start": "2009-08",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "chewy:da-wai-hu:executive:2023-12"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "chewy",
+        "end": "2026-11-02",
+        "entryType": null,
+        "id": "chewy:da-wai-hu:executive:2023-12",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "da-wai-hu",
+        "rawTitle": "General Counsel & Secretary",
+        "sources": [
+          {
+            "companyId": "chewy",
+            "id": "s-0001335258-26-000038",
+            "published": "2026-09-25",
+            "title": "Form 8-K, Item 5.02 (filed 2026-09-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1335258/000133525826000038/lyv-20260925.htm"
+          },
+          {
+            "companyId": "chewy",
+            "id": "s-0001766502-26-000034",
+            "published": "2026-03-25",
+            "title": "Annual report on Form 10-K (filed 2026-03-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm"
+          }
+        ],
+        "start": "2023-12",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "china-construction-bank:sheng-liurong:executive:2022-11"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "china-construction-bank",
+        "end": "2026-03-31",
+        "entryType": null,
+        "id": "china-construction-bank:sheng-liurong:executive:2022-11",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "sheng-liurong",
+        "rawTitle": "Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "china-construction-bank",
+            "id": "s-hkex-12082359",
+            "published": "2026-03-31",
+            "title": "Announcement on the Resignation of Mr. Sheng Liurong as Chief Financial Officer",
+            "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033101331.pdf"
+          },
+          {
+            "companyId": "china-construction-bank",
+            "id": "s-https-www-ccb-com-eng-attachdir-2026-04-2026042717205642203-",
+            "published": "2026-04-27",
+            "title": "2025 Annual Report",
+            "url": "https://www.ccb.com/eng/attachDir/2026/04/2026042717205642203.pdf"
+          }
+        ],
+        "start": "2022-11",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "ciena:brodie-gage:executive:2026-06"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cto"
+        ],
+        "category": "management",
+        "companyId": "ciena",
+        "end": "2026-11-16",
+        "entryType": "internal",
+        "id": "ciena:brodie-gage:executive:2026-06",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "brodie-gage",
+        "rawTitle": "Executive Vice President and Chief Product and Technology Officer",
+        "sources": [
+          {
+            "companyId": "ciena",
+            "id": "s-0001628280-26-074023",
+            "published": "2026-11-16",
+            "title": "Form 8-K | Greg Friesen and Brodie Gage",
+            "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026074023/cien-20261116.htm"
+          },
+          {
+            "companyId": "ciena",
+            "id": "s-0001628280-26-078523",
+            "published": "2026-12-11",
+            "title": "Form 10-K (filed 2026-12-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm"
+          },
+          {
+            "companyId": "ciena",
+            "id": "s-announcement-2026-06-22",
+            "published": "2026-06-22",
+            "title": "Grant Hoffman and Brodie Gage leadership appointments",
+            "url": "https://www.ciena.com/about/newsroom/press-releases/ciena-strengthens-leadership-team-with-key-executive-appointments"
+          },
+          {
+            "companyId": "ciena",
+            "id": "s-bio-brodie-gage",
+            "published": null,
+            "title": "Brodie Gage | Ciena",
+            "url": "https://www.ciena.com/about/leadership/brodie-gage"
+          }
+        ],
+        "start": "2026-06",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "cigna:everett-neville:executive:2021-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "cigna",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "cigna:everett-neville:executive:2021-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "everett-neville",
+        "rawTitle": "Executive Vice President, Special Advisor to the Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "cigna",
+            "id": "s-0001140361-26-047210",
+            "published": "2026-12-07",
+            "title": "Form 8-K, Item 5.02 (filed 2026-12-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm"
+          },
+          {
+            "companyId": "cigna",
+            "id": "s-0001739940-26-000006",
+            "published": "2026-02-26",
+            "title": "Annual report on Form 10-K (filed 2026-02-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1739940/000173994026000006/ci-20251231.htm"
+          }
+        ],
+        "start": "2021-01",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "coca-cola:lisa-chang:executive:2019-03"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "coca-cola",
+        "end": "2026-05-01",
+        "entryType": "external",
+        "id": "coca-cola:lisa-chang:executive:2019-03",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "lisa-chang",
+        "rawTitle": "Global Chief People Officer",
+        "sources": [
+          {
+            "companyId": "coca-cola",
+            "id": "s-0001628280-26-010047",
+            "published": "2026-02-20",
+            "title": "Annual report on Form 10-K (filed 2026-02-20)",
+            "url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm"
+          },
+          {
+            "companyId": "coca-cola",
+            "id": "s-ko-20260414",
+            "published": "2026-04-14",
+            "title": "The Coca-Cola Company selects new Global Chief People Officer",
+            "url": "https://www.coca-colacompany.com/media-center/the-coca-cola-company-selects-new-global-chief-people-officer"
+          }
+        ],
+        "start": "2019-03",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "conocophillips:kelly-rose:executive:2018-09"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "conocophillips",
+        "end": "2026-09-01",
+        "entryType": null,
+        "id": "conocophillips:kelly-rose:executive:2018-09",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "kelly-rose",
+        "rawTitle": "Senior Vice President, Legal, General Counsel and Corporate Secretary",
+        "sources": [
+          {
+            "companyId": "conocophillips",
+            "id": "s-0001104659-26-036366",
+            "published": "2026-03-30",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm"
+          },
+          {
+            "companyId": "conocophillips",
+            "id": "s-0001104659-26-076836",
+            "published": "2026-06-23",
+            "title": "Form 8-K, Item 5.02 (filed 2026-06-23)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926076836/tm2618585d1_8k.htm"
+          },
+          {
+            "companyId": "conocophillips",
+            "id": "s-0001163165-26-000009",
+            "published": "2026-02-17",
+            "title": "Annual report on Form 10-K (filed 2026-02-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm"
+          },
+          {
+            "companyId": "conocophillips",
+            "id": "s-rose-law",
+            "published": null,
+            "title": "ConocoPhillips to name Kelly Rose as new general counsel",
+            "url": "https://www.chron.com/business/energy/article/ConocoPhillips-to-name-Kelly-rose-as-new-general-13177720.php"
+          }
+        ],
+        "start": "2018-09",
+        "tier": 3
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "conocophillips:william-bullock:executive:2020-09-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "conocophillips",
+        "end": "2025-05-31",
+        "entryType": null,
+        "id": "conocophillips:william-bullock:executive:2020-09-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "william-bullock",
+        "rawTitle": "Executive Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "conocophillips",
+            "id": "s-0001104659-20-063995",
+            "published": "2020-05-20",
+            "title": "News release filed with Form 8-K (filed 2020-05-20)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465920063995/tm2020204d1_ex99-1.htm"
+          },
+          {
+            "companyId": "conocophillips",
+            "id": "s-0001104659-26-036366",
+            "published": "2026-03-30",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1163165/000110465926036366/tm2523177-3_def14a.htm"
+          },
+          {
+            "companyId": "conocophillips",
+            "id": "s-0001163165-25-000012",
+            "published": "2025-02-18",
+            "title": "Form 10-K (filed 2025-02-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316525000012/cop-20241231.htm"
+          }
+        ],
+        "start": "2020-09-01",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "danaher:brian-ellis:executive:2025-08-25"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "danaher",
+        "end": "2026-02-28",
+        "entryType": null,
+        "id": "danaher:brian-ellis:executive:2025-08-25",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "brian-ellis",
+        "rawTitle": "Senior Vice President",
+        "sources": [
+          {
+            "companyId": "danaher",
+            "id": "s-0000313616-25-000172",
+            "published": "2025-07-31",
+            "title": "Form 8-K (filed 2025-07-31)",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361625000172/dhr-20250728.htm"
+          },
+          {
+            "companyId": "danaher",
+            "id": "s-0000313616-26-000062",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm"
+          }
+        ],
+        "start": "2025-08-25",
+        "tier": 3
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "danaher:georgeann-couchara:executive:2022-04-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "danaher",
+        "end": "2026-10-01",
+        "entryType": "internal",
+        "id": "danaher:georgeann-couchara:executive:2022-04-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "georgeann-couchara",
+        "rawTitle": "Senior Vice President – Human Resources",
+        "sources": [
+          {
+            "companyId": "danaher",
+            "id": "s-0000313616-21-000106",
+            "published": "2021-08-24",
+            "title": "Form 8-K (filed 2021-08-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361621000106/dhr-20210824.htm"
+          },
+          {
+            "companyId": "danaher",
+            "id": "s-0000313616-26-000062",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm"
+          },
+          {
+            "companyId": "danaher",
+            "id": "s-leadership-2026",
+            "published": null,
+            "title": "Executive leadership | Danaher",
+            "url": "https://danaher.com/about-danaher/leadership"
+          },
+          {
+            "companyId": "danaher",
+            "id": "s-moler-appointment",
+            "published": null,
+            "title": "Danaher names Heathre Moler chief human resources officer",
+            "url": "https://www.linkedin.com/posts/danaher_danaher-is-proud-to-announce-heathre-moler-activity-7497714641389789185-UkE6"
+          }
+        ],
+        "start": "2022-04-01",
+        "tier": 3
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "danaher:rainer-blair:executive:2020-09"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "danaher",
+        "end": "2026-10-01",
+        "entryType": "internal",
+        "id": "danaher:rainer-blair:executive:2020-09",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "rainer-blair",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "danaher",
+            "id": "s-0000313616-26-000062",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000062/dhr-20251231.htm"
+          },
+          {
+            "companyId": "danaher",
+            "id": "s-0000313616-26-000101",
+            "published": "2026-03-25",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000031361626000101/dhr-20260325.htm"
+          },
+          {
+            "companyId": "danaher",
+            "id": "s-0001193125-26-330652",
+            "published": "2026-08-03",
+            "title": "Form 8-K, Item 5.02 (filed 2026-08-03)",
+            "url": "https://www.sec.gov/Archives/edgar/data/313616/000119312526330652/d161342d8k.htm"
+          }
+        ],
+        "start": "2020-09",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "deere-company:kellye-walker:executive:2024"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "deere-company",
+        "end": "2026",
+        "entryType": null,
+        "id": "deere-company:kellye-walker:executive:2024",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "kellye-walker",
+        "rawTitle": "Senior Vice President, Corporate Secretary, and Chief Legal Officer, Global Law Services & Regulatory Affairs",
+        "sources": [
+          {
+            "companyId": "deere-company",
+            "id": "s-0001104659-25-122321",
+            "published": "2025-12-18",
+            "title": "Annual report on Form 10-K (filed 2025-12-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm"
+          },
+          {
+            "companyId": "deere-company",
+            "id": "s-0001104659-26-138268",
+            "published": "2026-12-17",
+            "title": "Form 10-K (filed 2026-12-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm"
+          }
+        ],
+        "start": "2024",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "deere-company:rajesh-kalathur:executive:2022"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cto"
+        ],
+        "category": "management",
+        "companyId": "deere-company",
+        "end": "2026-01-31",
+        "entryType": null,
+        "id": "deere-company:rajesh-kalathur:executive:2022",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "rajesh-kalathur",
+        "rawTitle": "President, John Deere Financial, and Chief Information Officer",
+        "sources": [
+          {
+            "companyId": "deere-company",
+            "id": "s-0001104659-25-118224",
+            "published": "2025-12-04",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925118224/de-20251203x8k.htm"
+          },
+          {
+            "companyId": "deere-company",
+            "id": "s-0001104659-25-122321",
+            "published": "2025-12-18",
+            "title": "Annual report on Form 10-K (filed 2025-12-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465925122321/de-20251102x10k.htm"
+          }
+        ],
+        "start": "2022",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "eaton:olivier-leonetti:executive:2024-02-05"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "eaton",
+        "end": "2026-03-02",
+        "entryType": null,
+        "id": "eaton:olivier-leonetti:executive:2024-02-05",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "olivier-leonetti",
+        "rawTitle": "Executive Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "eaton",
+            "id": "s-0001140361-26-007206",
+            "published": "2026-03-02",
+            "title": "Form 8-K, Item 5.02 (filed 2026-03-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1551182/000114036126007206/ef20066779_8k.htm"
+          },
+          {
+            "companyId": "eaton",
+            "id": "s-0001551182-26-000007",
+            "published": "2026-02-26",
+            "title": "Annual report on Form 10-K (filed 2026-02-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+          }
+        ],
+        "start": "2024-02-05",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "eog-resources:ann-janssen:executive:2024-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "eog-resources",
+        "end": "2026-12-31",
+        "entryType": "internal",
+        "id": "eog-resources:ann-janssen:executive:2024-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "ann-janssen",
+        "rawTitle": "Executive Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "eog-resources",
+            "id": "s-0000821189-26-000054",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm"
+          },
+          {
+            "companyId": "eog-resources",
+            "id": "s-0001193125-26-400333",
+            "published": "2026-09-24",
+            "title": "Form 8-K, Item 5.02 (filed 2026-09-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/821189/000119312526400333/d40889d8k.htm"
+          }
+        ],
+        "start": "2024-01",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "exxonmobil:kathryn-mikells:executive:2021-08-09"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "exxonmobil",
+        "end": "2026-02-01",
+        "entryType": null,
+        "id": "exxonmobil:kathryn-mikells:executive:2021-08-09",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "kathryn-mikells",
+        "rawTitle": "Senior Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "exxonmobil",
+            "id": "s-0000004962-26-000443-exhibit",
+            "published": "2026-12-03",
+            "title": "Election of Kathryn A. Mikells",
+            "url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/axpex991electionkmdecember.htm"
+          },
+          {
+            "companyId": "exxonmobil",
+            "id": "s-0000034088-25-000010",
+            "published": "2025-02-19",
+            "title": "Form 10-K (filed 2025-02-19)",
+            "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000010/xom-20241231.htm"
+          },
+          {
+            "companyId": "exxonmobil",
+            "id": "s-0000034088-25-000122",
+            "published": "2025-12-09",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/34088/000003408825000122/xom-20251208.htm"
+          },
+          {
+            "companyId": "exxonmobil",
+            "id": "s-0001193125-26-147614",
+            "published": "2026-04-08",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/34088/000119312526147614/d16317ddef14a.htm"
+          },
+          {
+            "companyId": "exxonmobil",
+            "id": "s-bio-kathryn-mikells",
+            "published": null,
+            "title": "Kathryn A. Mikells | American Express",
+            "url": "https://ir.americanexpress.com/governance-and-corporate-responsibility/executive-committee-and-directors/person-details/default.aspx?ItemId=ebc3f338-a004-4ddf-af2d-c0d45420ab29"
+          }
+        ],
+        "start": "2021-08-09",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "ge-aerospace:russell-stokes:executive:2022-07"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "ge-aerospace",
+        "end": "2026-02-01",
+        "entryType": "internal",
+        "id": "ge-aerospace:russell-stokes:executive:2022-07",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "russell-stokes",
+        "rawTitle": "President and Chief Executive Officer, Commercial Engines and Services",
+        "sources": [
+          {
+            "companyId": "ge-aerospace",
+            "id": "s-0000040545-26-000002",
+            "published": "2026-01-15",
+            "title": "Form 8-K, Item 5.02 (filed 2026-01-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000002/ge-20260115.htm"
+          },
+          {
+            "companyId": "ge-aerospace",
+            "id": "s-0000040545-26-000018",
+            "published": "2026-03-12",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000018/ge-20260312.htm"
+          },
+          {
+            "companyId": "ge-aerospace",
+            "id": "s-0001308179-25-000114",
+            "published": "2025-03-13",
+            "title": "DEF 14A proxy statement (filed 2025-03-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/40545/000130817925000114/ge4356871-def14a.htm"
+          },
+          {
+            "companyId": "ge-aerospace",
+            "id": "s-0001628280-26-019856",
+            "published": "2026-03-19",
+            "title": "DEF 14A proxy statement (filed 2026-03-19)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026019856/ups-20260319.htm"
+          }
+        ],
+        "start": "2022-07",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "henry-schein:ronald-south:executive:2022"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "henry-schein",
+        "end": "2026-11-04",
+        "entryType": "internal",
+        "id": "henry-schein:ronald-south:executive:2022",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "ronald-south",
+        "rawTitle": "Senior Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "henry-schein",
+            "id": "s-0001000228-26-000013",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1000228/000100022826000013/hsic-20251227.htm"
+          },
+          {
+            "companyId": "henry-schein",
+            "id": "s-0001193125-26-417409",
+            "published": "2026-10-08",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1000228/000119312526417409/d159348d8k.htm"
+          }
+        ],
+        "start": "2022",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "home-depot:fahim-siddiqui:executive:2022-04"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cto"
+        ],
+        "category": "management",
+        "companyId": "home-depot",
+        "end": "2025-05-29",
+        "entryType": "internal",
+        "id": "home-depot:fahim-siddiqui:executive:2022-04",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "fahim-siddiqui",
+        "rawTitle": "Executive Vice President and Chief Information Officer",
+        "sources": [
+          {
+            "companyId": "home-depot",
+            "id": "s-0000354950-25-000085",
+            "published": "2025-03-21",
+            "title": "Form 10-K (filed 2025-03-21)",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm"
+          },
+          {
+            "companyId": "home-depot",
+            "id": "s-0000354950-26-000090",
+            "published": "2026-04-07",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm"
+          },
+          {
+            "companyId": "home-depot",
+            "id": "s-siddiqui-2022",
+            "published": "2022-04-19",
+            "title": "Fahim Siddiqui named EVP and chief information officer",
+            "url": "https://ir.homedepot.com/news-releases/2022/04-19-2022-221522661"
+          },
+          {
+            "companyId": "home-depot",
+            "id": "s-siddiqui-ie",
+            "published": null,
+            "title": "Fahim Siddiqui | Alumni",
+            "url": "https://www.ie.edu/alumni/community/alumni-stories/fahim-siddiqui/"
+          }
+        ],
+        "start": "2022-04",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "home-depot:hector-padilla:executive:2023-11"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "home-depot",
+        "end": "2025-09-12",
+        "entryType": "internal",
+        "id": "home-depot:hector-padilla:executive:2023-11",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "hector-padilla",
+        "rawTitle": "Executive Vice President, U.S. Stores and Operations",
+        "sources": [
+          {
+            "companyId": "home-depot",
+            "id": "s-0000354950-25-000085",
+            "published": "2025-03-21",
+            "title": "Form 10-K (filed 2025-03-21)",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495025000085/hd-20250202.htm"
+          },
+          {
+            "companyId": "home-depot",
+            "id": "s-0000354950-26-000090",
+            "published": "2026-04-07",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000090/hd-20260406.htm"
+          },
+          {
+            "companyId": "home-depot",
+            "id": "s-podcast-padilla",
+            "published": null,
+            "title": "Hector Padilla | Responding to crises",
+            "url": "https://corporate.homedepot.com/sites/default/files/image_gallery/_D7ARCHIVES-PDFs/Transcript%20for%20Hector%20Padilla%20Podcast.pdf#page=1"
+          }
+        ],
+        "start": "2023-11",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "huntington-bancshares:helga-houston:executive:2026-03-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "huntington-bancshares",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "huntington-bancshares:helga-houston:executive:2026-03-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "helga-houston",
+        "rawTitle": "Senior Executive Vice President",
+        "sources": [
+          {
+            "companyId": "huntington-bancshares",
+            "id": "s-0000049196-26-000081",
+            "published": "2026-09-24",
+            "title": "Form 8-K, Item 5.02 (filed 2026-09-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/49196/000004919626000081/hban-20260918.htm"
+          },
+          {
+            "companyId": "huntington-bancshares",
+            "id": "s-0001193125-26-103196",
+            "published": "2026-03-12",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/49196/000119312526103196/hban-20260312.htm"
+          }
+        ],
+        "start": "2026-03-01",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "johnson-johnson:jennifer-taubert:executive:2018"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "johnson-johnson",
+        "end": "2026-09-01",
+        "entryType": "internal",
+        "id": "johnson-johnson:jennifer-taubert:executive:2018",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jennifer-taubert",
+        "rawTitle": "Executive Vice President, Worldwide Chairman, Innovative Medicine",
+        "sources": [
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0000200406-26-000016",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/jnj-20251228.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0000200406-26-000063",
+            "published": "2026-03-11",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000063/jnj-20260309.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0000200406-26-000167",
+            "published": "2026-08-04",
+            "title": "Form 8-K, Item 5.02 (filed 2026-08-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000167/jnj-20260804.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-0001193125-26-145548",
+            "published": "2026-04-07",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/63908/000119312526145548/mcd-20260407.htm"
+          },
+          {
+            "companyId": "johnson-johnson",
+            "id": "s-taubert-usc",
+            "published": null,
+            "title": "Jennifer Taubert | USC Schaeffer",
+            "url": "https://schaeffer.usc.edu/people/jennifer-taubert/"
+          }
+        ],
+        "start": "2018",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "jpmorgan-chase:daniel-pinto:executive:2022-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "coo"
+        ],
+        "category": "management",
+        "companyId": "jpmorgan-chase",
+        "end": "2025-06-30",
+        "entryType": "internal",
+        "id": "jpmorgan-chase:daniel-pinto:executive:2022-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "daniel-pinto",
+        "rawTitle": "President and Chief Operating Officer",
+        "sources": [
+          {
+            "companyId": "jpmorgan-chase",
+            "id": "s-0000019617-26-000096",
+            "published": "2026-04-06",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm"
+          },
+          {
+            "companyId": "jpmorgan-chase",
+            "id": "s-0000200406-25-000152",
+            "published": "2025-06-10",
+            "title": "News release filed with Form 8-K (filed 2025-06-10)",
+            "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000152/ex991-pressrelease.htm"
+          },
+          {
+            "companyId": "jpmorgan-chase",
+            "id": "s-bio-daniel-pinto",
+            "published": null,
+            "title": "Daniel Pinto | 2024 Investor Day, senior management biographies",
+            "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/events/2024/jpmc-2024-investor-day/senior-management-biographies.pdf#page=3"
+          },
+          {
+            "companyId": "jpmorgan-chase",
+            "id": "s-pinto-transition",
+            "published": "2025-01-14",
+            "title": "JPMorganChase announces new responsibilities for senior leaders",
+            "url": "https://www.jpmorganchase.com/ir/news/2025/jpmc-announces-new-responsibilities-for-senior-leaders"
+          }
+        ],
+        "start": "2022-01",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "jpmorgan-chase:marianne-lake:executive:2024-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "jpmorgan-chase",
+        "end": "2026-06-25",
+        "entryType": null,
+        "id": "jpmorgan-chase:marianne-lake:executive:2024-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "marianne-lake",
+        "rawTitle": "Chief Executive Officer of Consumer & Community Banking",
+        "sources": [
+          {
+            "companyId": "jpmorgan-chase",
+            "id": "s-0000019617-26-000241",
+            "published": "2026-06-25",
+            "title": "Form 8-K, Item 5.02 (filed 2026-06-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000241/jpm-20260624.htm"
+          },
+          {
+            "companyId": "jpmorgan-chase",
+            "id": "s-0001628280-26-008131",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/jpm-20251231.htm"
+          }
+        ],
+        "start": "2024-01",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "las-vegas-sands:robert-g-goldstein:executive:2021-01-26"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "las-vegas-sands",
+        "end": "2026-03-01",
+        "entryType": "internal",
+        "id": "las-vegas-sands:robert-g-goldstein:executive:2021-01-26",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "robert-g-goldstein",
+        "rawTitle": "Chairman and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "las-vegas-sands",
+            "id": "s-0001193125-21-093282",
+            "published": "2021-03-25",
+            "title": "Form 6-K (filed 2021-03-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1755281/000119312521093282/d130822dex992.htm"
+          },
+          {
+            "companyId": "las-vegas-sands",
+            "id": "s-0001193125-25-048432",
+            "published": "2025-03-06",
+            "title": "News release filed with Form 8-K (filed 2025-03-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1300514/000119312525048432/d924233dex991.htm"
+          },
+          {
+            "companyId": "las-vegas-sands",
+            "id": "s-0001300514-21-000024",
+            "published": "2021-01-26",
+            "title": "Form 8-K (filed 2021-01-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051421000024/lvs-20210126.htm"
+          },
+          {
+            "companyId": "las-vegas-sands",
+            "id": "s-0001300514-25-000082",
+            "published": "2025-04-03",
+            "title": "DEF 14A proxy statement (filed 2025-04-03)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051425000082/lvs-20250402.htm"
+          },
+          {
+            "companyId": "las-vegas-sands",
+            "id": "s-0001300514-26-000017",
+            "published": "2026-02-13",
+            "title": "Form 8-K, Item 5.02 (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000017/lvs-20260212.htm"
+          },
+          {
+            "companyId": "las-vegas-sands",
+            "id": "s-0001300514-26-000031",
+            "published": "2026-04-01",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm"
+          }
+        ],
+        "start": "2021-01-26",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "linde-plc:binod-patwari:executive:2024-11"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "linde-plc",
+        "end": "2026-10-01",
+        "entryType": "internal",
+        "id": "linde-plc:binod-patwari:executive:2024-11",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "binod-patwari",
+        "rawTitle": "Senior Vice President of Linde APAC",
+        "sources": [
+          {
+            "companyId": "linde-plc",
+            "id": "s-0001628280-26-011430",
+            "published": "2026-02-25",
+            "title": "Annual report on Form 10-K (filed 2026-02-25)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026011430/lin-20251231.htm"
+          },
+          {
+            "companyId": "linde-plc",
+            "id": "s-0001628280-26-065480",
+            "published": "2026-10-08",
+            "title": "Form 3 — Armando Botello",
+            "url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026065480/xslF345X06/wk-form3_1791497012.xml"
+          },
+          {
+            "companyId": "linde-plc",
+            "id": "s-linde-leadership",
+            "published": null,
+            "title": "Leadership | Linde",
+            "url": "https://www.linde.com/about-us/leadership"
+          }
+        ],
+        "start": "2024-11",
+        "tier": 3
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lockheed-martin:gregory-ulmer:executive:2021-02"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "lockheed-martin",
+        "end": "2026-06-01",
+        "entryType": null,
+        "id": "lockheed-martin:gregory-ulmer:executive:2021-02",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "gregory-ulmer",
+        "rawTitle": "President – Aeronautics",
+        "sources": [
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-0001225208-26-005909",
+            "published": "2026-06-10",
+            "title": "Form 3 — Orlando Sanchez, Jr.",
+            "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826005909/xslF345X06/doc3.xml"
+          },
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-0001628280-26-004195",
+            "published": "2026-01-29",
+            "title": "Annual report on Form 10-K (filed 2026-01-29)",
+            "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+          },
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-sanchez-succeeds-ulmer",
+            "published": "2026-05-06",
+            "title": "Greg Ulmer to retire, OJ Sanchez named successor",
+            "url": "https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-aeronautics-president-greg-ulmer-retire-oj"
+          }
+        ],
+        "start": "2021-02",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lockheed-martin:jesus-malave:executive:2022-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "lockheed-martin",
+        "end": "2025-04-17",
+        "entryType": "external",
+        "id": "lockheed-martin:jesus-malave:executive:2022-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jesus-malave",
+        "rawTitle": "Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-0000936468-25-000009",
+            "published": "2025-01-28",
+            "title": "Form 10-K (filed 2025-01-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000009/lmt-20241231.htm"
+          },
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-0000936468-25-000026",
+            "published": "2025-04-17",
+            "title": "Form 8-K (filed 2025-04-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646825000026/lmt-20250416.htm"
+          },
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-0000936468-26-000004",
+            "published": "2026-03-26",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/936468/000093646826000004/lmt-20260326.htm"
+          },
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-0001996810-26-000049",
+            "published": "2026-04-03",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000049/gev-20260402.htm"
+          },
+          {
+            "companyId": "lockheed-martin",
+            "id": "s-jesus-malave",
+            "published": null,
+            "title": "Jesus (Jay) Malave",
+            "url": "https://www.gevernova.com/investors/governance/Jesus-jay-malave"
+          }
+        ],
+        "start": "2022-01",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lululemon:calvin-mcdonald:executive:2018-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "lululemon",
+        "end": "2026-01-31",
+        "entryType": "external",
+        "id": "lululemon:calvin-mcdonald:executive:2018-08",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "calvin-mcdonald",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "lululemon",
+            "id": "s-0001213900-26-058095",
+            "published": "2026-05-18",
+            "title": "DEFC14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000121390026058095/ea0281698-04.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-25-000017",
+            "published": "2025-04-29",
+            "title": "DEF 14A proxy statement (filed 2025-04-29)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000017/lulu-20250429.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-25-000054",
+            "published": "2025-12-11",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000054/lulu-20251203.htm"
+          }
+        ],
+        "start": "2018-08",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lululemon:celeste-burgoyne:executive:2020-10"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "lululemon",
+        "end": "2025-12-31",
+        "entryType": "internal",
+        "id": "lululemon:celeste-burgoyne:executive:2020-10",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "celeste-burgoyne",
+        "rawTitle": "President, Americas and Global Guest Innovation",
+        "sources": [
+          {
+            "companyId": "lululemon",
+            "id": "s-0001213900-26-058095",
+            "published": "2026-05-18",
+            "title": "DEFC14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000121390026058095/ea0281698-04.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-25-000017",
+            "published": "2025-04-29",
+            "title": "DEF 14A proxy statement (filed 2025-04-29)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000017/lulu-20250429.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-25-000047",
+            "published": "2025-11-21",
+            "title": "Form 8-K (filed 2025-11-21)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000047/lulu-20251117.htm"
+          }
+        ],
+        "start": "2020-10",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lululemon:edward-dagnese:executive:undated"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "lululemon",
+        "end": "2026-11-06",
+        "entryType": null,
+        "id": "lululemon:edward-dagnese:executive:undated",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "edward-dagnese",
+        "rawTitle": "Chief Supply Chain Officer",
+        "sources": [
+          {
+            "companyId": "lululemon",
+            "id": "s-0001213900-26-058095",
+            "published": "2026-05-18",
+            "title": "DEFC14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000121390026058095/ea0281698-04.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-26-000131",
+            "published": "2026-10-07",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm"
+          }
+        ],
+        "start": null,
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lululemon:nicole-neuburger:executive:2024"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "lululemon",
+        "end": "2026-11-06",
+        "entryType": "internal",
+        "id": "lululemon:nicole-neuburger:executive:2024",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "nicole-neuburger",
+        "rawTitle": "Chief Brand and Product Activation Officer",
+        "sources": [
+          {
+            "companyId": "lululemon",
+            "id": "s-0001213900-26-058095",
+            "published": "2026-05-18",
+            "title": "DEFC14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000121390026058095/ea0281698-04.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-25-000017",
+            "published": "2025-04-29",
+            "title": "DEF 14A proxy statement (filed 2025-04-29)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718725000017/lulu-20250429.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-26-000131",
+            "published": "2026-10-07",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-07)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000131/lulu-20260930.htm"
+          }
+        ],
+        "start": "2024",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "lululemon:ranju-das:executive:2025-09-02"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "lululemon",
+        "end": "2026-08-13",
+        "entryType": "external",
+        "id": "lululemon:ranju-das:executive:2025-09-02",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "ranju-das",
+        "rawTitle": "Chief AI & Technology Officer",
+        "sources": [
+          {
+            "companyId": "lululemon",
+            "id": "s-0001213900-26-058095",
+            "published": "2026-05-18",
+            "title": "DEFC14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000121390026058095/ea0281698-04.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-0001397187-26-000120",
+            "published": "2026-08-13",
+            "title": "Form 8-K (filed 2026-08-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000120/lulu-20260813.htm"
+          },
+          {
+            "companyId": "lululemon",
+            "id": "s-news-2025-08-26",
+            "published": "2025-08-26",
+            "title": "Appointment of Ranju Das as Chief AI and Technology Officer",
+            "url": "https://corporate.lululemon.com/newsroom/press-releases/2025/08-26-2025-113010087"
+          }
+        ],
+        "start": "2025-09-02",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "mastercard:raj-seshadri:executive:2024-05"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "mastercard",
+        "end": "2026-08-03",
+        "entryType": "internal",
+        "id": "mastercard:raj-seshadri:executive:2024-05",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "raj-seshadri",
+        "rawTitle": "Chief Commercial Payments Officer",
+        "sources": [
+          {
+            "companyId": "mastercard",
+            "id": "s-0001141391-26-000013",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/ma-20251231.htm"
+          },
+          {
+            "companyId": "mastercard",
+            "id": "s-mastercard-20260600",
+            "published": "2026-06",
+            "title": "Mastercard leadership updates",
+            "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/june/mastercard-leadership-updates.html"
+          }
+        ],
+        "start": "2024-05",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "mastercard:timothy-murphy:executive:2025-05-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "mastercard",
+        "end": "2026-10",
+        "entryType": "internal",
+        "id": "mastercard:timothy-murphy:executive:2025-05-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "timothy-murphy",
+        "rawTitle": "Vice Chair",
+        "sources": [
+          {
+            "companyId": "mastercard",
+            "id": "s-0001141391-25-000023",
+            "published": "2025-02-26",
+            "title": "Form 8-K (filed 2025-02-26)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000023/ma-20250225.htm"
+          },
+          {
+            "companyId": "mastercard",
+            "id": "s-0001141391-26-000021",
+            "published": "2026-04-27",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000021/ma-20260427.htm"
+          },
+          {
+            "companyId": "mastercard",
+            "id": "s-0001141391-26-000037",
+            "published": "2026-06-02",
+            "title": "Form 8-K, Item 5.02 (filed 2026-06-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000037/ma-20260529.htm"
+          },
+          {
+            "companyId": "mastercard",
+            "id": "s-bio-timothy-murphy",
+            "published": null,
+            "title": "Timothy Murphy | Mastercard",
+            "url": "https://www.mastercard.com/us/en/news-and-trends/press/executive-bios/timothy-murphy.html"
+          }
+        ],
+        "start": "2025-05-01",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "merck:david-williams:executive:2020-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cto"
+        ],
+        "category": "management",
+        "companyId": "merck",
+        "end": "2026-09-01",
+        "entryType": null,
+        "id": "merck:david-williams:executive:2020-08",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "david-williams",
+        "rawTitle": "Executive Vice President, Chief Information and Digital Officer",
+        "sources": [
+          {
+            "companyId": "merck",
+            "id": "s-0000310158-26-000063",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-bio-gaurav-gupta",
+            "published": null,
+            "title": "Gaurav Gupta | Merck",
+            "url": "https://www.merck.com/leadership/gaurav-gupta/"
+          }
+        ],
+        "start": "2020-08",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "merck:sanat-chattopadhyay:executive:2016"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "merck",
+        "end": "2026-05-01",
+        "entryType": "internal",
+        "id": "merck:sanat-chattopadhyay:executive:2016",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "sanat-chattopadhyay",
+        "rawTitle": "Executive Vice President and President, Merck Manufacturing Division",
+        "sources": [
+          {
+            "companyId": "merck",
+            "id": "s-0000310158-26-000063",
+            "published": "2026-02-24",
+            "title": "Annual report on Form 10-K (filed 2026-02-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/mrk-20251231.htm"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-0001193125-26-147704",
+            "published": "2026-04-08",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/310158/000119312526147704/d85708ddef14a.htm"
+          },
+          {
+            "companyId": "merck",
+            "id": "s-merck-manufacturing-succession",
+            "published": "2016-03-07",
+            "title": "Sanat Chattopadhyay named president of manufacturing",
+            "url": "https://www.merck.com/news/merck-names-sanat-chattopadhyay-president-of-merck-manufacturing-division-will-succeed-willie-a-deese-who-will-retire/"
+          }
+        ],
+        "start": "2016",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "nextera-energy:ronald-reagan:executive:2020-01-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "nextera-energy",
+        "end": "2026-08-03",
+        "entryType": null,
+        "id": "nextera-energy:ronald-reagan:executive:2020-01-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "ronald-reagan",
+        "rawTitle": "Executive Vice President, Engineering, Construction and Integrated Supply Chain of NEE",
+        "sources": [
+          {
+            "companyId": "nextera-energy",
+            "id": "s-0000753308-26-000015",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000015/nee-20251231.htm"
+          },
+          {
+            "companyId": "nextera-energy",
+            "id": "s-0002147639-26-000002",
+            "published": "2026-08-04",
+            "title": "Form 3 — Alex Rubio",
+            "url": "https://www.sec.gov/Archives/edgar/data/753308/000214763926000002/xslF345X06/form3.xml"
+          },
+          {
+            "companyId": "nextera-energy",
+            "id": "s-nextera-leadership",
+            "published": null,
+            "title": "Our leadership | NextEra Energy",
+            "url": "https://www.nexteraenergy.com/company/leadership.html"
+          }
+        ],
+        "start": "2020-01-01",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "nvidia:ajay-puri:executive:2009"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "nvidia",
+        "end": "2026-08-24",
+        "entryType": "internal",
+        "id": "nvidia:ajay-puri:executive:2009",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "ajay-puri",
+        "rawTitle": "Executive Vice President, Worldwide Field Operations",
+        "sources": [
+          {
+            "companyId": "nvidia",
+            "id": "s-10k-2026",
+            "published": "2026-02-25",
+            "title": "Form 10-K for fiscal year ended January 25, 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-8k-2026-06-28",
+            "published": "2026-07-02",
+            "title": "Form 8-K: Worldwide Field Operations leadership transition",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-bio-ajay-puri",
+            "published": null,
+            "title": "Jay Puri | NVIDIA Blog",
+            "url": "https://blogs.nvidia.com/blog/author/jaypuri/"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-f4-puri-2026-08-24",
+            "published": "2026-08-24",
+            "title": "Form 4: Ajay K. Puri",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000134784226000015/xslF345X06/wk-form4_1787607122.xml"
+          },
+          {
+            "companyId": "nvidia",
+            "id": "s-proxy-2026",
+            "published": "2026-05-12",
+            "title": "Definitive Proxy Statement (DEF 14A), 2026 Annual Meeting",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+          }
+        ],
+        "start": "2009",
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "principal-financial-group:george-djurasovic:executive:2025-09-03"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "principal-financial-group",
+        "end": "2026-06-08",
+        "entryType": null,
+        "id": "principal-financial-group:george-djurasovic:executive:2025-09-03",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "george-djurasovic",
+        "rawTitle": "Vice President and Interim General Counsel",
+        "sources": [
+          {
+            "companyId": "principal-financial-group",
+            "id": "s-0001104659-26-017031",
+            "published": "2026-02-18",
+            "title": "Annual report on Form 10-K (filed 2026-02-18)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1126328/000110465926017031/pfg-20251231x10k.htm"
+          },
+          {
+            "companyId": "principal-financial-group",
+            "id": "s-principal-brown",
+            "published": "2026-04-28",
+            "title": "Principal Financial Group Names Tim Brown as New General Counsel",
+            "url": "https://investors.principal.com/news-releases/news-release-details/principal-financial-group-names-tim-brown-new-general-counsel"
+          },
+          {
+            "companyId": "principal-financial-group",
+            "id": "s-principal-leadership",
+            "published": null,
+            "title": "Principal executive leadership",
+            "url": "https://investors.principal.com/governance/leadership"
+          }
+        ],
+        "start": "2025-09-03",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "procter-gamble:fatima-francisco:executive:2021"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "procter-gamble",
+        "end": "2026-06-01",
+        "entryType": "internal",
+        "id": "procter-gamble:fatima-francisco:executive:2021",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "fatima-francisco",
+        "rawTitle": "Chief Executive Officer, Baby, Feminine and Family Care",
+        "sources": [
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0001193125-26-372211",
+            "published": "2026-08-28",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-bio-fran",
+            "published": null,
+            "title": "Ma. Fatima D. Francisco | Procter & Gamble",
+            "url": "https://assets.ctfassets.net/dyzyhx5cc88b/PVcM1H1CAVtZp7DyHOtXI/d4cfa979d9b6c483747fe11ea0d76635/Francisco_Ma_Fatima__pgbio_April_2022__FINAL.pdf"
+          }
+        ],
+        "start": "2021",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "procter-gamble:gary-coombe:executive:2019"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "procter-gamble",
+        "end": "2026-07-01",
+        "entryType": "internal",
+        "id": "procter-gamble:gary-coombe:executive:2019",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "gary-coombe",
+        "rawTitle": "Chief Executive Officer, Grooming",
+        "sources": [
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0001193125-26-372211",
+            "published": "2026-08-28",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-bio-coombe",
+            "published": null,
+            "title": "Gary Coombe | Procter & Gamble",
+            "url": "https://assets.ctfassets.net/zyvr84rwvj68/24fcKl46MBCAbc2nb4qy3t/8677c56c814649f6615e0a29a0a01edf/Coombe_Gary__pgbio__August_2022.pdf"
+          }
+        ],
+        "start": "2019",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "procter-gamble:jennifer-davis:executive:2022"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "procter-gamble",
+        "end": "2026-04-01",
+        "entryType": "internal",
+        "id": "procter-gamble:jennifer-davis:executive:2022",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jennifer-davis",
+        "rawTitle": "Chief Executive Officer, Health Care",
+        "sources": [
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-25-000287",
+            "published": "2025-12-15",
+            "title": "Form 8-K, Item 5.02 (filed 2025-12-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000287/pg-20251215.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0001193125-26-372211",
+            "published": "2026-08-28",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-bio-davis-2",
+            "published": null,
+            "title": "Jennifer Davis | Procter & Gamble",
+            "url": "https://assets.ctfassets.net/ugm1tr5brd4w/12o1wUVMQi2UQc2UkuA4ua/f1f4f20f727673525416ae2945bf16f5/Jennifer_Davis__pgbio_April2022__Final.pdf"
+          }
+        ],
+        "start": "2022",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "procter-gamble:jon-moeller:executive:2026-01-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "procter-gamble",
+        "end": "2026-07-31",
+        "entryType": "internal",
+        "id": "procter-gamble:jon-moeller:executive:2026-01-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jon-moeller",
+        "rawTitle": "Executive Chairman of the Board",
+        "sources": [
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-25-000076",
+            "published": "2025-08-04",
+            "title": "2025 Form 10-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/pg-20250630.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0000080424-26-000094",
+            "published": "2026-07-29",
+            "title": "Form 8-K, Item 5.02 (filed 2026-07-29)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000094/pg-20260729.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-0001193125-26-372211",
+            "published": "2026-08-28",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/80424/000119312526372211/pg-20260826.htm"
+          },
+          {
+            "companyId": "procter-gamble",
+            "id": "s-bio-moeller",
+            "published": null,
+            "title": "Jon R. Moeller | Procter & Gamble",
+            "url": "https://assets.ctfassets.net/oggad6svuzkv/2RfgZCnpcfTSw32RLYADx1/d6465467b3e219c0fc2abb39f3a68953/Moeller_Jon_R__pgbio_Mar_2026_.pdf"
+          }
+        ],
+        "start": "2026-01-01",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "progressive:john-sauerland:executive:2015-04"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "progressive",
+        "end": "2026-07-03",
+        "entryType": "internal",
+        "id": "progressive:john-sauerland:executive:2015-04",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "john-sauerland",
+        "rawTitle": "Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "progressive",
+            "id": "s-0000080661-26-000071",
+            "published": "2026-01-28",
+            "title": "Form 8-K, Item 5.02 (filed 2026-01-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000071/pgr-20260126.htm"
+          },
+          {
+            "companyId": "progressive",
+            "id": "s-0000080661-26-000099",
+            "published": "2026-03-23",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000099/pgr-20260318.htm"
+          },
+          {
+            "companyId": "progressive",
+            "id": "s-fedex-freight-2026",
+            "published": "2026-08-05",
+            "title": "FedEx Freight 2026 Form 10-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/2082247/000162828026053359/fdxf-20260531.htm"
+          },
+          {
+            "companyId": "progressive",
+            "id": "s-sauerland-bio",
+            "published": null,
+            "title": "John Sauerland | Progressive business overview",
+            "url": "https://media.corporate-ir.net/media_files/IROL/81/81824/pdf/15P00294%20BO_Bio_05-15.pdf#page=3"
+          }
+        ],
+        "start": "2015-04",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "public-storage:joseph-russell:executive:2019-01-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "public-storage",
+        "end": "2026-03-31",
+        "entryType": null,
+        "id": "public-storage:joseph-russell:executive:2019-01-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "joseph-russell",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "public-storage",
+            "id": "s-0001193125-26-048660",
+            "published": "2026-02-12",
+            "title": "Form 8-K, Item 5.02 (filed 2026-02-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526048660/d793613d8k.htm"
+          },
+          {
+            "companyId": "public-storage",
+            "id": "s-0001628280-26-007696",
+            "published": "2026-02-12",
+            "title": "Annual report on Form 10-K (filed 2026-02-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1393311/000162828026007696/psa-20251231.htm"
+          }
+        ],
+        "start": "2019-01-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "rtx:shane-eddy:executive:2022-03"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "rtx",
+        "end": "2027-01-01",
+        "entryType": null,
+        "id": "rtx:shane-eddy:executive:2022-03",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "shane-eddy",
+        "rawTitle": "President, Pratt & Whitney (since March 2022)",
+        "sources": [
+          {
+            "companyId": "rtx",
+            "id": "s-0000101829-26-000006",
+            "published": "2026-02-06",
+            "title": "Annual report on Form 10-K (filed 2026-02-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"
+          },
+          {
+            "companyId": "rtx",
+            "id": "s-0001140361-26-036662",
+            "published": "2026-09-15",
+            "title": "Form 8-K, Item 5.02 (filed 2026-09-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/101829/000114036126036662/ef20082011_8k.htm"
+          }
+        ],
+        "start": "2022-03",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "shell:robin-mooldijk:executive:undated"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "shell",
+        "end": "2026-02-28",
+        "entryType": null,
+        "id": "shell:robin-mooldijk:executive:undated",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "robin-mooldijk",
+        "rawTitle": "President, Projects and Technology",
+        "sources": [
+          {
+            "companyId": "shell",
+            "id": "s-0001628280-26-017024",
+            "published": "2026-03-12",
+            "title": "Annual report on Form 20-F (filed 2026-03-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1306965/000162828026017024/shel-20251231.htm"
+          }
+        ],
+        "start": null,
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "sp-global:steven-kemps:executive:2021-10"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "sp-global",
+        "end": "2026-10-19",
+        "entryType": null,
+        "id": "sp-global:steven-kemps:executive:2021-10",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "steven-kemps",
+        "rawTitle": "Executive Vice President, Chief Legal Officer",
+        "sources": [
+          {
+            "companyId": "sp-global",
+            "id": "s-0000064040-26-000013",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm"
+          },
+          {
+            "companyId": "sp-global",
+            "id": "s-0001104659-26-080751",
+            "published": "2026-07-06",
+            "title": "Form 8-K, Item 5.02 (filed 2026-07-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926080751/tm2619719d1_8k.htm"
+          },
+          {
+            "companyId": "sp-global",
+            "id": "s-spgi-20261009",
+            "published": "2026-10-09",
+            "title": "S&P Global appoints new Chief Legal Officer",
+            "url": "https://press.spglobal.com/2026-10-09-S-P-Global-Appoints-New-Chief-Legal-Officer"
+          }
+        ],
+        "start": "2021-10",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "sp-global:william-eager:executive:2025-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "sp-global",
+        "end": "2026-07-01",
+        "entryType": null,
+        "id": "sp-global:william-eager:executive:2025-08",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "william-eager",
+        "rawTitle": "President, S&P Global Mobility",
+        "sources": [
+          {
+            "companyId": "sp-global",
+            "id": "s-0000064040-26-000013",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/64040/000006404026000013/spgi-20251231.htm"
+          },
+          {
+            "companyId": "sp-global",
+            "id": "s-0001104659-26-080005",
+            "published": "2026-07-02",
+            "title": "Form 8-K, Item 2.01 (filed 2026-07-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/64040/000110465926080005/tm2619099d1_8k.htm"
+          }
+        ],
+        "start": "2025-08",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "stryker:kevin-lobo:executive:2026-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "stryker",
+        "end": "2027-01-01",
+        "entryType": null,
+        "id": "stryker:kevin-lobo:executive:2026-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "kevin-lobo",
+        "rawTitle": "Chair and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "stryker",
+            "id": "s-0000310764-26-000010",
+            "published": "2026-02-11",
+            "title": "Annual report on Form 10-K (filed 2026-02-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076426000010/syk-20251231.htm"
+          },
+          {
+            "companyId": "stryker",
+            "id": "s-0001193125-26-414956",
+            "published": "2026-10-06",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-06)",
+            "url": "https://www.sec.gov/Archives/edgar/data/310764/000119312526414956/d84795d8k.htm"
+          }
+        ],
+        "start": "2026-01",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "synopsys:janet-lee:executive:2025-07"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "synopsys",
+        "end": "2026",
+        "entryType": null,
+        "id": "synopsys:janet-lee:executive:2025-07",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "janet-lee",
+        "rawTitle": "General Counsel and Corporate Secretary",
+        "sources": [
+          {
+            "companyId": "synopsys",
+            "id": "s-0000883241-25-000028",
+            "published": "2025-12-22",
+            "title": "Annual report on Form 10-K (filed 2025-12-22)",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm"
+          },
+          {
+            "companyId": "synopsys",
+            "id": "s-0000883241-26-000027",
+            "published": "2026-12-17",
+            "title": "Form 10-K (filed 2026-12-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
+          },
+          {
+            "companyId": "synopsys",
+            "id": "s-0001193125-26-345878",
+            "published": "2026-08-12",
+            "title": "Form 8-K, Item 5.02 (filed 2026-08-12)",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526345878/d148701d8k.htm"
+          }
+        ],
+        "start": "2025-07",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "t-mobile-us:mike-sievert:executive:2025-11-01"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "t-mobile-us",
+        "end": "2026-11-01",
+        "entryType": "internal",
+        "id": "t-mobile-us:mike-sievert:executive:2025-11-01",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "mike-sievert",
+        "rawTitle": "Vice Chairman",
+        "sources": [
+          {
+            "companyId": "t-mobile-us",
+            "id": "s-0001193125-26-181884",
+            "published": "2026-04-27",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526181884/d11985ddef14a.htm"
+          },
+          {
+            "companyId": "t-mobile-us",
+            "id": "s-0001193125-26-435233",
+            "published": "2026-10-28",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1283699/000119312526435233/d130644d8k.htm"
+          }
+        ],
+        "start": "2025-11-01",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "thermo-fisher-scientific:michael-shafer:executive:undated"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "thermo-fisher-scientific",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "thermo-fisher-scientific:michael-shafer:executive:undated",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "michael-shafer",
+        "rawTitle": "Executive Vice President",
+        "sources": [
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0000097745-26-000181",
+            "published": "2026-10-30",
+            "title": "Form 8-K, Item 5.02 (filed 2026-10-30)",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000181/tmo-20261027.htm"
+          }
+        ],
+        "start": null,
+        "tier": 2
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "thermo-fisher-scientific:stephen-williamson:executive:undated"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "thermo-fisher-scientific",
+        "end": "2026-03-31",
+        "entryType": null,
+        "id": "thermo-fisher-scientific:stephen-williamson:executive:undated",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "stephen-williamson",
+        "rawTitle": "Senior Vice President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "thermo-fisher-scientific",
+            "id": "s-0001193125-26-144585",
+            "published": "2026-04-07",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/97745/000119312526144585/d66426ddef14a.htm"
+          }
+        ],
+        "start": null,
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "uber:jill-hazelbaker:executive:2026-05-11"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "coo"
+        ],
+        "category": "management",
+        "companyId": "uber",
+        "end": "2026-11-30",
+        "entryType": "internal",
+        "id": "uber:jill-hazelbaker:executive:2026-05-11",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jill-hazelbaker",
+        "rawTitle": "President and Chief Corporate Affairs Officer",
+        "sources": [
+          {
+            "companyId": "uber",
+            "id": "s-0001308179-26-000125",
+            "published": "2026-03-23",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-0001543151-26-000039",
+            "published": "2026-11-04",
+            "title": "Form 8-K, Item 5.02 (filed 2026-11-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000039/uber-20261104.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-0001552781-26-000320",
+            "published": "2026-05-11",
+            "title": "Form 8-K, Item 5.02 (filed 2026-05-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000320/e26247_uber-8k.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-hazelbaker-oregon",
+            "published": null,
+            "title": "100 Ducks | Jill Hazelbaker",
+            "url": "https://news.uoregon.edu/100-ducks"
+          }
+        ],
+        "start": "2026-05-11",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "uber:nikki-krishnamurthy:executive:2018-10"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "uber",
+        "end": "2026-05",
+        "entryType": null,
+        "id": "uber:nikki-krishnamurthy:executive:2018-10",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "nikki-krishnamurthy",
+        "rawTitle": "Senior Vice President and Chief People Officer",
+        "sources": [
+          {
+            "companyId": "uber",
+            "id": "s-0001308179-26-000125",
+            "published": "2026-03-23",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-0001552781-26-000320",
+            "published": "2026-05-11",
+            "title": "Form 8-K, Item 5.02 (filed 2026-05-11)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278126000320/e26247_uber-8k.htm"
+          }
+        ],
+        "start": "2018-10",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "uber:prashanth-mahendra-rajah:executive:2023-11-13"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo"
+        ],
+        "category": "management",
+        "companyId": "uber",
+        "end": "2026-02-16",
+        "entryType": "external",
+        "id": "uber:prashanth-mahendra-rajah:executive:2023-11-13",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "prashanth-mahendra-rajah",
+        "rawTitle": "Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "uber",
+            "id": "s-0001308179-25-000210",
+            "published": "2025-03-24",
+            "title": "DEF 14A proxy statement (filed 2025-03-24)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817925000210/uber013353-def14a.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-0001308179-26-000125",
+            "published": "2026-03-23",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000130817926000125/uber014597-def14a.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-0001543151-26-000011",
+            "published": "2026-02-04",
+            "title": "Form 8-K, Item 5.02 (filed 2026-02-04)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000011/uber-20260130.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-0001552781-23-000389",
+            "published": "2023-09-28",
+            "title": "Form 8-K (filed 2023-09-28)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1543151/000155278123000389/e23399_uber-8k.htm"
+          },
+          {
+            "companyId": "uber",
+            "id": "s-mahendra-rajah",
+            "published": null,
+            "title": "Uber announces new chief financial officer",
+            "url": "https://investor.uber.com/news-events/news/press-release-details/2023/Uber-Announces-New-Chief-Financial-Officer/default.aspx"
+          }
+        ],
+        "start": "2023-11-13",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "united-natural-foods:mark-bushway:executive:2026-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "united-natural-foods",
+        "end": "2027-01-01",
+        "entryType": null,
+        "id": "united-natural-foods:mark-bushway:executive:2026-08",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "mark-bushway",
+        "rawTitle": "Chief Supply Chain Officer",
+        "sources": [
+          {
+            "companyId": "united-natural-foods",
+            "id": "s-0001020859-26-000020",
+            "published": "2026-07-09",
+            "title": "Form 8-K, Item 5.02 (filed 2026-07-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000020/unfi-20260707.htm"
+          },
+          {
+            "companyId": "united-natural-foods",
+            "id": "s-0001020859-26-000030",
+            "published": "2026-11-04",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000030/unfi-20261103.htm"
+          }
+        ],
+        "start": "2026-08",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "unitedhealth:andrew-witty:executive:2021-02"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "unitedhealth",
+        "end": "2025-05-12",
+        "entryType": null,
+        "id": "unitedhealth:andrew-witty:executive:2021-02",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "andrew-witty",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-21-000004",
+            "published": "2021-02-08",
+            "title": "Form 8-K (filed 2021-02-08)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176621000004/unh-20210202.htm"
+          },
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-25-000063",
+            "published": "2025-02-27",
+            "title": "Form 10-K (filed 2025-02-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm"
+          },
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-25-000134",
+            "published": "2025-05-14",
+            "title": "Form 8-K, Item 5.02 (filed 2025-05-14)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000134/unh-20250512.htm"
+          },
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0001104659-26-046125",
+            "published": "2026-04-21",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm"
+          }
+        ],
+        "start": "2021-02",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "unitedhealth:john-rex:executive:2024-04"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "cfo",
+          "coo"
+        ],
+        "category": "management",
+        "companyId": "unitedhealth",
+        "end": "2025-09-02",
+        "entryType": "internal",
+        "id": "unitedhealth:john-rex:executive:2024-04",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "john-rex",
+        "rawTitle": "President and Chief Financial Officer",
+        "sources": [
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-25-000063",
+            "published": "2025-02-27",
+            "title": "Form 10-K (filed 2025-02-27)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/unh-20241231.htm"
+          },
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-25-000232",
+            "published": "2025-07-31",
+            "title": "Form 8-K (filed 2025-07-31)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000232/unh-20250725.htm"
+          },
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0001104659-26-046125",
+            "published": "2026-04-21",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000110465926046125/tm261387-6_def14a.htm"
+          }
+        ],
+        "start": "2024-04",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "unitedhealth:thomas-roos:executive:2015-08"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "unitedhealth",
+        "end": "2026-03-02",
+        "entryType": null,
+        "id": "unitedhealth:thomas-roos:executive:2015-08",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "thomas-roos",
+        "rawTitle": "Senior Vice President and Chief Accounting Officer",
+        "sources": [
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-26-000062",
+            "published": "2026-03-02",
+            "title": "Annual report on Form 10-K (filed 2026-03-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/unh-20251231.htm"
+          },
+          {
+            "companyId": "unitedhealth",
+            "id": "s-0000731766-26-000064",
+            "published": "2026-03-02",
+            "title": "Form 8-K, Item 5.02 (filed 2026-03-02)",
+            "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000064/unh-20260224.htm"
+          }
+        ],
+        "start": "2015-08",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "verizon:samantha-hammock:executive:2021"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "verizon",
+        "end": "2026-07",
+        "entryType": null,
+        "id": "verizon:samantha-hammock:executive:2021",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "samantha-hammock",
+        "rawTitle": "Executive Vice President and Chief Human Resources Officer",
+        "sources": [
+          {
+            "companyId": "verizon",
+            "id": "s-0000732712-26-000007",
+            "published": "2026-02-17",
+            "title": "Annual report on Form 10-K (filed 2026-02-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/vz-20251231.htm"
+          },
+          {
+            "companyId": "verizon",
+            "id": "s-0001104659-26-074102",
+            "published": "2026-06-15",
+            "title": "Form 8-K, Item 5.02 (filed 2026-06-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1140859/000110465926074102/tm2617954d1_8k.htm"
+          }
+        ],
+        "start": "2021",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "vertex-pharmaceuticals:jonathan-biller:executive:2022-09"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "gc"
+        ],
+        "category": "management",
+        "companyId": "vertex-pharmaceuticals",
+        "end": "2026-03-01",
+        "entryType": null,
+        "id": "vertex-pharmaceuticals:jonathan-biller:executive:2022-09",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "jonathan-biller",
+        "rawTitle": "Executive Vice President, Chief Legal Officer",
+        "sources": [
+          {
+            "companyId": "vertex-pharmaceuticals",
+            "id": "s-0000875320-26-000056",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000056/vrtx-20251231.htm"
+          },
+          {
+            "companyId": "vertex-pharmaceuticals",
+            "id": "s-0000875320-26-000132",
+            "published": "2026-03-03",
+            "title": "Form 3 — Joy Liu",
+            "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000132/xslF345X02/wk-form3_1772574110.xml"
+          }
+        ],
+        "start": "2022-09",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "walmart:doug-mcmillon:executive:2014-02"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "walmart",
+        "end": "2026-01-31",
+        "entryType": "internal",
+        "id": "walmart:doug-mcmillon:executive:2014-02",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "doug-mcmillon",
+        "rawTitle": "President and Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "walmart",
+            "id": "s-0000104169-25-000021",
+            "published": "2025-03-14",
+            "title": "2025 Form 10-K",
+            "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/wmt-20250131.htm"
+          },
+          {
+            "companyId": "walmart",
+            "id": "s-0000104169-25-000172",
+            "published": "2025-11-14",
+            "title": "Form 8-K (filed 2025-11-14)",
+            "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000172/wmt-20251111.htm"
+          },
+          {
+            "companyId": "walmart",
+            "id": "s-0001193125-26-173673",
+            "published": "2026-04-23",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm"
+          },
+          {
+            "companyId": "walmart",
+            "id": "s-bio-doug-mcmillon",
+            "published": null,
+            "title": "Doug McMillon | Walmart",
+            "url": "https://corporate.walmart.com/about/leadership/doug-mcmillon"
+          },
+          {
+            "companyId": "walmart",
+            "id": "s-furner-appointment",
+            "published": "2025-11-14",
+            "title": "John Furner appointed president and CEO",
+            "url": "https://corporate.walmart.com/news/2025/11/14/walmart-announces-john-furner-as-president-and-chief-executive-o0/press-center"
+          }
+        ],
+        "start": "2014-02",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "walt-disney:robert-iger:executive:2026-03-18"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "walt-disney",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "walt-disney:robert-iger:executive:2026-03-18",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "robert-iger",
+        "rawTitle": "Senior Advisor",
+        "sources": [
+          {
+            "companyId": "walt-disney",
+            "id": "s-0001744489-26-000022",
+            "published": "2026-02-03",
+            "title": "Form 8-K, Item 5.02 (filed 2026-02-03)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000022/dis-20260202.htm"
+          }
+        ],
+        "start": "2026-03-18",
+        "tier": 4
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "west-pharmaceutical-services:eric-green:executive:2015-04-24"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "ceo"
+        ],
+        "category": "management",
+        "companyId": "west-pharmaceutical-services",
+        "end": "2026-08-31",
+        "entryType": "external",
+        "id": "west-pharmaceutical-services:eric-green:executive:2015-04-24",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "eric-green",
+        "rawTitle": "Chief Executive Officer",
+        "sources": [
+          {
+            "companyId": "west-pharmaceutical-services",
+            "id": "s-0000105770-15-000011",
+            "published": "2015-04-15",
+            "title": "Form 8-K (filed 2015-04-15)",
+            "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577015000011/form8kapril152015.htm"
+          },
+          {
+            "companyId": "west-pharmaceutical-services",
+            "id": "s-0000105770-26-000010",
+            "published": "2026-02-17",
+            "title": "Annual report on Form 10-K (filed 2026-02-17)",
+            "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000010/wst-20251231.htm"
+          },
+          {
+            "companyId": "west-pharmaceutical-services",
+            "id": "s-0000105770-26-000041",
+            "published": "2026-03-09",
+            "title": "Form 8-K, Item 5.02 (filed 2026-03-09)",
+            "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000041/wst-20260309.htm"
+          },
+          {
+            "companyId": "west-pharmaceutical-services",
+            "id": "s-0000105770-26-000080",
+            "published": "2026-06-01",
+            "title": "Form 8-K, Item 5.02 (filed 2026-06-01)",
+            "url": "https://www.sec.gov/Archives/edgar/data/105770/000010577026000080/wst-20260531.htm"
+          },
+          {
+            "companyId": "west-pharmaceutical-services",
+            "id": "s-0001104659-26-026778",
+            "published": "2026-03-12",
+            "title": "DEF 14A proxy statement",
+            "url": "https://www.sec.gov/Archives/edgar/data/105770/000110465926026778/wst-20260504xdef14a.htm"
+          }
+        ],
+        "start": "2015-04-24",
+        "tier": 0
+      }
+    },
+    {
+      "dataset": "role-stints",
+      "key": [
+        "weyerhaeuser:denise-merle:executive:2018-02"
+      ],
+      "before": null,
+      "after": {
+        "canonicalRoles": [
+          "executive"
+        ],
+        "category": "management",
+        "companyId": "weyerhaeuser",
+        "end": "2026-12-31",
+        "entryType": null,
+        "id": "weyerhaeuser:denise-merle:executive:2018-02",
+        "observedOn": null,
+        "originalTitle": null,
+        "personId": "denise-merle",
+        "rawTitle": "senior vice president and chief administration officer",
+        "sources": [
+          {
+            "companyId": "weyerhaeuser",
+            "id": "s-0000106535-26-000015",
+            "published": "2026-11-16",
+            "title": "Form 8-K, Item 5.02 (filed 2026-11-16)",
+            "url": "https://www.sec.gov/Archives/edgar/data/106535/000010653526000015/wy-20261113.htm"
+          },
+          {
+            "companyId": "weyerhaeuser",
+            "id": "s-0001193125-26-051422",
+            "published": "2026-02-13",
+            "title": "Annual report on Form 10-K (filed 2026-02-13)",
+            "url": "https://www.sec.gov/Archives/edgar/data/106535/000119312526051422/wy-20251231.htm"
+          }
+        ],
+        "start": "2018-02",
+        "tier": 1
+      }
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "aes",
+        "2025-12-31",
+        "Andrés Gluski"
+      ],
+      "before": {
+        "actuallyPaid": 13430738,
+        "ceo": "Andrés Gluski",
+        "ceoId": "andres-r-gluski",
+        "ceoLedgerId": "andres-r-gluski",
+        "company": "AES",
+        "companyId": "aes",
+        "filing": "https://www.sec.gov/Archives/edgar/data/874761/000087476126000070/aes-20260320.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 76082,
+        "meeting": "2026-04-29",
+        "peerTsr": 159,
+        "ratio": 120,
+        "sector": "Utilities",
+        "successor": "Ricardo Manuel Falú",
+        "support": 95.9313,
+        "ticker": "AES",
+        "total": 9153896,
+        "tsr": 73
+      },
+      "after": null
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "alexandria-real-estate-equities",
+        "2025-12-31",
+        "Joel S. Marcus"
+      ],
+      "before": {
+        "actuallyPaid": 4293016,
+        "ceo": "Joel S. Marcus",
+        "ceoId": "joel-s-marcus",
+        "ceoLedgerId": "joel-s-marcus",
+        "company": "Alexandria Real Estate Equities",
+        "companyId": "alexandria-real-estate-equities",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000031/are-20260331.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 207588,
+        "meeting": "2026-05-13",
+        "peerTsr": 164.5,
+        "ratio": 56,
+        "sector": "Real Estate",
+        "support": 84.4239,
+        "ticker": "ARE",
+        "total": 11572796,
+        "tsr": 33.8
+      },
+      "after": null
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "alexandria-real-estate-equities",
+        "2025-12-31",
+        "Peter M. Moglia"
+      ],
+      "before": {
+        "actuallyPaid": 1495672,
+        "ceo": "Peter M. Moglia",
+        "ceoId": "peter-m-moglia",
+        "ceoLedgerId": "peter-m-moglia",
+        "company": "Alexandria Real Estate Equities",
+        "companyId": "alexandria-real-estate-equities",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000031/are-20260331.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 207588,
+        "meeting": "2026-05-13",
+        "peerTsr": 164.5,
+        "ratio": 43,
+        "sector": "Real Estate",
+        "support": 84.4239,
+        "ticker": "ARE",
+        "total": 8844053,
+        "tsr": 33.8
+      },
+      "after": null
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "bio-techne",
+        "2026-06-30",
+        "Kim Kelderman"
+      ],
+      "before": {
+        "actuallyPaid": null,
+        "ceo": "Kim Kelderman",
+        "ceoId": "kim-kelderman",
+        "ceoLedgerId": "kim-kelderman",
+        "company": "Bio-Techne",
+        "companyId": "bio-techne",
+        "filing": "https://www.sec.gov/Archives/edgar/data/842023/000114036126041062/ef20084361_10ka.htm",
+        "fiscalYearEnd": "2026-06-30",
+        "medianEmployee": 98138,
+        "meeting": null,
+        "peerTsr": null,
+        "ratio": 96.5,
+        "sector": "Health Care",
+        "support": null,
+        "ticker": "TECH",
+        "total": 9474592,
+        "tsr": null
+      },
+      "after": null
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "cheniere-energy",
+        "2025-12-31",
+        "Jack A. Fusco"
+      ],
+      "before": null,
+      "after": {
+        "actuallyPaid": 24614082,
+        "ceo": "Jack A. Fusco",
+        "ceoId": "jack-a-fusco",
+        "ceoLedgerId": "jack-a-fusco",
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000119312526144572/d93921ddef14a.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 232953,
+        "meeting": "2026-05-14",
+        "peerTsr": 285,
+        "ratio": 110,
+        "sector": "Energy",
+        "support": 90.7089,
+        "ticker": "LNG",
+        "total": 25647769,
+        "tsr": 338
+      }
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "mosaic",
+        "2025-12-31",
+        "Bruce M. Bodine"
+      ],
+      "before": {
+        "actuallyPaid": 10983095,
+        "ceo": "Bruce M. Bodine",
+        "ceoId": "bruce-m-bodine",
+        "ceoLedgerId": "bruce-m-bodine",
+        "company": "The Mosaic Company",
+        "companyId": "mosaic",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1285785/000128578526000061/mos-20260415.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 51236.72,
+        "meeting": "2026-05-28",
+        "peerTsr": 138.87,
+        "ratio": 203,
+        "sector": "Materials",
+        "support": 96.3207,
+        "ticker": "MOS",
+        "total": 10410935,
+        "tsr": 116.32
+      },
+      "after": null
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "rocket",
+        "2025-12-31",
+        "Varun Krishna"
+      ],
+      "before": null,
+      "after": {
+        "actuallyPaid": 77542028,
+        "ceo": "Varun Krishna",
+        "ceoId": "varun-krishna",
+        "ceoLedgerId": "varun-krishna",
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 112820,
+        "meeting": null,
+        "peerTsr": 96,
+        "ratio": 469,
+        "sector": "Financials",
+        "support": null,
+        "ticker": "RKT",
+        "total": 52889799,
+        "tsr": 114
+      }
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "roivant-sciences",
+        "2026-03-31",
+        "Matthew Gline"
+      ],
+      "before": null,
+      "after": {
+        "actuallyPaid": 382436735,
+        "ceo": "Matthew Gline",
+        "ceoId": "matthew-gline",
+        "ceoLedgerId": "matthew-gline",
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126029955/ny20073886x1_def14a.htm",
+        "fiscalYearEnd": "2026-03-31",
+        "medianEmployee": 377109,
+        "meeting": "2026-09-16",
+        "peerTsr": 145,
+        "ratio": 8.2,
+        "sector": "Health Care",
+        "support": 54.0665,
+        "ticker": "ROIV",
+        "total": 3096190,
+        "tsr": 561
+      }
+    },
+    {
+      "dataset": "sp500/ceo-pay",
+      "key": [
+        "sharkninja",
+        "2025-12-31",
+        "Mark Barrocas"
+      ],
+      "before": null,
+      "after": {
+        "actuallyPaid": 28266163,
+        "ceo": "Mark Barrocas",
+        "ceoId": "mark-barrocas",
+        "ceoLedgerId": "mark-barrocas",
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+        "fiscalYearEnd": "2025-12-31",
+        "medianEmployee": 94076,
+        "meeting": "2026-06-18",
+        "peerTsr": 142,
+        "ratio": 190,
+        "sector": "Consumer Discretionary",
+        "support": 92.5992,
+        "ticker": "SN",
+        "total": 17845830,
+        "tsr": 271
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Brian E. Edwards"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 82230,
+        "against": 792522,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Brian E. Edwards",
+        "directorId": "brian-e-edwards",
+        "directorLedgerId": "brian-e-edwards",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 166005507,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 99.5249,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Denise Gray"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 79202,
+        "against": 828141,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Denise Gray",
+        "directorId": "denise-gray",
+        "directorLedgerId": "denise-gray",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 165972916,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 99.5035,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Donald F. Robillard, Jr."
+      ],
+      "before": null,
+      "after": {
+        "abstain": 87684,
+        "against": 8512141,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Donald F. Robillard, Jr.",
+        "directorId": "donald-f-robillard-jr",
+        "directorLedgerId": "donald-f-robillard-jr",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 158280434,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 94.8966,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Jack A. Fusco"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 76304,
+        "against": 6540063,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Jack A. Fusco",
+        "directorId": "jack-a-fusco",
+        "directorLedgerId": "jack-a-fusco",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 160263892,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 96.0792,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Lorraine Mitchelmore"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 79599,
+        "against": 2533127,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Lorraine Mitchelmore",
+        "directorId": "lorraine-mitchelmore",
+        "directorLedgerId": "lorraine-mitchelmore",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 164267533,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 98.4813,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Neal A. Shear"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 85874,
+        "against": 4356101,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Neal A. Shear",
+        "directorId": "neal-a-shear",
+        "directorLedgerId": "neal-a-shear",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 162438284,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 97.3883,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Patricia K. Collawn"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 78776,
+        "against": 9649312,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Patricia K. Collawn",
+        "directorId": "patricia-k-collawn",
+        "directorLedgerId": "patricia-k-collawn",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 157152171,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 94.2151,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "Scott Peak"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 82450,
+        "against": 1171789,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "Scott Peak",
+        "directorId": "scott-peak",
+        "directorLedgerId": "scott-peak",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 165626020,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 99.2975,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14",
+        "W. Benjamin Moreland"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 86473,
+        "against": 4042392,
+        "brokerNonVotes": 18226973,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "director": "W. Benjamin Moreland",
+        "directorId": "w-benjamin-moreland",
+        "directorLedgerId": "w-benjamin-moreland",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 162751394,
+        "meeting": "2026-05-14",
+        "sector": "Energy",
+        "support": 97.5764,
+        "ticker": "LNG",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "rocket",
+        "2026-06-10",
+        "Matthew Rizik"
+      ],
+      "before": null,
+      "after": {
+        "abstain": null,
+        "against": null,
+        "brokerNonVotes": 111516938,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "director": "Matthew Rizik",
+        "directorId": "matthew-rizik",
+        "directorLedgerId": "matthew-rizik",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000070/rkt-20260610.htm",
+        "for": 1817131045,
+        "meeting": "2026-06-10",
+        "sector": "Financials",
+        "support": 78.5316,
+        "ticker": "RKT",
+        "withheld": 496753483
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "rocket",
+        "2026-06-10",
+        "Suzanne Shank"
+      ],
+      "before": null,
+      "after": {
+        "abstain": null,
+        "against": null,
+        "brokerNonVotes": 111516938,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "director": "Suzanne Shank",
+        "directorId": "suzanne-shank",
+        "directorLedgerId": "suzanne-shank",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000070/rkt-20260610.htm",
+        "for": 2073955433,
+        "meeting": "2026-06-10",
+        "sector": "Financials",
+        "support": 89.6309,
+        "ticker": "RKT",
+        "withheld": 239929095
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "rocket",
+        "2026-06-10",
+        "Varun Krishna"
+      ],
+      "before": null,
+      "after": {
+        "abstain": null,
+        "against": null,
+        "brokerNonVotes": 111516938,
+        "company": "Rocket Companies",
+        "companyId": "rocket",
+        "director": "Varun Krishna",
+        "directorId": "varun-krishna",
+        "directorLedgerId": "varun-krishna",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000070/rkt-20260610.htm",
+        "for": 2034263006,
+        "meeting": "2026-06-10",
+        "sector": "Financials",
+        "support": 87.9155,
+        "ticker": "RKT",
+        "withheld": 279621522
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "roivant-sciences",
+        "2026-09-16",
+        "Daniel Gold"
+      ],
+      "before": null,
+      "after": {
+        "abstain": null,
+        "against": null,
+        "brokerNonVotes": 66148647,
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "director": "Daniel Gold",
+        "directorId": "daniel-gold",
+        "directorLedgerId": "daniel-gold",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm",
+        "for": 375791264,
+        "meeting": "2026-09-16",
+        "sector": "Health Care",
+        "support": 64.1287,
+        "ticker": "ROIV",
+        "withheld": 210203958
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "roivant-sciences",
+        "2026-09-16",
+        "Meghan FitzGerald"
+      ],
+      "before": null,
+      "after": {
+        "abstain": null,
+        "against": null,
+        "brokerNonVotes": 66148647,
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "director": "Meghan FitzGerald",
+        "directorId": "meghan-fitzgerald",
+        "directorLedgerId": "meghan-fitzgerald",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm",
+        "for": 422428908,
+        "meeting": "2026-09-16",
+        "sector": "Health Care",
+        "support": 72.0874,
+        "ticker": "ROIV",
+        "withheld": 163566314
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Barney Tianhao Wang"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 72047,
+        "against": 1529963,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Barney Tianhao Wang",
+        "directorId": "barney-tianhao-wang",
+        "directorLedgerId": "barney-tianhao-wang",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 123177599,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 98.7732,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Chi Kin Max Hui"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 83653,
+        "against": 26564567,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Chi Kin Max Hui",
+        "directorId": "chi-kin-max-hui",
+        "directorLedgerId": "chi-kin-max-hui",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 98131389,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 78.6965,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Jason M. Wortendyke"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 72733,
+        "against": 847496,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Jason M. Wortendyke",
+        "directorId": "jason-m-wortendyke",
+        "directorLedgerId": "jason-m-wortendyke",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 123859380,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 99.3204,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Kathryn J. Barton"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 71557,
+        "against": 4456602,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Kathryn J. Barton",
+        "directorId": "kathryn-j-barton",
+        "directorLedgerId": "kathryn-j-barton",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 120251450,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 96.4264,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Mark Barrocas"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 71879,
+        "against": 1174449,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Mark Barrocas",
+        "directorId": "mark-barrocas",
+        "directorLedgerId": "mark-barrocas",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 123533281,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 99.0582,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Peter Feld"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 72179,
+        "against": 818633,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Peter Feld",
+        "directorId": "peter-feld",
+        "directorLedgerId": "peter-feld",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 123888797,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 99.3436,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/director-votes",
+      "key": [
+        "sharkninja",
+        "2026-06-18",
+        "Timothy R. Warner"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 84346,
+        "against": 19757587,
+        "brokerNonVotes": 10048799,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "director": "Timothy R. Warner",
+        "directorId": "timothy-r-warner",
+        "directorLedgerId": "timothy-r-warner",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 104937676,
+        "meeting": "2026-06-18",
+        "sector": "Consumer Discretionary",
+        "support": 84.1553,
+        "ticker": "SN",
+        "withheld": null
+      }
+    },
+    {
+      "dataset": "sp500/say-on-pay",
+      "key": [
+        "cheniere-energy",
+        "2026-05-14"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 1123318,
+        "against": 15400645,
+        "brokerNonVotes": 18226973,
+        "ceoPay": 25647769,
+        "ceoPayFiling": "https://www.sec.gov/Archives/edgar/data/3570/000119312526144572/d93921ddef14a.htm",
+        "ceoPayId": "jack-a-fusco",
+        "ceoPayName": "Jack A. Fusco",
+        "ceoPayYearEnd": "2025-12-31",
+        "change": null,
+        "company": "Cheniere Energy",
+        "companyId": "cheniere-energy",
+        "filing": "https://www.sec.gov/Archives/edgar/data/3570/000000357026000019/lng-20260514.htm",
+        "for": 150356296,
+        "meeting": "2026-05-14",
+        "previous": null,
+        "sector": "Energy",
+        "support": 90.7089,
+        "ticker": "LNG"
+      }
+    },
+    {
+      "dataset": "sp500/say-on-pay",
+      "key": [
+        "roivant-sciences",
+        "2026-09-16"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 230600,
+        "against": 269062122,
+        "brokerNonVotes": 66148647,
+        "ceoPay": 3096190,
+        "ceoPayFiling": "https://www.sec.gov/Archives/edgar/data/1635088/000114036126029955/ny20073886x1_def14a.htm",
+        "ceoPayId": "matthew-gline",
+        "ceoPayName": "Matthew Gline",
+        "ceoPayYearEnd": "2026-03-31",
+        "change": null,
+        "company": "Roivant Sciences",
+        "companyId": "roivant-sciences",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm",
+        "for": 316702500,
+        "meeting": "2026-09-16",
+        "previous": null,
+        "sector": "Health Care",
+        "support": 54.0665,
+        "ticker": "ROIV"
+      }
+    },
+    {
+      "dataset": "sp500/say-on-pay",
+      "key": [
+        "sharkninja",
+        "2026-06-18"
+      ],
+      "before": null,
+      "after": {
+        "abstain": 45126,
+        "against": 9231410,
+        "brokerNonVotes": 10048799,
+        "ceoPay": 17845830,
+        "ceoPayFiling": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+        "ceoPayId": "mark-barrocas",
+        "ceoPayName": "Mark Barrocas",
+        "ceoPayYearEnd": "2025-12-31",
+        "change": null,
+        "company": "SharkNinja",
+        "companyId": "sharkninja",
+        "filing": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000040/sharkninja-20260618.htm",
+        "for": 115503073,
+        "meeting": "2026-06-18",
+        "previous": null,
+        "sector": "Consumer Discretionary",
+        "support": 92.5992,
+        "ticker": "SN"
+      }
+    }
+  ],
+  "digest": "13073c3cf61de76e36fbfccb8e95bd5c2c0bed312302b1f7bbd0c16c8b672899"
+}

@@ -1,17 +1,17 @@
 # ExecScout — S&P 500 Leadership, Pay & Governance Brief
 
 Canonical site: https://execscout.org/ · MCP endpoint: https://execscout.org/mcp · Machine index: https://execscout.org/llms.txt · Data license: CC BY 4.0
-Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies total). Checked 2026-12-31.
+Coverage: 161 full company dossiers + 385 S&P 500 short pages (546 companies total). Checked 2026-12-31.
 
 ## Headline Numbers
 
 - S&P 500 CEO changes (2026–2027): **62** in effect across 58 companies; **21** announced still to come (https://execscout.org/sp500/ceo-changes).
 - S&P 500 CFO changes (2026–2027): **111** in effect across 98 companies; **25** announced still to come (https://execscout.org/sp500/cfo-changes).
-- S&P 500 CEO tenure: median **5.0 years**, average **7.2**; **112** of 504 CEOs have served 10 years or more, **56** are in their first year (https://execscout.org/sp500/ceo-tenure).
-- S&P 500 say-on-pay (2026): **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes (https://execscout.org/sp500/say-on-pay).
-- S&P 500 director elections (2026): **3** failed (<50%), **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees (https://execscout.org/sp500/director-votes).
-- S&P 500 CEO pay: median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ (https://execscout.org/sp500/ceo-pay).
-- Board interlocks: **838** directors on 2+ boards (**123** on 3+ boards) across 542 companies (https://execscout.org/boards/interlocks).
+- S&P 500 CEO tenure: median **5.0 years**, average **7.2**; **113** of 505 CEOs have served 10 years or more, **55** are in their first year (https://execscout.org/sp500/ceo-tenure).
+- S&P 500 say-on-pay (2026): **5** failed (<50%), **26** under 70%, median **93.3%** across 490 votes (https://execscout.org/sp500/say-on-pay).
+- S&P 500 director elections (2026): **3** failed (<50%), **25** under 70%, **80** under 80%, median **98.1%** across 4,834 nominees (https://execscout.org/sp500/director-votes).
+- S&P 500 CEO pay: median **$18.6M** across 497 companies, median pay ratio **205:1**, **34** at $50M+ (https://execscout.org/sp500/ceo-pay).
+- Board interlocks: **841** directors on 2+ boards (**123** on 3+ boards) across 546 companies (https://execscout.org/boards/interlocks).
 
 ## Upcoming S&P 500 CEO Handovers (21)
 
@@ -69,7 +69,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | 24 | Chubb Limited (CB) | Evan G. Greenberg | 2004-05 | 22.6 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/896159/000089615926000005/cb-20251231.htm) |
 | 25 | Meta (META) | Mark Zuckerberg | 2004-07 | 22.4 | Yes | — | [Filing](https://www.sec.gov/Archives/edgar/data/1326801/000132680116000063/a1231201510-ka.htm) |
 
-## Failed & Contested S&P 500 Say-on-Pay Votes (<70%, 25 companies)
+## Failed & Contested S&P 500 Say-on-Pay Votes (<70%, 26 companies)
 
 | Company | Support | Prior Year | CEO Pay | Meeting | Filing |
 | --- | ---: | ---: | ---: | --- | --- |
@@ -79,6 +79,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | Gen Digital (GEN) | 40.6% | 93.3% | $83.6M | 2026-09-09 | [SEC](https://www.sec.gov/Archives/edgar/data/849399/000084939926000053/gen-20260909.htm) |
 | Skyworks Solutions (SWKS) | 49.8% | 91.2% | $24.7M | 2026-05-13 | [SEC](https://www.sec.gov/Archives/edgar/data/4127/000000412726000031/swks-20260513.htm) |
 | Adobe (ADBE) | 50.7% | 80.3% | $51.2M | 2026-04-15 | [SEC](https://www.sec.gov/Archives/edgar/data/796343/000079634326000101/adbe-20260415.htm) |
+| Roivant Sciences (ROIV) | 54.1% | — | $3.1M | 2026-09-16 | [SEC](https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm) |
 | BNY Mellon (BNY) | 55.6% | 94.4% | $83.5M | 2026-04-14 | [SEC](https://www.sec.gov/Archives/edgar/data/1390777/000119312526161599/d885145d8ka.htm) |
 | Corpay (CPAY) | 55.7% | 53.5% | $3.4M | 2026-05-07 | [SEC](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000034/flt-20260507.htm) |
 | Marvell Technology (MRVL) | 55.9% | 83.4% | $25.1M | 2026-06-25 | [SEC](https://www.sec.gov/Archives/edgar/data/1835632/000162828026045564/mrvl-20260625.htm) |
@@ -119,6 +120,7 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | Arista Networks (ANET) | Mark B. Templeton | 63.3% | 2026-05-29 | [SEC](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000118/anet-20260529.htm) |
 | A. O. Smith (AOS) | Christopher L. Mapes | 63.6% | 2026-04-13 | [SEC](https://www.sec.gov/Archives/edgar/data/91142/000009114226000078/aos-20260413.htm) |
 | Veeva Systems (VEEV) | Matthew J. Wallach | 63.7% | 2026-06-17 | [SEC](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000029/veev-20260617.htm) |
+| Roivant Sciences (ROIV) | Daniel Gold | 64.1% | 2026-09-16 | [SEC](https://www.sec.gov/Archives/edgar/data/1635088/000163508826000095/roiv-20260916.htm) |
 | Ralph Lauren (RL) | Darren Walker | 65.6% | 2026-07-30 | [SEC](https://www.sec.gov/Archives/edgar/data/1037038/000095014226002236/eh260814840_8k.htm) |
 | Trimble (TRMB) | Kaigham (Ken) Gabriel | 66.7% | 2026-05-26 | [SEC](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
 | Trimble (TRMB) | Thomas Sweet | 67.2% | 2026-05-26 | [SEC](https://www.sec.gov/Archives/edgar/data/864749/000086474926000073/trmb-20260526.htm) |
@@ -127,7 +129,6 @@ Coverage: 161 full company dossiers + 381 S&P 500 short pages (542 companies tot
 | Adobe (ADBE) | Daniel Rosensweig | 69.2% | 2026-04-15 | [SEC](https://www.sec.gov/Archives/edgar/data/796343/000079634326000101/adbe-20260415.htm) |
 | Universal Health Services (UHS) | Nina Chen-Langenmayr | 69.3% | 2026-05-20 | [SEC](https://www.sec.gov/Archives/edgar/data/352915/000119312526235480/uhs-20260520.htm) |
 | Essex Property Trust (ESS) | Keith R. Guericke | 69.6% | 2026-05-12 | [SEC](https://www.sec.gov/Archives/edgar/data/920522/000114036126021353/ef20073520_8k.htm) |
-| Regeneron Pharmaceuticals (REGN) | Joseph L. Goldstein | 70.1% | 2026-06-12 | [SEC](https://www.sec.gov/Archives/edgar/data/872589/000110465926075127/tm2618117d1_8k.htm) |
 
 ## Top 25 Highest-Paid S&P 500 CEOs
 

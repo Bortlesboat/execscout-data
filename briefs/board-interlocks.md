@@ -2,7 +2,7 @@
 
 Source: [ExecScout](https://execscout.org/boards/interlocks) · [JSON](https://execscout.org/api/v1/interlocks.json) · [CSV](https://execscout.org/api/v1/interlocks.csv) · As of 2027-01-02
 
-**838** directors serve on 2+ covered boards (**123** on 3+ boards) creating **1,097** interlocked company pairs across 542 covered companies.
+**841** directors serve on 2+ covered boards (**123** on 3+ boards) creating **1,100** interlocked company pairs across 546 covered companies.
 
 ## Multi-Board Directors (top 100)
 
