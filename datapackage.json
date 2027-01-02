@@ -784,7 +784,7 @@
           {
             "name": "against",
             "type": "number",
-            "description": "Votes against, and votes withheld where the ballot had those. In shares.",
+            "description": "Votes against. In shares.",
             "constraints": {
               "required": true
             }
@@ -923,7 +923,7 @@
           {
             "name": "against",
             "type": "number",
-            "description": "Votes against, and votes withheld where the ballot had those. In shares.",
+            "description": "Votes against. In shares.",
             "constraints": {
               "required": true
             }
@@ -1036,7 +1036,7 @@
           {
             "name": "meeting",
             "type": "date",
-            "description": "Day of the vote.",
+            "description": "Day of the vote. Where a class voted again once the meeting resumed, it is that day, which the election history has as `reconvened`.",
             "constraints": {
               "required": true
             }
@@ -1167,7 +1167,7 @@
           {
             "name": "meeting",
             "type": "date",
-            "description": "Day of the vote.",
+            "description": "Day of the vote. Where a class voted again once the meeting resumed, it is that day, which the election history has as `reconvened`.",
             "constraints": {
               "required": true
             }

@@ -52,7 +52,7 @@ Latest filing check: 2027-01-02. All `/api/v1/` JSON and CSV endpoints, the `/mc
 
 - Endpoint: `https://execscout.org/mcp` (Streamable HTTP JSON-RPC 2.0, read-only, no API key required; discovery metadata at `https://execscout.org/.well-known/mcp.json`).
 - `search_execscout`: Search more than 540 public companies and 9,000 executives and directors by name, ticker, company or office, as in "Apple CEO", "CFO of Microsoft" or "Nike board of directors". Names may be the everyday form or the one in filings.
-- `get_company`: Who runs a public company and who sits on its board: the CEO and when they took office, executives, directors with first year and tenure, committees, compensation, recent leadership changes, address, headcount, auditor and the SEC filings behind them. Works for all 542 companies, with less detail for 381 of them.
+- `get_company`: Who runs a public company and who sits on its board: the CEO and when they took office, executives, directors with first year and tenure, committees, compensation, recent leadership changes, address, headcount, auditor and the SEC filings behind them. Works for every covered company, with less detail for most of the S&P 500.
 - `get_person`: Look up an executive or director across all companies: roles, board seats, committees, career history, education, compensation, shareholder votes, and SEC filing URLs.
 - `get_board_votes`: Query director elections and executive pay votes. Specify a company for multi-year results or use kind funds with a company for voting instructions from named funds.
 - `list_ceo_changes`: Query S&P 500 CEO handovers in effect or announced (2026–2027), including upcoming transitions, internal vs external hires, outgoing CEO board roles, and SEC Form 8-K links.

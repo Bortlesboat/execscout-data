@@ -155,7 +155,7 @@ One S&P 500 company's advisory vote on executive pay in the year the JSON file g
 | `change` | number, percentage points, can be empty | `support` minus `previous`. Calculated. |
 | `ceoPay` | number, USD, can be empty | Total pay of the CEO for the last fiscal year that ended before the meeting. Where two people were CEO in that year it is the higher pay, and `ceoPayName` says whose. The vote itself is on the pay of all named executives. |
 | `for` | number, shares | Votes for. |
-| `against` | number, shares | Votes against, and votes withheld where the ballot had those. |
+| `against` | number, shares | Votes against. |
 | `abstain` | number, shares, can be empty | Abstentions. They don't count in the support percentage. |
 | `brokerNonVotes` | number, shares, can be empty | Shares whose broker had no instructions. They don't count in the support percentage. |
 | `filing` | url | SEC filing with the result. |
@@ -178,7 +178,7 @@ One nominee at one S&P 500 company's election in the year the JSON file gives, l
 | `sector` | string | GICS sector. |
 | `director` | string | Name of the nominee. |
 | `directorId` | string, can be empty | Their ID at this company. Empty for someone our record of it doesn't have. |
-| `meeting` | date | Day of the vote. |
+| `meeting` | date | Day of the vote. Where a class voted again once the meeting resumed, it is that day, which the election history has as `reconvened`. |
 | `support` | number, percent | Votes for, as a share of votes for, against and withheld. Calculated. |
 | `for` | number, shares | Votes for. |
 | `against` | number, shares, can be empty | Votes against. |
@@ -406,7 +406,7 @@ One advisory vote on executive pay since 2010. Key: `companyId`, `meeting`.
 | `against` | number, shares | Votes against. |
 | `abstain` | number, shares, can be empty | Abstentions. They don't count in the support percentage. |
 | `brokerNonVotes` | number, shares, can be empty | Shares whose broker had no instructions. They don't count in the support percentage. |
-| `supportPct` | number, percent | Votes for, as a share of votes for and against. Calculated. |
+| `supportPct` | number, percent | Votes for, as a share of votes for and against, to two decimals. Calculated. |
 | `uncast` | number, shares, can be empty | Shares present that didn't vote, where the filing counts them. |
 | `withheld` | number, shares, can be empty | Votes withheld, where the ballot had those. They aren't in `supportPct`. |
 

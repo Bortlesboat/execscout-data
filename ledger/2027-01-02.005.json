@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-01-02",
+  "revision": 5,
+  "parent": "13073c3cf61de76e36fbfccb8e95bd5c2c0bed312302b1f7bbd0c16c8b672899",
+  "snapshot": "e15854cd9f41596c929b35436b341239baa0fd03c0c69f44cb0b81618e22e755",
+  "counts": {
+    "changes": 1747,
+    "role-stints": 3895,
+    "roster-events": 860,
+    "interlocks": 841,
+    "committee-chairs": 1838,
+    "sp500/ceo-changes": 83,
+    "sp500/ceo-pay": 553,
+    "sp500/say-on-pay": 490,
+    "sp500/director-votes": 4834,
+    "governance-radar": 90
+  },
+  "changes": [
+    {
+      "dataset": "sp500/say-on-pay",
+      "key": [
+        "copart",
+        "2026-12-01"
+      ],
+      "before": {
+        "abstain": 1506474,
+        "against": 135709553,
+        "brokerNonVotes": 72191548,
+        "ceoPay": 2064740,
+        "ceoPayFiling": "https://www.sec.gov/Archives/edgar/data/900075/000119312526428904/d144331ddef14a.htm",
+        "ceoPayId": "jeffrey-liaw",
+        "ceoPayName": "Jeffrey Liaw",
+        "ceoPayYearEnd": "2026-07-31",
+        "change": -11.1927,
+        "company": "Copart",
+        "companyId": "copart",
+        "filing": "https://www.sec.gov/Archives/edgar/data/900075/000119312526489724/d191794d8k.htm",
+        "for": 578062211,
+        "meeting": "2026-12-01",
+        "previous": 92.1797,
+        "sector": "Industrials",
+        "support": 80.987,
+        "ticker": "CPRT"
+      },
+      "after": {
+        "abstain": 1506474,
+        "against": 135709553,
+        "brokerNonVotes": 72191548,
+        "ceoPay": 2064740,
+        "ceoPayFiling": "https://www.sec.gov/Archives/edgar/data/900075/000119312526428904/d144331ddef14a.htm",
+        "ceoPayId": "jeffrey-liaw",
+        "ceoPayName": "Jeffrey Liaw",
+        "ceoPayYearEnd": "2026-07-31",
+        "change": -11.3854,
+        "company": "Copart",
+        "companyId": "copart",
+        "filing": "https://www.sec.gov/Archives/edgar/data/900075/000119312526489724/d191794d8k.htm",
+        "for": 578062211,
+        "meeting": "2026-12-01",
+        "previous": 92.3724,
+        "sector": "Industrials",
+        "support": 80.987,
+        "ticker": "CPRT"
+      }
+    }
+  ],
+  "digest": "6c662e5dcb6ef4019ed41bef006ebcb4b3c36b8bde703de27f099f5a5ac7d8fe"
+}
