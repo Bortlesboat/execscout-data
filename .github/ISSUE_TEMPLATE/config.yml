@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: Browse ExecScout Live
     url: https://execscout.org
-    about: Search all 542 covered companies, board histories, pay tables, and votes.
+    about: Search all covered companies, board histories, pay tables, and votes.
   - name: ExecScout Data & MCP Docs
     url: https://execscout.org/data
     about: Live JSON/CSV API manifest, Atom feeds, and read-only MCP endpoint.

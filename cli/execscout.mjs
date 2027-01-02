@@ -220,7 +220,7 @@ var MCP_TOOLS = [
   {
     name: "search_execscout",
     title: "Search ExecScout",
-    description: "Search all 542 covered public companies (161 full dossiers and 381 S&P 500 short records) and 7,500+ executives and directors by name, ticker, or company.",
+    description: "Search more than 540 public companies and 9,000 executives and directors by name, ticker, or company.",
     inputSchema: {
       type: "object",
       properties: {
@@ -235,7 +235,7 @@ var MCP_TOOLS = [
   {
     name: "get_company",
     title: "Get company leadership and board",
-    description: "Get a public company\u2019s executives, board of directors, tenure, committees, compensation, recent leadership changes, and primary SEC filing links. Works for all 542 covered companies (full dossiers and S&P 500 short pages).",
+    description: "Get a public company\u2019s executives, board of directors, tenure, committees, compensation, recent leadership changes, and primary SEC filing links. Works for every covered company (full dossiers and short pages).",
     inputSchema: {
       type: "object",
       properties: {
@@ -262,7 +262,7 @@ var MCP_TOOLS = [
   {
     name: "get_board_votes",
     title: "Get director election and say-on-pay votes",
-    description: "Query 2026 S&P 500 director election tallies (4,809 nominees) and say-on-pay votes (487 companies), plus multi-year director election history for full-dossier companies. Every result links to its SEC filing.",
+    description: "Query 2026 S&P 500 director election tallies (more than 4,800 nominees) and say-on-pay votes (490 companies), plus multi-year director election history for full-dossier companies. Every result links to its SEC filing.",
     inputSchema: {
       type: "object",
       properties: {
@@ -316,7 +316,7 @@ var MCP_TOOLS = [
   {
     name: "find_board_interlocks",
     title: "Find multi-board directors and board interlocks",
-    description: "Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all 542 covered issuers.",
+    description: "Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all covered companies.",
     inputSchema: {
       type: "object",
       properties: {
@@ -417,7 +417,7 @@ var MCP_RESOURCES = [
   { uri: "execscout://llms-full", name: "ExecScout Executive Brief", description: "Complete Markdown summary of 2026\u20132027 S&P 500 CEO changes, say-on-pay, lowest director votes, CEO pay, and board interlocks.", mimeType: "text/markdown", path: "/llms-full.txt" },
   { uri: "execscout://sp500/ceo-changes", name: "S&P 500 CEO Changes", description: "Structured JSON of all S&P 500 CEO changes in effect and announced.", mimeType: "application/json", path: "/api/v1/sp500/ceo-changes.json" },
   { uri: "execscout://sp500/say-on-pay", name: "S&P 500 Say on Pay", description: "Structured JSON of all 2026 S&P 500 advisory votes on executive pay.", mimeType: "application/json", path: "/api/v1/sp500/say-on-pay.json" },
-  { uri: "execscout://interlocks", name: "Board Interlocks", description: "Structured JSON of multi-board directors and shared boardrooms across all 542 companies.", mimeType: "application/json", path: "/api/v1/interlocks.json" },
+  { uri: "execscout://interlocks", name: "Board Interlocks", description: "Structured JSON of multi-board directors and shared boardrooms across all companies.", mimeType: "application/json", path: "/api/v1/interlocks.json" },
   { uri: "execscout://committee-chairs", name: "Board Committee Chairs", description: "Structured JSON of Audit, Compensation, Nom/Gov chairs and Lead Independent Directors.", mimeType: "application/json", path: "/api/v1/committee-chairs.json" }
 ];
 var CORS = {
@@ -1176,7 +1176,7 @@ function createMcpHandler({ readAsset: readAsset2, site: site2 = "https://execsc
           protocolVersion,
           capabilities: { tools: { listChanged: false }, resources: { subscribe: false, listChanged: false } },
           serverInfo: { name: "execscout", title: "ExecScout", version, websiteUrl: `${origin}/` },
-          instructions: "Read-only directory of executives, boards, director tenure, compensation, shareholder votes, and board interlocks across 542 public companies (all S&P 500 + global top 50). Always cite both the ExecScout URL and the linked primary SEC filing URL."
+          instructions: "Read-only directory of executives, boards, director tenure, compensation, shareholder votes, and board interlocks across more than 540 public companies (all S&P 500 + global top 50). Always cite both the ExecScout URL and the linked primary SEC filing URL."
         }
       };
     }

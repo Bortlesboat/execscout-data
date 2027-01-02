@@ -70,7 +70,7 @@ configs:
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-059669.svg)](LICENSE)
 [![Validate Data](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml/badge.svg)](https://github.com/Bortlesboat/execscout-data/actions/workflows/validate-data.yml)
 
-Search 542 public companies. Trace a connection between two boards, compare consecutive director elections, or check a leadership change against the original filing.
+Search more than 540 public companies. Trace a connection between two boards, compare consecutive director elections, or check a leadership change against the original filing.
 
 Who connects Apple and Nike? Try it with [Python](https://pypi.org/project/execscout/).
 
@@ -110,17 +110,17 @@ For the latest counts, see the [dataset manifest](data/manifest.json) and the [d
 | Benchmark | Headline Figure | Interactive Hub | Raw Files |
 | --- | --- | --- | --- |
 | **Daily SEC filing brief** | **142** curated moves, board exits, revolts & Form 4 buys | [Daily Brief](https://execscout.org/) · [Atom feed](https://execscout.org/feeds/daily.atom) | [JSON](data/daily-brief.json) · [Atom](feeds/daily.atom) |
-| **Executive and director changes** | **1,737** since January 1, 2026 at 542 companies | [Atom feed](https://execscout.org/feeds/changes.atom) · [What counts](https://execscout.org/data#changes) | [CSV](data/changes.csv) · [JSON](data/changes.json) |
+| **Executive and director changes** | **1,747** since January 1, 2026 at 546 companies | [Atom feed](https://execscout.org/feeds/changes.atom) · [What counts](https://execscout.org/data#changes) | [CSV](data/changes.csv) · [JSON](data/changes.json) |
 | **S&P 500 CEO changes (2026–2027)** | **62** in effect, **21** announced (**9** in Jan 2027) | [CEO changes](https://execscout.org/sp500/ceo-changes) · [Jan 2027 brief](https://execscout.org/reports/january-2027-ceo-handovers) | [CSV](data/sp500/ceo-changes.csv) · [JSON](data/sp500/ceo-changes.json) |
 | **S&P 500 CFO changes (2026–2027)** | **111** in effect, **25** announced. Of all 136, 112 are lasting appointments, **50** of them from outside | [CFO changes](https://execscout.org/sp500/cfo-changes) | [CSV](data/sp500/cfo-changes.csv) · [JSON](data/sp500/cfo-changes.json) |
-| **S&P 500 CEO tenure** | Longest: **Stephen A. Schwarzman** of Blackstone, since 1985. Median **5.0** years, average **7.2**; **112** of 504 CEOs at 10 years or more | [CEO tenure](https://execscout.org/sp500/ceo-tenure) | [CSV](data/sp500/ceo-tenure.csv) · [JSON](data/sp500/ceo-tenure.json) |
-| **S&P 500 say-on-pay (2026)** | **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes | [Say on pay](https://execscout.org/sp500/say-on-pay/2026) | [CSV](data/sp500/say-on-pay-2026.csv) · [JSON](data/sp500/say-on-pay-2026.json) |
-| **S&P 500 director votes (2026)** | **3** under 50%, **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees | [Director votes](https://execscout.org/sp500/director-votes/2026) | [CSV](data/sp500/director-votes-2026.csv) · [JSON](data/sp500/director-votes-2026.json) |
-| **S&P 500 CEO pay** | Median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ | [CEO pay](https://execscout.org/sp500/ceo-pay) | [CSV](data/sp500/ceo-pay.csv) · [JSON](data/sp500/ceo-pay.json) |
-| **Board interlocks** | **838** multi-board directors (**123** on 3+ boards), **1,097** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
-| **Board committee chairs** | **1,824** key seats (508 Comp, 523 Audit, 509 Nom/Gov, 284 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
-| **People** | **6,869** executives and directors, one record a person: career, pay, board seats, votes and shared boards | [People](https://execscout.org/people) | [JSON index](data/people-index.json) |
-| **Full company dossiers & stints** | **161** companies, **2,985** people, **3,817** role stints, **860** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
+| **S&P 500 CEO tenure** | Longest: **Stephen A. Schwarzman** of Blackstone, since 1985. Median **5.0** years, average **7.2**; **113** of 505 CEOs at 10 years or more | [CEO tenure](https://execscout.org/sp500/ceo-tenure) | [CSV](data/sp500/ceo-tenure.csv) · [JSON](data/sp500/ceo-tenure.json) |
+| **S&P 500 say-on-pay (2026)** | **5** failed (<50%), **26** under 70%, median **93.3%** across 490 votes | [Say on pay](https://execscout.org/sp500/say-on-pay/2026) | [CSV](data/sp500/say-on-pay-2026.csv) · [JSON](data/sp500/say-on-pay-2026.json) |
+| **S&P 500 director votes (2026)** | **3** under 50%, **25** under 70%, **80** under 80%, median **98.1%** across 4,834 nominees | [Director votes](https://execscout.org/sp500/director-votes/2026) | [CSV](data/sp500/director-votes-2026.csv) · [JSON](data/sp500/director-votes-2026.json) |
+| **S&P 500 CEO pay** | Median **$18.6M** across 497 companies, median pay ratio **205:1**, **34** at $50M+ | [CEO pay](https://execscout.org/sp500/ceo-pay) | [CSV](data/sp500/ceo-pay.csv) · [JSON](data/sp500/ceo-pay.json) |
+| **Board interlocks** | **841** multi-board directors (**123** on 3+ boards), **1,100** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
+| **Board committee chairs** | **1,838** key seats (512 Comp, 527 Audit, 513 Nom/Gov, 286 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
+| **People** | **6,925** executives and directors, one record a person: career, pay, board seats, votes and shared boards | [People](https://execscout.org/people) | [JSON index](data/people-index.json) |
+| **Full company dossiers & stints** | **161** companies, **2,985** people, **3,895** role stints, **860** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
 
 See [SCHEMA.md](SCHEMA.md) for the complete field-by-field data dictionary and [briefs/](briefs/) for readable Markdown tables.
 
@@ -180,8 +180,8 @@ codex mcp add execscout --url https://execscout.org/mcp
 
 | Tool | What it queries |
 | --- | --- |
-| `search_execscout` | Search all 542 covered public companies (161 full dossiers and 381 S&P 500 short records) and 7,500+ executives and directors by name, ticker, or company. |
-| `get_company` | Get a public company’s executives, board of directors, tenure, committees, compensation, recent leadership changes, and primary SEC filing links. Works for all 542 covered companies (full dossiers and S&P 500 short pages). |
+| `search_execscout` | Search more than 540 public companies and 9,000 executives and directors by name, ticker, or company. |
+| `get_company` | Get a public company’s executives, board of directors, tenure, committees, compensation, recent leadership changes, and primary SEC filing links. Works for every covered company (full dossiers and short pages). |
 | `get_person` | Look up an executive or board director across all covered companies, unifying multi-company roles, board seats, committees, career history, education, compensation, shareholder votes, and SEC filing URLs. |
 | `get_board_votes` | Query the S&P 500 director elections and say-on-pay votes of a year, 2026 or later. Name a company for its results over several years, or to see how funds voted there. Every result links to its SEC filing. |
 | `list_ceo_changes` | Query S&P 500 CEO handovers in effect or announced (2026–2027), including upcoming transitions, internal vs external hires, outgoing CEO board roles, and SEC Form 8-K links. |
@@ -189,7 +189,7 @@ codex mcp add execscout --url https://execscout.org/mcp
 | `list_leadership_changes` | Who took, left or changed an executive office or a board seat at any covered company since January 1, 2026, newest first, with the day announced, the day in effect and the source. Covers CEOs, CFOs, other executives and directors. |
 | `rank_ceo_tenure` | Every S&P 500 chief executive in office today, longest-serving or newest first: start date, years in office, rank, whether they also chair the board, and the filing that gives the date. Includes the median and average CEO tenure. |
 | `rank_ceo_pay` | Rank S&P 500 CEOs by reported total compensation, pay ratio, shareholder return or say-on-pay support. The separate SEC compensation actually paid figure includes changes in award values. |
-| `find_board_interlocks` | Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all 542 covered issuers. |
+| `find_board_interlocks` | Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all covered companies. |
 | `list_committee_chairs` | Query Audit Chairs, Compensation Chairs, Nominating & Governance Chairs, and Lead Independent Directors across covered boards with board tenure and shareholder vote support. |
 | `get_leadership_wire` | Query reviewed leadership moves, director election dissent signals, and Form 4 open-market insider purchases with SEC filing links. |
 | `get_sec_filings` | Search 28,000+ quoted SEC filing passages across 530 companies covering role changes, scheduled transitions, board service, leadership, and career history, each linked to the original EDGAR filing. |
