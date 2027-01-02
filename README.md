@@ -25,6 +25,14 @@ configs:
     data_files:
       - split: train
         path: data/sp500/ceo-changes.csv
+  - config_name: cfo_changes
+    data_files:
+      - split: train
+        path: data/sp500/cfo-changes.csv
+  - config_name: executive_and_director_changes
+    data_files:
+      - split: train
+        path: data/changes.csv
   - config_name: ceo_tenure
     data_files:
       - split: train
@@ -55,7 +63,7 @@ configs:
 
 [![Live Site](https://img.shields.io/badge/Live_Directory-execscout.org-111827)](https://execscout.org)
 [![Daily Atom Feed](https://img.shields.io/badge/Daily_Feed-Atom_1.0-d97706)](https://execscout.org/feeds/daily.atom)
-[![MCP Server](https://img.shields.io/badge/MCP_Server-14_Tools_(No_Key)-2563eb)](https://execscout.org/data#mcp)
+[![MCP Server](https://img.shields.io/badge/MCP_Server-16_Tools_(No_Key)-2563eb)](https://execscout.org/data#mcp)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ExecScout&connectorUrl=https%3A%2F%2Fexecscout.org%2Fmcp)
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.Bortlesboat/execscout/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Bortlesboat/execscout)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging_Face-Dataset-f59e0b?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/bortles/execscout-sp500-leadership)
@@ -95,22 +103,24 @@ npx --yes github:Bortlesboat/execscout-data#cli-v0.1.0 path AAPL NKE
 - **Daily editions** · [Shareable graphic](assets/daily-brief.svg) · [Caption and sources](data/daily-edition.json) · [Change history](ledger/) · [Refresh checks](docs/sync.md)
 - **Follow a company or person** · [Atom, Slack and webhook setup](https://github.com/Bortlesboat/execscout-data/tree/main/alerts) · [Sample person feed](https://execscout.org/feeds/people/tim-cook.atom)
 
-## Snapshot (2026-12-28)
+## Snapshot (2026-12-31)
 
 For the latest counts, see the [dataset manifest](data/manifest.json) and the [dated change history](ledger/).
 
 | Benchmark | Headline Figure | Interactive Hub | Raw Files |
 | --- | --- | --- | --- |
-| **Daily SEC filing brief** | **110** curated moves, board exits, revolts & Form 4 buys | [Daily Brief](https://execscout.org/) · [Atom feed](https://execscout.org/feeds/daily.atom) | [JSON](data/daily-brief.json) · [Atom](feeds/daily.atom) |
-| **S&P 500 CEO changes (2026–2027)** | **61** in effect, **22** announced (**9** in Jan 2027) | [CEO changes](https://execscout.org/sp500/ceo-changes) · [Jan 2027 brief](https://execscout.org/reports/january-2027-ceo-handovers) | [CSV](data/sp500/ceo-changes.csv) · [JSON](data/sp500/ceo-changes.json) |
+| **Daily SEC filing brief** | **142** curated moves, board exits, revolts & Form 4 buys | [Daily Brief](https://execscout.org/) · [Atom feed](https://execscout.org/feeds/daily.atom) | [JSON](data/daily-brief.json) · [Atom](feeds/daily.atom) |
+| **Executive and director changes** | **1,732** since January 1, 2026 at 542 companies | [Atom feed](https://execscout.org/feeds/changes.atom) · [What counts](https://execscout.org/data#changes) | [CSV](data/changes.csv) · [JSON](data/changes.json) |
+| **S&P 500 CEO changes (2026–2027)** | **62** in effect, **21** announced (**9** in Jan 2027) | [CEO changes](https://execscout.org/sp500/ceo-changes) · [Jan 2027 brief](https://execscout.org/reports/january-2027-ceo-handovers) | [CSV](data/sp500/ceo-changes.csv) · [JSON](data/sp500/ceo-changes.json) |
+| **S&P 500 CFO changes (2026–2027)** | **111** in effect, **25** announced. Of all 136, 112 are lasting appointments, **50** of them from outside | [CFO changes](https://execscout.org/sp500/cfo-changes) | [CSV](data/sp500/cfo-changes.csv) · [JSON](data/sp500/cfo-changes.json) |
 | **S&P 500 CEO tenure** | Longest: **Stephen A. Schwarzman** of Blackstone, since 1985. Median **5.0** years, average **7.2**; **112** of 504 CEOs at 10 years or more | [CEO tenure](https://execscout.org/sp500/ceo-tenure) | [CSV](data/sp500/ceo-tenure.csv) · [JSON](data/sp500/ceo-tenure.json) |
 | **S&P 500 say-on-pay (2026)** | **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes | [Say on pay](https://execscout.org/sp500/say-on-pay) | [CSV](data/sp500/say-on-pay.csv) · [JSON](data/sp500/say-on-pay.json) |
-| **S&P 500 director votes (2026)** | **3** under 50%, **24** under 70%, **76** under 80%, median **98.1%** across 4,809 nominees | [Director votes](https://execscout.org/sp500/director-votes) | [CSV](data/sp500/director-votes.csv) · [JSON](data/sp500/director-votes.json) |
+| **S&P 500 director votes (2026)** | **3** under 50%, **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees | [Director votes](https://execscout.org/sp500/director-votes) | [CSV](data/sp500/director-votes.csv) · [JSON](data/sp500/director-votes.json) |
 | **S&P 500 CEO pay** | Median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ | [CEO pay](https://execscout.org/sp500/ceo-pay) | [CSV](data/sp500/ceo-pay.csv) · [JSON](data/sp500/ceo-pay.json) |
-| **Board interlocks** | **805** multi-board directors (**118** on 3+ boards), **1,054** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
-| **Board committee chairs** | **1,819** key seats (506 Comp, 523 Audit, 506 Nom/Gov, 284 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
-| **Unified person ledgers** | **1,096** cross-company executive & multi-board records with boardroom co-service overlaps | [People ledgers](https://execscout.org/people) | [JSON index](data/people-index.json) |
-| **Full company dossiers & stints** | **161** companies, **2,903** people, **3,695** role stints, **799** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
+| **Board interlocks** | **832** multi-board directors (**123** on 3+ boards), **1,091** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
+| **Board committee chairs** | **1,824** key seats (508 Comp, 523 Audit, 509 Nom/Gov, 284 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
+| **People** | **6,875** executives and directors, one record a person: career, pay, board seats, votes and shared boards | [People](https://execscout.org/people) | [JSON index](data/people-index.json) |
+| **Full company dossiers & stints** | **161** companies, **2,985** people, **3,817** role stints, **855** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
 
 See [SCHEMA.md](SCHEMA.md) for the complete field-by-field data dictionary and [briefs/](briefs/) for readable Markdown tables.
 
@@ -146,7 +156,7 @@ ORDER BY effective, company;
 
 ### 3. Connect AI Agents via MCP (Claude Code, Codex, Cursor, VS Code, Claude Desktop)
 
-ExecScout runs a free, stateless, read-only Streamable HTTP **Model Context Protocol** server at `https://execscout.org/mcp` with **14 tools** — no API key required:
+ExecScout runs a free, stateless, read-only Streamable HTTP **Model Context Protocol** server at `https://execscout.org/mcp` with **16 tools** — no API key required:
 
 ```bash
 # Claude Code (1 command)
@@ -175,6 +185,8 @@ codex mcp add execscout --url https://execscout.org/mcp
 | `get_person` | Look up an executive or board director across all covered companies, unifying multi-company roles, board seats, committees, career history, education, compensation, shareholder votes, and SEC filing URLs. |
 | `get_board_votes` | Query 2026 S&P 500 director election tallies (4,809 nominees) and say-on-pay votes (487 companies), plus multi-year director election history for full-dossier companies. Every result links to its SEC filing. |
 | `list_ceo_changes` | Query S&P 500 CEO handovers in effect or announced (2026–2027), including upcoming transitions, internal vs external hires, outgoing CEO board roles, and SEC Form 8-K links. |
+| `list_cfo_changes` | Every S&P 500 chief financial officer change of 2026 in effect or announced for later: who left and where to, who took over and where from, interim CFOs, dates, and the SEC filing behind each. |
+| `list_leadership_changes` | Who took, left or changed an executive office or a board seat at any covered company since January 1, 2026, newest first, with the day announced, the day in effect and the source. Covers CEOs, CFOs, other executives and directors. |
 | `rank_ceo_tenure` | Every S&P 500 chief executive in office today, longest-serving or newest first: start date, years in office, rank, whether they also chair the board, and the filing that gives the date. Includes the median and average CEO tenure. |
 | `rank_ceo_pay` | Rank S&P 500 CEOs by reported total compensation, pay ratio, shareholder return or say-on-pay support. The separate SEC compensation actually paid figure includes changes in award values. |
 | `find_board_interlocks` | Find directors serving on 2 or more public company boards and pairs of companies sharing directors across all 542 covered issuers. |

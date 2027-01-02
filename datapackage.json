@@ -28,6 +28,22 @@
       "title": "S&P 500 CEO Changes (2026–2027)"
     },
     {
+      "name": "sp500-cfo-changes",
+      "path": "data/sp500/cfo-changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "S&P 500 CFO Changes (2026–2027)"
+    },
+    {
+      "name": "changes",
+      "path": "data/changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "title": "Executive and Director Changes since January 1, 2026"
+    },
+    {
       "name": "sp500-ceo-tenure",
       "path": "data/sp500/ceo-tenure.csv",
       "format": "csv",

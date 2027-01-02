@@ -22,6 +22,24 @@ All JSON files follow schema version `1` and expose a top-level `records` array 
 | `effective` | string \| null | Effective handover date (`YYYY-MM-DD` or `YYYY-MM`) |
 | `filing` | string | Direct SEC Form 8-K / disclosure URL |
 
+### `cfo-changes.csv` / `cfo-changes.json`
+The columns of `ceo-changes`, for chief financial officers: `newCfo`, `oldCfo` and `oldCfoNext` stand in for `newCeo`, `oldCeo` and `oldCeoNext`. `newRole` and `oldRole` are `CFO`, or `principal financial officer` for whoever signs the reports at a company without a CFO.
+
+### `changes.csv` / `changes.json`
+One record for each person and change at every company covered, newest announcement first.
+
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `id` | string | Company, person, office, kind and date |
+| `announced`, `effective` | string \| null | Day of the filing or press release, or an earlier one it gives. The first news can be a few days older, and for a CEO or CFO who hands over it can be the day the successor was named; the new holder's first day or the last day of whoever leaves, as exact as the filing |
+| `company`, `ticker`, `companyId`, `person`, `personId` | string \| null | Who and where. `personId` is empty for someone who no longer appears on the company's page. |
+| `office` | string | `CEO`, `CFO`, `executive` or `director` |
+| `kind` | string | `appointment`, `departure` (from the office or the seat) or `role-change` |
+| `title`, `interim` | string \| null, boolean | The office in the filing's words |
+| `succeeds`, `before`, `next` | string \| null | Predecessor, previous job and next job, for CEOs and CFOs |
+| `headline`, `detail` | string | The change in one line, and a fuller sentence where the record has one |
+| `filing`, `path` | string | The filing (where there is none, the company's own notice or page, or a press report), and the page on ExecScout |
+
 ### `ceo-tenure.csv` / `ceo-tenure.json`
 | Column | Type | Meaning |
 | --- | --- | --- |
