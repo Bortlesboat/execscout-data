@@ -8,6 +8,7 @@ const move = { id: 'a:move', effective: null, sources: [{ url: filing }] };
 const vote = { companyId: 'a', meeting: day, director: 'Director A', support: 74, filing };
 const seats = [{ path: '/a/board#director' }, { path: '/b/board#director' }];
 const inputs = {
+  changes: [{ id: 'a:person:CFO:appointment:2026-12-29', person: 'Person', effective: day, filing }],
   'role-stints': [{ id: 'a:role', checkedThrough: day, rawTitle: 'CFO' }],
   'roster-events': [move],
   interlocks: [{ id: 'director', seats }],
@@ -63,6 +64,27 @@ test('archive includes seat paths, filing links and removals without inferring a
   assert.equal(changes.find(c => c.dataset === 'roster-events').after.sources[0].url, filing);
   assert.equal(changes.find(c => c.dataset === 'sp500/ceo-pay').before.total, 100);
   assert.equal(changes.find(c => c.dataset === 'governance-radar').after, null);
+});
+
+test('a new field and a new dataset are no corrections, and a correction beside them still is', () => {
+  const older = Object.keys(inputs).filter(id => id !== 'changes');
+  const start = nextEntry(day, snapshot(inputs, older)), before = snapshot(inputs, Object.keys(start.counts));
+  const update = structuredClone(inputs);
+  update['sp500/director-votes'][0].directorId = 'director-a';
+  update['sp500/say-on-pay'][0].ceoPayName = null;
+  const grown = nextEntry('2026-12-30', snapshot(update), start, before);
+  assert.deepEqual([grown.changes, grown.fields], [[], { 'sp500/director-votes': ['directorId'], 'sp500/say-on-pay': ['ceoPayName'] }]);
+  assert.ok(!('changes' in start.counts) && grown.counts.changes === 1);
+  verifyEntry(grown, start);
+  update['sp500/say-on-pay'][0].support = 46;
+  const [change, ...others] = nextEntry('2026-12-30', snapshot(update), start, before).changes;
+  assert.deepEqual([change.before.support, change.after.support, change.after.ceoPayName, others.length], [45, 46, null, 0]);
+  // Only one of two rows has it: that says something about the company.
+  const two = structuredClone(inputs);
+  two['roster-events'].push({ ...move, id: 'b:move' });
+  const both = snapshot(two);
+  two['roster-events'][1].withdrawn = true;
+  assert.deepEqual(nextEntry('2026-12-30', snapshot(two), nextEntry(day, both), both).changes.map(c => c.key), [['b:move']]);
 });
 
 test('fail closed on stale, incomplete, ambiguous or edited input', () => {

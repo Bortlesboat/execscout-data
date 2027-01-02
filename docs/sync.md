@@ -3,8 +3,9 @@
 The [weekday sync](https://github.com/Bortlesboat/execscout-data/actions/workflows/daily-sync.yml)
 starts at 12:35 UTC. It checks the [published edition](https://execscout.org/api/v1/daily-edition.json)
 against the daily brief, Atom feed, graphic and governance radar. A stale edition or a
-failed validation stops publication. The release date uses New York time. Each disclosure
-keeps its own reporting dates.
+failed validation stops publication. So does a CSV file that differs from its JSON file,
+and one that lost more than a tenth of its rows since the edition before, unless it starts a
+new year. The release date uses New York time. Each disclosure keeps its own reporting dates.
 
 ## Read the change history
 
@@ -18,8 +19,11 @@ value means the row was absent from that edition. It does not establish when a p
 a board. Use the dates and filing links in the row to check what happened. Interlocks link
 to the underlying seat profiles. Corrections to key fields appear as a removal and an addition.
 
-The history covers role stints, roster events, CEO changes, shared directors, committee
-chairs, governance radar findings, CEO pay, say-on-pay and director elections.
+The history covers role stints, roster events, every executive and director change, CEO
+changes, shared directors, committee chairs, governance radar findings, CEO pay, say-on-pay
+and director elections. `counts` lists what an entry covers. A file covered for the first
+time is counted and has no changes yet. `fields` names the fields that every row gained in
+that edition: they say something about the file, not about a company.
 Routine rechecks, elapsed tenure and display order do not count as changes. The rolling
 news feed and daily graphic stay in Git history. Days without a sync have no entry.
 
@@ -36,7 +40,9 @@ node scripts/sync.mjs --files
 ```
 
 The sync downloads a fixed list of public JSON, CSV, Markdown, text, SVG and Atom files
-from execscout.org. It leaves examples, prose, scripts and GitHub settings intact.
+from execscout.org. It writes [SCHEMA.md](../SCHEMA.md) and [datapackage.json](../datapackage.json)
+from the column descriptions in [data/columns.json](../data/columns.json), and stops if a CSV
+file has other columns. It leaves examples, other prose, scripts and GitHub settings intact.
 Use `--dist PATH` to check a local site build without writing. For a correction, update
 the source record upstream and sync again. Editing an archived row breaks the digest check.
 

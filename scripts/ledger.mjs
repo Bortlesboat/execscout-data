@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 
 // A key identifies a disclosure, not a row position or a value that can be corrected.
 const keys = {
+  changes: ['id'],
   'role-stints': ['id'],
   'roster-events': ['id'],
   interlocks: ['id'],
@@ -30,10 +31,11 @@ function normalize(value, field) {
 }
 const compare = (a, b) => a < b ? -1 : a > b ? 1 : 0;
 
-export function snapshot(tables) {
+/** `datasets`: those an entry counted, to check the files behind it. A dataset added to the keys since then isn't in it. */
+export function snapshot(tables, datasets = tracked) {
   const rows = new Map();
   const counts = {};
-  for (const dataset of tracked) {
+  for (const dataset of datasets) {
     const records = tables[dataset];
     assert.ok(Array.isArray(records), `Missing records for ${dataset}`);
     counts[dataset] = records.length;
@@ -75,19 +77,29 @@ export function nextEntry(asOf, current, last = null, prior = null) {
     if (last.asOf === asOf && current.digest === last.snapshot) return null;
   }
   const changes = [];
+  const added = {};
   if (last && current.digest !== last.snapshot) {
+    const byDataset = rows => Map.groupBy(rows.entries(), ([id]) => JSON.parse(id)[0]);
+    const had = byDataset(prior.rows);
+    // A field that no row had and every row has now is new to the file. It is no news about a company.
+    for (const [dataset, rows] of byDataset(current.rows)) {
+      const before = new Set((had.get(dataset) ?? []).flatMap(([, row]) => Object.keys(row)));
+      const news = Object.keys(rows[0][1]).filter(field => before.size && !before.has(field) && rows.every(([, row]) => field in row));
+      if (news.length) added[dataset] = news;
+    }
+    const known = (dataset, row) => row && Object.fromEntries(Object.entries(row).filter(([field]) => !added[dataset]?.includes(field)));
     const ids = new Set([...prior.rows.keys(), ...current.rows.keys()]);
     for (const id of [...ids].sort()) {
+      const [dataset, ...key] = JSON.parse(id);
+      if (!had.has(dataset)) continue;   // counted for the first time: nothing to compare
       const before = prior.rows.get(id) ?? null;
       const after = current.rows.get(id) ?? null;
-      if (JSON.stringify(before) === JSON.stringify(after)) continue;
-      const [dataset, ...key] = JSON.parse(id);
-      changes.push({ dataset, key, before, after });
+      if (JSON.stringify(before) !== JSON.stringify(known(dataset, after))) changes.push({ dataset, key, before, after });
     }
   }
   const body = {
     schemaVersion: 1, asOf, revision: last?.asOf === asOf ? last.revision + 1 : 1,
-    parent: last?.digest ?? null, snapshot: current.digest, counts: current.counts, changes,
+    parent: last?.digest ?? null, snapshot: current.digest, counts: current.counts, ...(Object.keys(added).length && { fields: added }), changes,
   };
   return { ...body, digest: hash(body) };
 }

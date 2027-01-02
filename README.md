@@ -103,24 +103,24 @@ npx --yes github:Bortlesboat/execscout-data#cli-v0.1.0 path AAPL NKE
 - **Daily editions** · [Shareable graphic](assets/daily-brief.svg) · [Caption and sources](data/daily-edition.json) · [Change history](ledger/) · [Refresh checks](docs/sync.md)
 - **Follow a company or person** · [Atom, Slack and webhook setup](https://github.com/Bortlesboat/execscout-data/tree/main/alerts) · [Sample person feed](https://execscout.org/feeds/people/tim-cook.atom)
 
-## Snapshot (2026-12-31)
+## Snapshot (2027-01-02)
 
 For the latest counts, see the [dataset manifest](data/manifest.json) and the [dated change history](ledger/).
 
 | Benchmark | Headline Figure | Interactive Hub | Raw Files |
 | --- | --- | --- | --- |
 | **Daily SEC filing brief** | **142** curated moves, board exits, revolts & Form 4 buys | [Daily Brief](https://execscout.org/) · [Atom feed](https://execscout.org/feeds/daily.atom) | [JSON](data/daily-brief.json) · [Atom](feeds/daily.atom) |
-| **Executive and director changes** | **1,732** since January 1, 2026 at 542 companies | [Atom feed](https://execscout.org/feeds/changes.atom) · [What counts](https://execscout.org/data#changes) | [CSV](data/changes.csv) · [JSON](data/changes.json) |
+| **Executive and director changes** | **1,737** since January 1, 2026 at 542 companies | [Atom feed](https://execscout.org/feeds/changes.atom) · [What counts](https://execscout.org/data#changes) | [CSV](data/changes.csv) · [JSON](data/changes.json) |
 | **S&P 500 CEO changes (2026–2027)** | **62** in effect, **21** announced (**9** in Jan 2027) | [CEO changes](https://execscout.org/sp500/ceo-changes) · [Jan 2027 brief](https://execscout.org/reports/january-2027-ceo-handovers) | [CSV](data/sp500/ceo-changes.csv) · [JSON](data/sp500/ceo-changes.json) |
 | **S&P 500 CFO changes (2026–2027)** | **111** in effect, **25** announced. Of all 136, 112 are lasting appointments, **50** of them from outside | [CFO changes](https://execscout.org/sp500/cfo-changes) | [CSV](data/sp500/cfo-changes.csv) · [JSON](data/sp500/cfo-changes.json) |
 | **S&P 500 CEO tenure** | Longest: **Stephen A. Schwarzman** of Blackstone, since 1985. Median **5.0** years, average **7.2**; **112** of 504 CEOs at 10 years or more | [CEO tenure](https://execscout.org/sp500/ceo-tenure) | [CSV](data/sp500/ceo-tenure.csv) · [JSON](data/sp500/ceo-tenure.json) |
 | **S&P 500 say-on-pay (2026)** | **5** failed (<50%), **25** under 70%, median **93.3%** across 487 votes | [Say on pay](https://execscout.org/sp500/say-on-pay) | [CSV](data/sp500/say-on-pay.csv) · [JSON](data/sp500/say-on-pay.json) |
 | **S&P 500 director votes (2026)** | **3** under 50%, **24** under 70%, **76** under 80%, median **98.1%** across 4,813 nominees | [Director votes](https://execscout.org/sp500/director-votes) | [CSV](data/sp500/director-votes.csv) · [JSON](data/sp500/director-votes.json) |
 | **S&P 500 CEO pay** | Median **$18.5M** across 497 companies, median pay ratio **204:1**, **33** at $50M+ | [CEO pay](https://execscout.org/sp500/ceo-pay) | [CSV](data/sp500/ceo-pay.csv) · [JSON](data/sp500/ceo-pay.json) |
-| **Board interlocks** | **832** multi-board directors (**123** on 3+ boards), **1,091** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
+| **Board interlocks** | **838** multi-board directors (**123** on 3+ boards), **1,097** shared boardroom pairs | [Board interlocks](https://execscout.org/boards/interlocks) | [CSV](data/interlocks.csv) · [JSON](data/interlocks.json) |
 | **Board committee chairs** | **1,824** key seats (508 Comp, 523 Audit, 509 Nom/Gov, 284 Lead Directors) | [Committee chairs](https://execscout.org/boards/chairs) | [CSV](data/committee-chairs.csv) · [JSON](data/committee-chairs.json) |
-| **People** | **6,875** executives and directors, one record a person: career, pay, board seats, votes and shared boards | [People](https://execscout.org/people) | [JSON index](data/people-index.json) |
-| **Full company dossiers & stints** | **161** companies, **2,985** people, **3,817** role stints, **855** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
+| **People** | **6,869** executives and directors, one record a person: career, pay, board seats, votes and shared boards | [People](https://execscout.org/people) | [JSON index](data/people-index.json) |
+| **Full company dossiers & stints** | **161** companies, **2,985** people, **3,817** role stints, **860** leadership events | [All companies](https://execscout.org/companies) | [JSON manifest](data/manifest.json) |
 
 See [SCHEMA.md](SCHEMA.md) for the complete field-by-field data dictionary and [briefs/](briefs/) for readable Markdown tables.
 
